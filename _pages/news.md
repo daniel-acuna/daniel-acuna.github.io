@@ -1,4 +1,6 @@
 ## News
+- <i class="fas fa-newspaper"></i> New grant for [Computational Research Integrity Conference 2022](https://cri-conf.org) - details soon
+- <i class="fas fa-newspaper"></i>Successfully ran the [Science of Science Summer School (S4) 2021](https://s4.scienceofscience.org) and awarded [six micro-grants](https://s4.scienceofscience.org/announcement/microgrants)
 - <i class="fas fa-newspaper"></i> Organizing and running [Computational Research Integrity Conference 2021](https://cri-conf.org)
 - <i class="fas fa-newspaper"></i> [Presentation at International Conference of Social Computing (virtual)](http://css.aerber.cn/institution/social_computing/csc/csc.html)
 - <i class="fas fa-newspaper"></i> New grant from the US's Office of Research Integrity: [Large-scale High-Quality Labeled Datasets and Competitions to Advance Artificial Intelligence for Computational Research Integrity](https://ori.hhs.gov/blog/ori-awards-six-research-integrity-grants).
