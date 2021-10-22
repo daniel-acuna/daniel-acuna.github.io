@@ -23,10 +23,11 @@ Before joining Syracuse University, Acuña studied a Ph.D. in Computer Science a
 
 ## Current projects
 
+- PI: Daniel E. Acuna, DDHS: Office of Research Integrity: (Conference grant) *Computational Research Integrity Conference (CRI-CONF 2022)*, 9/1/2021 - 8/31/2022
 - PI: Daniel E. Acuna: US's Office of Research Integrity: *Large-scale High-Quality Labeled Datasets and Competitions to Advance Artificial Intelligence for Computational Research Integrity*, 10/01/2020 - 09/01/2021
 - co-PI: Daniel E. Acuna, PI: David Popp (Maxwell School) Sloan Foundation: *Does government funding change what you do? The effects of funding on the direction and impact of academic energy research*, 6/1/2020 - 5/30/2022
 - co-PI: Daniel E. Acuna, co-PI: Stephen David (Oregon) NSF-SciSIP: *Collaborative Research: Social Dynamics of Knowledge Transfer Through Scientific Mentorship and Publication*, 10/1/2019 - 9/30/2021
-- PI: Daniel E. Acuna, DDHS: Office of Research Integrity: (Conference grant) *Computational Research Integrity Conference (CRI-CON)*, 9/1/2019 - 8/31/2020
+- PI: Daniel E. Acuna, DDHS: Office of Research Integrity: (Conference grant) *Computational Research Integrity Conference (CRI-CONF)*, 9/1/2019 - 8/31/2020
 - PI: Daniel E. Acuna, DDHS: Office of Research Integrity: *Human-centered automatic tracing, detection, and evaluation of image and data tampering*, 9/1/2019 - 8/31/2021
 - PI: Daniel E. Acuna, DDHS: Office of Research Integrity: *Methods and tools for scalable figure reuse detection with statistical certainty*, Award ORI2018000296, 8/1/2018 - 7/31/2020
 - PI: Daniel E. Acuna, co-PIs: Konrad Kording (UPenn), James Evans (U of Chicago) NSF-SciSIP: *Optimizing Scientific Peer Review*, Award #1800956, 7/1/2018 - 6/30/2021
