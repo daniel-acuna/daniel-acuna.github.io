@@ -1,5 +1,5 @@
 ## News
-- <i class="fas fa-newspaper"></i> New grant for [Computational Research Integrity Conference 2022](https://cri-conf.org) - details soon
+- <i class="fas fa-newspaper"></i> New grant for [Computational Research Integrity Conference 2023](https://cri-conf.org) - details soon
 - <i class="fas fa-newspaper"></i> Successfully ran the [Science of Science Summer School (S4) 2021](https://s4.scienceofscience.org) and awarded [six micro-grants](https://s4.scienceofscience.org/announcement/microgrants)
 - <i class="fas fa-newspaper"></i> Organizing and running [Computational Research Integrity Conference 2021](https://cri-conf.org)
 - <i class="fas fa-newspaper"></i> [Presentation at International Conference of Social Computing (virtual)](http://css.aerber.cn/institution/social_computing/csc/csc.html)
@@ -21,6 +21,8 @@
 
 ### Travel
 
+- `August 22 - 24, 2022`: Ray Summit Meetup and [Ray Summit 2022](https://www.anyscale.com/ray-summit-2022), San Francisco, CA
+- `August 22 - 24, 2022`: [International Conference on the Science of Science and Innovation (ICSSI)](https://www.icssi.org/), Washington, DC 
 - `January 27 - 30, 2020` [ACM FAT Conference](https://fatconference.org/) Barcelona, Spain
 - `November 6 - 10, 2019` [Data Science Leadership Summit, Santa Fe, New Mexico](https://sites.google.com/msdse.org/datascienceleadership2019/home)
 - `October 14 - 16, 2019` [Atlanta Conference on Science and Innovation Policy](http://www.atlconf.org/), Atlanta, Georgia
