@@ -22,7 +22,7 @@
 ### Travel
 
 - `August 22 - 24, 2022`: Ray Summit Meetup and [Ray Summit 2022](https://www.anyscale.com/ray-summit-2022), San Francisco, CA
-- `August 22 - 24, 2022`: [International Conference on the Science of Science and Innovation (ICSSI)](https://www.icssi.org/), Washington, DC 
+- `June 7 - 9, 2022`: [International Conference on the Science of Science and Innovation (ICSSI)](https://www.icssi.org/), Washington, DC 
 - `January 27 - 30, 2020` [ACM FAT Conference](https://fatconference.org/) Barcelona, Spain
 - `November 6 - 10, 2019` [Data Science Leadership Summit, Santa Fe, New Mexico](https://sites.google.com/msdse.org/datascienceleadership2019/home)
 - `October 14 - 16, 2019` [Atlanta Conference on Science and Innovation Policy](http://www.atlconf.org/), Atlanta, Georgia
