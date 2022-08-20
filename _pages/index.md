@@ -13,6 +13,17 @@ Daniel Acuña is an Associate Professor in the Department of Computer Science in
 
 Before joining Syracuse University, Acuña studied a Ph.D. in Computer Science at the [University of Minnesota - Twin Cities](https://www.cs.umn.edu/) and was a postdoctoral researcher at [Northwestern University](https://www.northwestern.edu/) and the [Rehabilitation Institute of Chicago](https://www.sralab.org/). During his graduate studies, he received a NIH Neuro-physical-computational Sciences (NPCS) Graduate Training Fellowship, NIPS Travel Award, and a CONICYT-World Bank Fellowship
 
+Daniel leads the [Science of Science and Computational Discovery Lab](https://scienceofscience.org) and his coordinates are:
+
+_Daniel Acuna_  
+_Visiting Associate Professor_  
+
+_115J ECNW_  
+_University of Colorado at Boulder_  
+_Boulder, CO 80309_  
+[map](https://www.colorado.edu/map?id=336#!m/193857?mc/40.007408174581485,-105.2629081952237?z/19?lvl/0])
+
+
 ## Selected publications
 
 - **Acuna DE**, Liang L. (2021) [_Are AI Ethics Conferences Different and More Diverse Compared to Traditional Computer Science Conferences?_](https://dl.acm.org/doi/10.1145/3461702.3462616), Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society
