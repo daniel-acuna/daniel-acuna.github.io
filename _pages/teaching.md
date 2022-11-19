@@ -12,3 +12,4 @@ title: "Teaching"
 
 # Spring 2023
 ## CSCI 5434: Probability for Computer Science
+## CSCI 7000: AI for Science
