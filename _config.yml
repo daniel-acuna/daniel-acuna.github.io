@@ -103,7 +103,7 @@ author:
   name             : "Daniel Acuña"
   avatar           : /assets/images/profile_pic.png
   bio              : "Associate Professor, Department of Computer Science, University of Colorado at Boulder"
-  location         : "Boulder, NY"
+  location         : "Boulder, CO"
   email            : "daniel.acuna@colorado.edu"
   uri              :
   home             : # null (default), "absolute or relative url to link to author home"
