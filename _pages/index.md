@@ -20,7 +20,7 @@ Before joining Syracuse University, Acuña studied a Ph.D. in Computer Science a
 Daniel leads the [Science of Science and Computational Discovery Lab](https://scienceofscience.org) and his coordinates are:
 
 _Daniel Acuna_  
-_Visiting Associate Professor_  
+_Associate Professor_  
 
 _115J ECNW_  
 _University of Colorado at Boulder_  
