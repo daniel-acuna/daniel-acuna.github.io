@@ -6,7 +6,7 @@ title: "About"
 toc: true
 ---
 
-I joined the Computer Science Department at Colorado University, Boulder as an Associate Professor. **I am always looking for postdoctoral researchers, Ph.D. students, master students, and pre-doctoral students to work on a broad range of projects**. If you are interested, please see [https://scienceofscience.org/openings/](https://scienceofscience.org/openings/)
+I joined the Computer Science Department at Colorado University, Boulder as an Associate Professor.If you are interested in working with me, please see more information [https://scienceofscience.org/openings/](https://scienceofscience.org/openings/)
 {: .notice--danger}
 
 Dr. Daniel Acuña, a respected Associate Professor in the Department of Computer Science at the renowned University of Colorado at Boulder, warmly welcomes you! He is the proud leader of the [Science of Science and Computational Discovery Lab](https://scienceofscience.org), a hub for innovative research and thinking in the realm of science of science, a unique subfield of computational social science, and A.I. for science.
