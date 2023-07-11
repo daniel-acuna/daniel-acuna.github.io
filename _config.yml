@@ -19,7 +19,7 @@ locale                   : "en"
 title                    : "Daniel Acuña"
 title_separator          : "|"
 name                     : "Daniel Acuña"
-description              : "A personal perspective on science of science research"
+description              : "Science of science research"
 url                      : "https://acuna.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "daniel-acuna/daniel-acuna.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -95,9 +95,9 @@ social:
 
 # Analytics
 analytics:
-  provider               : "google" # false (default), "google", "google-universal", "custom"
+  provider               : "google-gtag" # false (default), "google", "google-universal", "custom"
   google:
-    tracking_id          : UA-88642479-1
+    tracking_id          : G-2SWWB5NCBV
 
 
 
