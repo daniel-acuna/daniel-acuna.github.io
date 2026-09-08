@@ -43,6 +43,7 @@ For browser verification with the dev server running:
 .venv/bin/python -m playwright install chromium
 npm run check:site
 .venv/bin/python scripts/check_papers.py
+.venv/bin/python scripts/check_cv_reader.py
 .venv/bin/python scripts/check_portrait.py
 ```
 
@@ -54,7 +55,7 @@ Useful routes:
 - `/publications/` — searchable publication archive
 - `/publications/<slug>/` — one paper, resources, and a reusable citation
 - `/cv/` — readable CV with section navigation
-- `/cv/pdf/` — local PDF reader
+- `/cv/pdf/` — continuous PDF reader with zoom and selectable text
 - `/assets/pdf/daniel_acuna_CV.pdf` — direct PDF download
 - `/search/` — pages, publications, and archived posts
 

@@ -5,74 +5,141 @@
   const fallback = reader.querySelector('iframe');
   const toolbar = reader.querySelector('.pdf-toolbar');
   const stage = reader.querySelector('.pdf-stage');
-  const paper = reader.querySelector('.pdf-paper');
-  const canvas = reader.querySelector('canvas');
-  const textLayer = reader.querySelector('.textLayer');
   const status = reader.querySelector('[role=status]');
-  const pageInput = reader.querySelector('#pdf-page');
   const total = reader.querySelector('[data-page-total]');
-  const previous = reader.querySelector('[data-pdf-previous]');
-  const next = reader.querySelector('[data-pdf-next]');
   const zoom = reader.querySelector('#pdf-zoom');
-  let pdf, pdfjs, pageNumber = 1, generation = 0, renderTask, layer;
-  const render = async () => {
-    const current = ++generation;
-    renderTask?.cancel(); layer?.cancel();
-    previous.disabled = true; next.disabled = true;
-    status.textContent = `Loading page ${pageNumber}…`;
+  const pages = [];
+  let pdf, pdfjs, observer;
+
+  const renderPage = async record => {
+    if (record.rendered || record.pending) return;
+    const revision = record.revision;
+    record.pending = true;
+    const canvas = document.createElement('canvas');
+    canvas.setAttribute('aria-hidden', 'true');
+    const text = document.createElement('div');
+    text.className = 'textLayer';
+    const viewport = record.viewport;
+    const resolution = Math.min(window.devicePixelRatio || 1, 2);
+    canvas.width = Math.floor(viewport.width * resolution);
+    canvas.height = Math.floor(viewport.height * resolution);
+    canvas.style.width = `${viewport.width}px`;
+    canvas.style.height = `${viewport.height}px`;
+    record.paper.replaceChildren(canvas, text);
     try {
-      const page = await pdf.getPage(pageNumber);
-      if (current !== generation) return;
-      const natural = page.getViewport({ scale: 1 });
-      const available = Math.max(220, Math.min(1000, stage.clientWidth - 32));
-      const scale = zoom.value === 'fit' ? available / natural.width : Number(zoom.value);
-      const viewport = page.getViewport({ scale });
-      const resolution = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = Math.floor(viewport.width * resolution);
-      canvas.height = Math.floor(viewport.height * resolution);
-      canvas.style.width = `${viewport.width}px`;
-      canvas.style.height = `${viewport.height}px`;
-      canvas.setAttribute('aria-label', `Curriculum vitae, page ${pageNumber} of ${pdf.numPages}`);
-      paper.style.width = `${viewport.width}px`; paper.style.height = `${viewport.height}px`;
-      paper.style.setProperty('--scale-factor', scale); paper.style.setProperty('--total-scale-factor', scale);
-      textLayer.replaceChildren();
-      renderTask = page.render({ canvasContext: canvas.getContext('2d'), viewport, transform: resolution !== 1 ? [resolution,0,0,resolution,0,0] : null });
-      await renderTask.promise;
-      if (current !== generation) return;
-      layer = new pdfjs.TextLayer({ textContentSource: await page.getTextContent(), container: textLayer, viewport });
-      await layer.render();
-      if (current !== generation) return;
-      status.textContent = `Page ${pageNumber} of ${pdf.numPages}`;
-      pageInput.value = pageNumber;
-      previous.disabled = pageNumber <= 1; next.disabled = pageNumber >= pdf.numPages;
-      const url = new URL(location.href); url.hash = `page=${pageNumber}`; history.replaceState(null, '', url);
+      record.task = record.page.render({
+        canvasContext: canvas.getContext('2d'), viewport,
+        transform: resolution !== 1 ? [resolution, 0, 0, resolution, 0, 0] : null
+      });
+      await record.task.promise;
+      if (revision !== record.revision) return;
+      const content = await record.page.getTextContent();
+      if (revision !== record.revision) return;
+      record.layer = new pdfjs.TextLayer({ textContentSource: content, container: text, viewport });
+      await record.layer.render();
+      if (revision !== record.revision) return;
+      record.rendered = true;
+      record.paper.dataset.rendered = 'true';
     } catch (error) {
-      if (error.name === 'RenderingCancelledException' || error.name === 'AbortException' || current !== generation) return;
-      status.textContent = 'This page could not render. Open the PDF directly or use the text version.';
-      fallback.hidden = false;
+      if (revision !== record.revision || error.name === 'RenderingCancelledException' || error.name === 'AbortException') return;
+      const message = document.createElement('p');
+      message.className = 'pdf-page-error';
+      const link = document.createElement('a');
+      link.href = `${reader.dataset.pdfReader}#page=${record.number}`;
+      link.textContent = `Page ${record.number} could not render. Open it in the PDF.`;
+      message.append(link);
+      record.paper.replaceChildren(message);
+      status.textContent = 'A page could not render. You can open the PDF directly or use the text version.';
+    } finally {
+      if (revision === record.revision) record.pending = false;
     }
   };
-  const changePage = value => { pageNumber = Math.max(1, Math.min(pdf.numPages, Number.parseInt(value, 10) || 1)); render(); stage.scrollTo(0,0); };
+
+  const layout = (preservePosition = true) => {
+    // Keep the same reading position when zooming or fitting a resized window.
+    const readingLine = toolbar.getBoundingClientRect().bottom + 16;
+    const anchor = preservePosition && stage.getBoundingClientRect().top < readingLine
+      ? pages.find(record => record.paper.getBoundingClientRect().bottom > readingLine) : null;
+    const bounds = anchor?.paper.getBoundingClientRect();
+    const fraction = bounds ? Math.max(0, Math.min(1, (readingLine - bounds.top) / bounds.height)) : 0;
+    observer?.disconnect();
+    const available = Math.max(220, Math.min(1000, stage.clientWidth - 32));
+    pages.forEach(record => {
+      record.revision++;
+      record.task?.cancel();
+      record.layer?.cancel();
+      record.pending = false;
+      record.rendered = false;
+      record.paper.dataset.rendered = 'false';
+      record.paper.replaceChildren();
+      const natural = record.page.getViewport({ scale: 1 });
+      const scale = zoom.value === 'fit' ? available / natural.width : Number(zoom.value);
+      record.viewport = record.page.getViewport({ scale });
+      record.paper.style.width = `${record.viewport.width}px`;
+      record.paper.style.height = `${record.viewport.height}px`;
+      record.paper.style.setProperty('--scale-factor', scale);
+      record.paper.style.setProperty('--total-scale-factor', scale);
+    });
+    if (anchor) window.scrollBy({ top: anchor.paper.getBoundingClientRect().top + fraction * anchor.viewport.height - readingLine, behavior: 'instant' });
+    if (zoom.value === 'fit') stage.scrollLeft = 0;
+    if (observer) pages.forEach(record => observer.observe(record.paper));
+    else pages.forEach(renderPage);
+  };
+
   (async () => {
     try {
       pdfjs = await import('./pdfjs/pdf.min.mjs');
-      // Resolve from this script's own site-relative location (also supports a Jekyll baseurl).
       const script = document.querySelector('script[data-cv-reader-script]');
       pdfjs.GlobalWorkerOptions.workerSrc = new URL('./pdfjs/pdf.worker.min.mjs', script.src).href;
+      status.textContent = 'Loading the CV…';
       pdf = await pdfjs.getDocument({ url: reader.dataset.pdfReader }).promise;
-      const params = new URLSearchParams(location.hash.slice(1));
-      pageNumber = Math.max(1, Math.min(pdf.numPages, Number.parseInt(params.get('page'), 10) || 1));
-      total.textContent = pdf.numPages; pageInput.max = pdf.numPages;
-      toolbar.hidden = false; stage.hidden = false; fallback.hidden = true;
-      previous.addEventListener('click', () => changePage(pageNumber - 1));
-      next.addEventListener('click', () => changePage(pageNumber + 1));
-      pageInput.addEventListener('change', () => changePage(pageInput.value));
-      zoom.addEventListener('change', render);
+      const documents = await Promise.all(Array.from({ length: pdf.numPages }, (_, index) => pdf.getPage(index + 1)));
+      documents.forEach((page, index) => {
+        const number = index + 1;
+        const section = document.createElement('section');
+        section.className = 'pdf-page';
+        section.setAttribute('aria-label', `Page ${number} of ${pdf.numPages}`);
+        const label = document.createElement('p');
+        label.className = 'pdf-page-label';
+        label.textContent = `Page ${number} of ${pdf.numPages}`;
+        const paper = document.createElement('div');
+        paper.className = 'pdf-paper';
+        paper.dataset.pageNumber = number;
+        section.append(label, paper);
+        stage.append(section);
+        pages.push({ page, paper, number, revision: 0 });
+      });
+      total.textContent = pdf.numPages;
+      toolbar.hidden = false;
+      stage.hidden = false;
+      fallback.hidden = true;
+      if ('IntersectionObserver' in window) {
+        observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) renderPage(pages[Number(entry.target.dataset.pageNumber) - 1]);
+          });
+        }, { rootMargin: '1000px 0px' });
+      }
+      layout(false);
+      const followPageLink = () => {
+        const params = new URLSearchParams(location.hash.slice(1));
+        if (!params.has('page')) return;
+        const number = Math.max(1, Math.min(pdf.numPages, Number.parseInt(params.get('page'), 10) || 1));
+        pages[number - 1].paper.scrollIntoView({ block: 'start', behavior: 'instant' });
+      };
+      followPageLink();
+      window.addEventListener('hashchange', followPageLink);
+      status.textContent = `${pdf.numPages} pages. Scroll to read the complete CV.`;
+      zoom.addEventListener('change', () => layout());
       let resizeTimer;
-      window.addEventListener('resize', () => { clearTimeout(resizeTimer); resizeTimer = setTimeout(() => { if (zoom.value === 'fit') render(); }, 150); });
-      await render();
+      window.addEventListener('resize', () => {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => { if (zoom.value === 'fit') layout(); }, 150);
+      });
     } catch {
       status.textContent = 'The built-in reader could not load. Open the PDF directly or use the text version.';
+      toolbar.hidden = true;
+      stage.hidden = true;
       fallback.hidden = false;
     }
   })();

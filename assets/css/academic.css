@@ -2082,12 +2082,12 @@ a:hover .icon,button:hover .icon {
   top:0;
   z-index:5
 }
-.pdf-pagination,.pdf-zoom-control {
+.pdf-zoom-control {
   display:flex;
   align-items:center;
   gap:10px
 }
-.pdf-toolbar button,.pdf-toolbar input,.pdf-toolbar select {
+.pdf-toolbar select {
   min-height:40px;
   border:1px solid #93a88e;
   background:var(--paper);
@@ -2095,13 +2095,7 @@ a:hover .icon,button:hover .icon {
   padding:7px 11px;
   font-size:13px
 }
-.pdf-toolbar button:hover:not(:disabled) {
-  background:var(--green);
-  color:var(--lime)
-}
-.pdf-toolbar input {
-  width:58px;
-  text-align:center;
+.pdf-page-count {
   font-variant-numeric:tabular-nums
 }
 .pdf-status {
@@ -2112,16 +2106,27 @@ a:hover .icon,button:hover .icon {
 }
 .pdf-stage {
   overflow:auto;
-  max-height:85vh;
   padding:16px;
   background:#e6e9e3;
-  border:1px solid var(--line);
-  overscroll-behavior:contain
+  border:1px solid var(--line)
+}
+.pdf-page+.pdf-page {
+  margin-top:24px
+}
+.pdf-page-label {
+  margin:0 0 10px;
+  font-size:12px;
+  font-variant-numeric:tabular-nums;
+  color:var(--muted)
+}
+.pdf-page-error {
+  padding:24px
 }
 .pdf-paper {
   position:relative;
   margin-inline:auto;
-  background:#fff
+  background:#fff;
+  scroll-margin-top:80px
 }
 .pdf-paper canvas {
   display:block
@@ -2162,24 +2167,10 @@ a:hover .icon,button:hover .icon {
     padding:10px;
     gap:10px
   }
-  .pdf-pagination {
-    gap:7px;
-    font-size:12px
-  }
-  .pdf-toolbar button,.pdf-toolbar input,.pdf-toolbar select {
+  .pdf-toolbar select {
     font-size:12px;
     padding:5px 8px;
     min-height:38px
-  }
-  .pdf-toolbar input {
-    width:46px
-  }
-  .pdf-zoom-control {
-    width:100%;
-    justify-content:space-between
-  }
-  .pdf-stage {
-    max-height:75vh
   }
   .pdf-help {
     font-size:12px
