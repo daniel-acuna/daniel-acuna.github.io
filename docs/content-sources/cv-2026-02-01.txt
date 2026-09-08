@@ -1,0 +1,289 @@
+﻿Page  of 
+Daniel Ernesto Acuña
+(publishes as Daniel E. Acuna)
+Nationality: Chilean-American
+
+
+115J ECNW
+University of Colorado at Boulder
+1111 Engineering Dr
+Boulder, CO 80309
+
+
+	Science of Science and Computational Discovery Lab
+205 Engineering Center North Wing
+Lab website: https://scienceofscience.org 
+Personal website: https://acuna.io 
+
+
+	Appointment
+The University of Colorado at Boulder
+	Boulder, CO
+	
+
+	Associate Professor, Department of Computer Science
+	August 2022 – Present
+	Affiliate Professor, Department of Information Science
+	December 2022 – Present
+	Professional Experience
+Syracuse University, iSchool
+	Syracuse, NY
+	
+
+	Associate Professor
+	
+
+	July 2022
+	Assistant Professor
+	
+
+	2016 – 2022
+	Education
+Northwestern University & RIC
+	Chicago, IL
+	2011 – 2016
+	Postdoctoral Researcher in the Sensory Motor Performance Program at RIC
+Research Affiliate in the School of Engineering and Applied Science and the Biomedical Engineering Department at Northwestern University
+PI: Dr. Konrad Kording
+	
+
+University of Minnesota
+	
+
+Minneapolis, MN
+	
+
+2006 – 2011
+	Ph.D. in Computer Science
+Thesis: Rational analysis of sequential decision-making in humans and machines
+Advisor: Dr. Paul Schrater
+	
+
+University of Santiago
+	
+
+Santiago, Chile
+	
+
+2004
+	Bachelors and Master's in Computer Science
+	Honors and awards
+* CU Lab Venture Challenge Winner ($125,000)
+* Best Short Research Paper Finalist (iConference 2022)
+	Nov, 2023
+2022
+	* Best poster award, Metascience 2019 (with Han Zhuang)
+	2019
+	* Probabilistic Models of Cognition (IPAM School – UCLA, 1-week full-tuition and lodging)
+	2011
+	* NIH Neuro-physical-computational Sciences (NPCS) Graduate Training Fellowship (1R90 DK71500-04, full tuition, stipend, conference travel expenses)
+	2008 – 2010
+	* International Graduate Student Fellowship of the Chilean Council of Scientiﬁc and Technological Research and the World Bank (tuition, stipend, books)
+	2006 – 2010
+	* NIPS 2009 travel award
+
+
+	2008
+	Funding ($ 9.38 million total with $ 1.32 million to Daniel Acuna)
+
+* New NSF grant (co-PI) 'The impact of socioeconomic diversity on science and innovation' with Aaron Clauset and Dan Larremore. 
+	2024 – 2027
+	* DHHS-Office of Research Integrity:  (Conference grant) Computational Research Integrity Conference (CRI-CON) 2023 (sole PI, $ 50,000)
+	2021 – 2023
+	* DHHS-Office of Research Integrity: Large-scale High-Quality Labeled Datasets and Competitions to Advance Artificial Intelligence for Computational Research Integrity (sole PI, $ 100,000)
+	2020 – 2022
+	* Sloan Foundation: Does Government Funding Change What You Do? The Effects of Funding on the Direction and Impact of Academic Energy Research (co-PI with David Popp, $145,467 [Total $349,380])
+	2020 – 2023
+	* DHHS-ORI: (Conference grant) Computational Research Integrity Conference (CRI-CON) (sole PI, $ 50,000)
+	2019 – 2021
+	* DHHS-ORI: Human-centered automatic tracing, detection, and evaluation of image and data tampering (sole PI, $ 150,000)
+	2019 – 2021
+	* NSF-SciSIP: Collaborative Research: Social Dynamics of Knowledge Transfer Through Scientific Mentorship and Publication (PI, $ 176,475, co-PI Stephen David)
+	2019 – 2022
+	* DARPA: Systematizing Confidence in Open Research and Evidence (SCORE) (Subcontractor, $ 129,552 [Total $ 7,672,188], leader is Center for Open Science)
+	2019 – 2022
+	* DHHS-ORI: Methods and tools for scalable figure reuse detection with statistical certainty reporting (sole PI, $150,000)
+	2018 – 2020
+	* NSF-SciSIP: Optimizing Scientific Peer Review (PI, $ 214,144 [Total: $531,339] co-PI with Konrad Kording and James Evans)
+	2018 – 2022
+	* NSF EAGER: Improving scientific innovation by linking funding and scholarly literature (Sole PI, $ 168,711)
+	2016 – 2018
+	* Microsoft Azure Research Award ($ 20,000)
+	2015 – 2016
+	* University of Chicago’s Knowledge Lab Grant (co-I) “Optimizing scientific peer review”
+	2014 – 2016
+	* Amazon AWS Educational Grant “Automatic detection of figure element reuse in biological sciences” ($ 19,850)
+	2014 – 2015
+	Publications
+https://scholar.google.com/citations?user=GAi23ssAAAAJ
+
+
+	
+
+	1. Zhuang, H., Liang, L., & Acuna, D. E. (2025 ). Estimating the predictability of questionable open-access journals. Science Advances, 11(35), eadt2792.
+2. Zhou, C., Qiu, C., Liang, L., & Acuna, D. E. (2025). Paraphrase identification with deep learning: A review of datasets and methods. IEEE Access.
+3. Zhou, H., Liang, L., & Acuna, D. E. (2025). Widespread reference missingness disparities in open scholarly metadata. Quantitative Science Studies, 1-13.
+4. Popp, D., Acuña, D., Grégoire-Zawilski, M., & Liang, L. (2025). Government Funding and the Direction of Academic Energy Research.
+5. Kusumegi, K., Acuña, D. E., & Sano, Y. (2025). Dissecting the gender divide: Authorship and acknowledgment in scientific publications. arXiv preprint arXiv:2506.15237.
+6. Acuna, D. E., Jian, J., Zeng, T., Liang, L., & Zhuang, H. (2025). Predicting the longevity of resources shared in scientific publications. Humanities and Social Sciences Communications, 12(1), 1-16.
+7. Taechoyotin, P., & Acuna, D. (2025). REMOR: Automated Peer Review Generation with LLM Reasoning and Multi-Objective Reinforcement Learning. arXiv preprint arXiv:2505.11718.
+8. Zhuang, H., Acuna, D. E. (2024). Incorporating costs and benefits to the evaluation of uncertain research results: Applications to cancer research funding. Quantitative Science Studies, 5(4), 1047-1069.
+9. Taechoyotin, P., Acuna, D. E. (2024). MISTI: Metadata-Informed Scientific Text and Image Representation through Contrastive Learning. Proceedings of the Fourth Workshop on Scholarly Document Processing (SDP).
+10. Novoa-Monsalve, E., Patterson, D., Ludi, S., Acuna, D. E. (2024). Science Needs You: Mobilizing for Diversity in Award Recognition. Communications of the ACM, 67(8), 18-21.
+11. Leto, A., Roy, S., Hoyle, A., Acuna, D. E., Pacheco, M. L. (2024). A First Step towards Measuring Interdisciplinary Engagement in Scientific Publications: A Case Study on NLP+ CSS Research. Proceedings of the Sixth Workshop on Natural Language Processing and Computational Social Science (NLP+CSS).
+12. Zeng, T., Acuna, D. E. (2024). Dataset Mention Extraction in Scientific Articles Using Bi-LSTM-CRF Model. arXiv preprint arXiv:2405.13135.
+13. Bibal, A., Salem, N. M., Cardon, R., White, E. K., Acuna, D. E., Burke, R., Hunter, L. E. (2024). RecSOI: Recommending research directions using statements of ignorance. Journal of Biomedical Semantics, 15(1), 2.
+14. Liang, L., Zhuang, H., Zou, J., Acuna, D. E. (2024). The complementary contributions of academia and industry to AI research. arXiv preprint arXiv:2401.10268.
+15. Taechoyotin, P., Wang, G., Zeng, T., Sides, B., Acuna, D. E. (2024). MAMORX: Multi-agent multi-modal scientific review generation with external knowledge. NeurIPS 2024 Workshop Foundation Models for Science: Progress, Opportunities.
+16. Varasteh, M., McKinnie, E., Aird, A., Acuna, D. E., Burke, R. (2024). Comparative Explanations for Recommendation: Research Directions.
+17. Xu, H., Liu, M., Bu, Y., Sun, S., Zhang, Y., Zhang, C., Acuna, D. E., Gray, S., Meyer, E., Ding, Y. (2024). The impact of heterogeneous shared leadership in scientific teams. Information Processing & Management, 61(1), 103542.
+18. Zhuang, H., Huang, T. Y., & Acuna, D. E. (2023). A computational analysis of accessibility, readability, and explainability of figures in open access publications. EPJ Data Science, 12(1), 5.
+19. Huimin Xu, Meijun Liu, Yi Bu, Shujing Sun, Yi Zhang, Chenwei Zhang, Daniel E Acuna, Steven Gray, Eric Meyer, Ying Ding (2024). The impact of heterogeneous shared leadership in scientific teams. Information Processing & Management, 61(1), 103542.
+20. Acuna, D.E., Teplitskiy, Misha, Evans, James, Kording, Konrad (2022), Author-suggested reviewers rate manuscripts much more favorably: A cross-sectional analysis of the neuroscience section of PLOS ONE, PLOS ONE [IF: 3.24]
+21. Ke, Q., Liang, L., Ding, Y., David, SV., Acuna, D.E., (2022) A dataset of mentorship in bioscience with semantic and demographic estimations, Scientific Data, [IF: 6.44]
+22. Zhuang, H., Huang, TY, Acuna, DE, (2021) “Graphical integrity issues in open access publications: detection and patterns of proportional ink violations”, PLOS Computational Biology, [IF: 4.428]
+23. Zeng, T. and Acuna, D.E., (2020) "Modeling citation worthiness by using attention-based Bidirectional Long Short-Term Memory networks and interpretable models", Scientometrics, 124(1), 399–428 [IF: 2.770] 
+24. Zeng, T., Wu, L., Bratt, S., Acuna, D.E., (2020) “Assigning credit to scientific datasets using article citation networks”, Journal of Informetrics [IF: 3.879] 
+25. Jas, M., Achakulvisut, T., Idrizović, A., Acuna, D.E., Antalek, M., Marques, V., Odland, T., Garg, R., Agrawal, M., Umegaki, Y., Foley, P., Fernandes, H., Harris, D., Li, B., Pieters, O., Otterson, S., De Toni, G., Rodgers, C., Dyer, E., Hamalainen, M., Kording, K., Ramkumar, P. (2020) “Pyglmnet: Python implementation of elastic-net regularized generalized linear models”, Journal of Open Source Software, 5(47), 1959 [IF: 2.283 (estimated)] 
+26. Achakulvisut, T., Acuna, D.E., Kording, K. (2020) “Pubmed Parser: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset”, Journal of Open Source Software, 5(46), 1979 [IF: 2.283 (estimated)]
+27. * Líenard, JF, Achakulvisut, T, Acuna, D.E., David, SV (2018) “Intellectual Synthesis in Mentorship Determines Success in Academic Careers”, Nature Communications [IF: 14.919]
+28. * Teplitskiy, M, Acuna, D.E., Elamrani-Raoult, A, Körding, K, Evans, J, (2018) “The sociology of scientific validity: How professional networks shape judgment in peer review”, Research Policy [IF: 8.11] 
+29. Taraz G. Lee, Acuna, D.E., K. P., Grafton, S. T. (2018) “Limiting motor skill knowledge via incidental training protects against choking under pressure”, Psychonomic Bulletin & Review [IF: 4.693]
+30. Ramkumar, P, Acuna, D.E., Berniker, M, Grafton, S, Turner, RS, Kording, K (2016) “Chunking as the result of an efficiency computation trade-off”, Nature Communications [IF: 14.919] 
+31. Achakulvisut, T, Acuna, D.E., Ruangrong, T and Kording, K (2016) “Science Concierge: A Fast Content-Based Recommendation System for Scientific Publications” PLoS One 11(7): e0158423. [IF: 3.24]
+32. Ethier, C, Acuna, D.E., Solla, S, Kording, K, Miller, L “Adaptive Neuron-to-Muscle Decoder Training for FES Neuroprostheses”, Journal of Electrophysiology [IF: 2.873] 
+33. Acuna, D.E., Berniker, M, Fernandes, H, Kording, K (2015) “Using psychophysics to ask if the brain samples or maximizes”, Journal of Vision 15(3): 7 [IF: 2.089] 
+34. * Lancichinetti, A, Sirer, MI., Wang, J. X, Acuna, D.E., Kording, K., Amaral, LAN, (2015) “A high-reproducibility and high-accuracy method for automated topic classification”, Phys. Rev. X 5, 011007 [IF: 15.762] 
+35. Acuna, D.E., Wymbs, Nicholas F, Reynolds, Chelsea A., Picard, N, Turner, RS, Strick, PL, Grafton, ST, Kording, KP (2014) “Multi-faceted aspects of chunking enable robust algorithms”, Journal of Neurophysiology Vol. 112 no. 8, 1849-1856 [IF: 2.225] 
+36. Acuna, D.E., Penner, O, Orton CG, (2013) “The future h-index is an excellent way to predict scientists' future impact”, Med. Phys. 40, 110601 [IF: 3.177]
+37. * Acuna, D.E., Allesina, S, Kording, KP (2012) “Future impact: Predicting scientific success”, Nature, Volume 489, Number 7415, 201-202 [IF: 42.778] 
+38. Avraham, G, Nisky, I, Fernandes HL, Acuna, D.E., Kording, KP, Loeb, GE, Karniel A. (2011) “Towards perceiving robots as humans – Three handshake models face the Turing-like handshake test”, IEEE Transactions on Haptics [IF: 3.099]
+39. Acuna, D.E., Schrater, P. (2010) “Structure learning in human sequential decision-making”, PLoS Computational Biology [IF: 4.7]
+40. Acuna, D.E., Parada, V. (2010) “People efficiently explore the solution space of the computationally intractable traveling salesman problem to find near-optimal tours”, PLoS ONE 5(7) [IF: 3.24]
+	
+
+Peer-reviewed proceedings
+	
+
+	41. Acuna, DE, Yi, Z, Liang, L., Zhuang, H, “Predicting the usage of scientific datasets based on article, author, institution, and journal bibliometrics”, iConference 2022, Lecture Notes in Computer Science
+42. *Acuna, D.E., Liang, L. (2021), “Are AI ethics conferences different and more diverse compared to traditional computer science conferences?” AAAI/ACM Conference on Artificial Intelligence, Ethics, and Society 2021
+43. Zeng, T., & Acuna, D.E. (2020), “GotFunding: A Grant Recommendation System Based on Scientific Articles” Proceedings of the 83rd Annual Meeting of the Association for Information Science and Technology
+44. Liang, L., Acuna, D.E., (2020), “Don’t Judge a Journal by its Cover? Appearance of a Journal’s Website as Predictor of Blacklisted Open-Access Status”, In Association for Information Science and Technology, Maryland, USA
+45. Liang, L. and Acuna, D.E., (2020) “Artificial mental phenomena: Psychophysics as a framework to detect perception biases in AI models”. In Conference on Fairness, Accountability, and Transparency (FAT* ’20), January 27–30, 2020, Barcelona, Spain. ACM, New York, NY, USA, 10 pages [Acceptance rate: 24%]
+46. Acuna, D.E., (2019) “Helping research misconduct investigations: methods for statistical certainty reporting of inappropriate figure reuse”, World Conference on Research Integrity 2019, Hong Kong
+47. Zeng, T., Shema, A., & Acuna, D.E.. (2019) “Dead science: most resources linked in scientific articles disappear in eight years”, iConference 2019. Lecture Notes in Computer Science, vol 11420. Springer [Acceptance rate: 52%]
+48. Sheima, A. Acuna, D.E. “Show me your app usage and I will tell who your close friends are: Predicting user's context from simple cell phone activity”, CHI 2017 Late-Breaking Work [Acceptance rate: 35%]
+49. Acuna, D.E., Green, CS, Schrater, P (2010) “The rational control of aspiration in learning”, COSYNE 2010 (Abstract and poster presentation)
+50. Acuna, D.E., Green, CS, Schrater, P (2010) “Decision-making in unbounded environments using nonparametric Bayesian Reinforcement Learning”, NIPS 2010 Workshop on Bounded-rational analyses of human cognition: Bayesian models, approximate inference, and the brain
+51. Acuna, D.E., Schrater, P. (2009) “Improving Bayesian reinforcement learning using transition abstraction”, ICML/UAI/CLT Workshop on Abstraction in Reinforcement Learning 2009
+52. Acuna, D.E., Schrater, P. (2009) “Structure learning in human sequential decision-making”, NeurIPS 2008 [Acceptance rate: 24%]
+53. Acuna, D.E., Schrater, P. (2008) “Bayesian modeling of human sequential decision-making on the Multi-Armed Bandit Problem”, COGSCI 2008
+	
+
+Books and book chapters
+	
+
+	54. Zeng, T, Acuna, D.E., (2020) "Dataset mention extraction in scientific articles using a BiLSTM-CRF model" Chapter 11 in Julia I. Lane, Ian Mulvany, and Paco Nathan (Ed.), Rich Search and Discovery for Research Datasets: Building the next generation of scholarly infrastructure, New York, 2020
+55. Acuna, D.E., (2011) Rational Bayesian analysis of sequential decision-making under uncertainty in humans and machines, Ph.D. Thesis, University of Minnesota-Twin Cities
+	Keynote and invited talks
+1. Moderator for the panel 'The Other Side: Junk, Fraud, Retractions, and Paper Mills' at the International Conference on Science of Science and Innovation 2024 (Washington, DC)
+2. November 2, 2023 - invited speaker - Colorado Clinical and Translational Sciences Institute - What research can teach us about research integrity and culture? University of Colorado Anschutz Medical Campus
+3. December 14, 2022 - invited speaker (virtual) - Forensic Analysis of Scientific Images: Challenges and Opportunities - Detect and Correct Interest Group (Global)
+4. August 22, 2022 - talk - Large-scale nearest neighbor search for research integrity - Ray Summit, San Francisco, CA
+5. June 11, 2022 - invited speaker - International Conference on Data Intelligence & Information Service Development, Tianjin Normal University, China (virtual)
+6. November 18, 2021 - invited speaker and discussant - Future of Privacy Forum (fpf.org) “Promoting Responsible Research Data Access”, Virtual
+7. June 10, 2019 - Invited talk and panel discussion - Science of bad science, Science of Science conference at the University of Chicago Center in Beijing, Beijing, China
+8. May 10, 2019 - Keynote speaker - To catch a science cheater: detecting imagery fraud in biomedical research, 8th Annual Ethics in Biomedical Research Lecture, University of Rochester School of Medicine and Dentistry
+9. March 10, 2019 - Invited talk - The effect of innovation on the future impact of scientific grants, Research Institute of Electrical Communication, Tohoku University, Sendai, Japan
+10. November 2018 - Invited talk and panel discussion - Bias in Deep Learning Models - Journalist & Artificial Intelligence: Consequences and Opportunities in Emerging Tech - Diversity, Inclusion, & Bias in AI, Newhouse, Syracuse University
+11. November 2017 - Invited Talk - Data Science of Data Science: Should you improve your Hadoop skills or learn time-series analytics? Computer Science, Syracuse University
+12. October 2017 - Invited Talk Data Science of Data Science: Should you improve your Hadoop skills or learn time-series analytics? Rochester Institute of Technology
+13. October 2016 - Invited talk - Improving Scientific Innovation: A Data Science Perspective, Research Computing, Syracuse University
+14. May 2016 - Invited webinar - Evaluating Merit Review: Content-Based Reviewer-Manuscript Assignment and Bayesian Article Scoring, American Institute of Biological Sciences Scientific, Peer Advisory and Review Services
+15. April 2016 - Plenary talk - Tools to improve peer review and scholarly research, University of Wisconsin, Madison
+16. March 2016 - Plenary talk - Data science to understand knowledge discovery and expertise, ChiPy (Chicago Python), Chicago, IL 
+17. “Should journals allow authors to suggest reviewers?” (talk), Quantifying Science, (European) Conference on Complex Systems ’15, Temple, Arizona, Summer 2015
+18. “Machine learning tools for improving Science” (talk), Metaknowledge Research Network, Summer Retreat, California, Summer 2015
+19. “Big data science of science” (talk), Metaknowledge Research Network, Spring Retreat, University of Chicago, Winter 2015
+20. "Automatic detection of figure element reuse in biological science articles", (talk) Science of Team Science Conference, Austin, TX, August 2014
+21. "Big data machine learning for prediction and classification" (Invited academic speaker, plenary), The Tenth Workshop on the Development of Advanced Algorithms for Security Applications (ADSA10), Boston, MA, April 2014, 
+22. “An investigation of how prior beliefs influence decision-making under uncertainty in a 2AFC task”, (Plenary talk, 3% acceptance rate) Computational and Systems Neuroscience (COSYNE), Salk Lake City, UT, March 2013
+23. "Rational analysis of human problem solving and sequential decision-making under uncertainty ", (Invited talk) Rehabilitation Institute of Chicago, Northwestern University, Chicago, IL, July 2010
+24. "Rational analysis of human sequential decision-making under uncertainty and human problem solving," (Invited talk) Department of Brain and Cognitive Sciences, MIT, Cambridge, MA, June 2010
+
+
+Patents
+1. Daniel E. Acuna, Konrad Kording, "System and method for automated detection of figure element reuse," US Patent App. 16/752,113, 2020 (assignee Syracuse University,  Northwestern University, and Rehabilitation Institute of Chicago)
+2. Konrad Kording, Daniel E. Acuna, Titipat Achakulvisut. “Data Butler.” U.S. Provisional Patent Application No. 62/218,998, filed September 15, 2015 (assignee Rehabilitation Institution of Chicago)
+3. SYSTEM FOR EXTRACTING AND QUANTIFYING STATISTICAL PROBLEMS IN DOCUMENTS. Inventors: ACUNA, Daniel Ernesto; MONSALVE, Elizabeth Exter. Application Number: PCT/US2024/046747. Publication Date: March 20, 2025.
+4. SYSTEM AND METHOD FOR EVALUATING THE QUALITY OF VISUAL REPRESENTATIONS. Inventors: ACUNA, Daniel; ZHUANG, Han; BRINGHAM, John C. Application Number: PCT/US2025/017808. Publication Date: September 4, 2025.
+5. MULTI-AGENT MULTI-MODAL SCIENTIFIC REVIEW GENERATION WITH EXTERNAL KNOWLEDGE. Inventors: WANG, Guanchao; TAECHOYOTIN, Pawin; ZENG, Tong; SIDES, Bradley; ACUNA, Daniel Ernesto. Application Number: US 63/718,281. Filing Date: November 8, 2024.
+Academic service
+* Member of Program Committee of the 9th Atlanta Conference on Science and Innovation Policy (hosted by the Georgia Institute of Technology)
+* Member of Program Committee for the 9th International Conference on Computational Social Science (IC2S2) (hosted by the University of Copenhagen)
+* Program Committee Co-Chair for the 2nd International Conference on Science of Science and Innovation (hosted by Northwestern University)
+* Organizer of ORI-funded Data2Graph and Text Paraphrasing competitions at Eval.ai (http://competition.cri-conf.org/)
+* 2022-present: Member of the ACM Diversity, Equity, and Inclusion (DEI) Council leading the Social Justice in Publications, Reviews, Awards, & Research focus.
+* Co-Organizer Data-Driven Science of Science workshop at KDD 2022, August 14 - 18, 2022
+* Co-Organizer of them NSF-funded Science of Science Summer School (S4) 2021 and 2022, virtually hosted by Syracuse University, Syracuse, NY (https://s4.scienceofscience.org)
+* Organizer of the ORI-funded Computational Research Integrity Conference (CRICONF) 2021 and 2023, Washington, DC (https://cri-conf.org)
+* Organizer of iConference 2021 workshop: Machine Learning and Artificial Intelligence for Science of Science and Computational Discovery: Principles, Applications, and Future Opportunities (https://scienceofscience.org/workshops/)
+* Editorial Board: Journal of Social Computing (IEEE Xplore),  Humanities & Social Sciences Communications (Springer Nature)
+* Committee member: 2nd Workshop on Scholarly Document Processing 2021 (https://2021.naacl.org/) 
+* Member of the Data Science Leadership of the Academic Data Science Alliance (ADSA)
+* Associate Chair: Late-Breaking Work CHI 2017
+* Reviewer for: Nature Communications, Scientometrics, Journal of Informetrics, Research Policy, IEEE Transactions on Human-Machine Systems, Journal of the Royal Society Interface, Research Evaluation, Operations Research, PLoS Computational Biology, PLoS ONE, NIPS 2009, NIPS 2010, CogSci 2009
+* Ad-hoc reviewer: NSF's Science of Science and Innovation Policy, Department of Energy Office of Science’s Office of Advanced Scientific Computing Research
+
+
+CU Boulder’s Service
+* 2025 - Present: Advisory Committee for Student Health, Wellness and Flourishing Initiative
+* 2025 - 2026: Graduate Committee (CS) Partial contribution to PhD recruitment
+* 2023 - 2024: Chair of NLP Search Committee
+* 2022-: Graduate Committee
+* 2022-: Participant of the Graduate School DEAI Summit and Subsequent Meetings
+
+
+Syracuse University’s Service
+* 2021-2022: Research Technology Committee
+* 2020-2021: ADS Program Committee, Doctoral Program Committee
+* 2019-2020: ADS Program Committee, Doctoral Program Committee, BLIST adviser
+* 2018-2019: Doctoral Program Committee, Black and Latinx Information Science and Technology Society (BLISTS)
+* 2017-2018: Doctoral Program Committee, Personnel
+
+
+Media
+* Our work on Estimating the predictability of questionable open-access journals has received widespread attention in:
+   * Science: AI tool labels more than 1000 journals as ‘questionable’ for possibly shady practices
+   * Nature: AI flags 1000s of ‘predatory’ journals: what now?
+   * The Scientist: AI Helps Flag Potentially Problematic Journals for the First Time
+   * ScienceDaily: New AI tool identifies 1,000+ questionable scientific journals
+   * The Register: AI spies questionable science journals
+   * Technology Networks: Changing the Landscape of Screening: AI-Powered ASMS Ligand Identification
+   * Digital Journal: AI clamps down on ‘fake science’ journals
+   * CU Boulder Today: New AI tool identifies 1,000+ questionable scientific journals
+* Interview for The New Yorker (2021) “How a Sharp-Eyed Scientist Became Biology’s Image Detective” https://www.newyorker.com/science/elements/how-a-sharp-eyed-scientist-became-biologys-image-detective
+* Interview for Nature News (2020) “Pioneering duplication detector trawls thousands of coronavirus preprints” https://www.nature.com/articles/d41586-020-02161-3
+* Mention in Nature Machine Learning Editorial (2020) “A match for virtual conferences” https://www.nature.com/articles/s42256-020-0182-5
+* Mention in Nature News  (2020) “Publishers launch joint effort to tackle altered images in research papers” https://www.nature.com/articles/d41586-020-01410-9
+* Nature Feature interview about Elisabeth Bik (2020) “Meet this super-spotter of duplicated images in science papers” https://www.nature.com/articles/d41586-020-01363-z
+* Interview for Nature News (2018) "Researchers have finally created a tool to spot duplicated images across thousands of papers" https://www.nature.com/articles/d41586-018-02421-3 
+* Interviews: Nature Podcast, The Chronicle of Higher Education, NPR Science Friday, The Scientists, The Daily Orange, Nature Editorial, Wired, Phys.org, BioTechniques, 
+
+
+Students and committees
+Postdoctoral advisor (1 student): Qing Ke, Ph.D. (now at the City University of Hong Kong in Department of Data Science)
+Visiting scholar (1 student): Tong Zeng, School of Information Management, Nanjing University (Fall 2017 - Spring 2021)
+Ph.D. advisor (5 students): Yifan Tian (since Fall 2025), Christopher Ebuka Ojukwu (since Fall 2024), Pawin Taechoyotin (CU Boulder, since 2024), Almene De Meran Meguimtsop (CU Boulder), Carolina Chávez-Ruelas (CU Boulder, since 2024), Meysam Varasteh (CU Boulder, from 2023 to 2024), Han Zhuang (graduated Spring 2023), Lizhen Liang (graduated Spring 2025) from iSchool, Syracuse University
+Ph.D. thesis committees (6 students): Sikana Tanupabrungsun (defended 2016), Ivan Shamshurin (defended 2019), Mahboobeh Harandi (EOC only), Yingya Li (defended 2022), Yisi Sang (defended 2022), Alain Shema (defended 2022), Yuheun Kim (first year advisor), Hunter Wapman (CU Boulder)
+Research practica (5 students): Dipto Das, Research Assistant, iSchool, Fall 2019; Sarah Bratt, Research Practicum, iSchool, Spring 2018; Alex Smith, Graduate Assistant, Teaching and Research Practica, iSchool (Fall 2017-Spring 2018); Mahboobeh Harandi, iSchool, Research Practicum, Spring 2017; Alain Shema, Graduate Assistant, Teaching and Research Practica (Fall 2016 - Spring 2018)
+Master’s students (23 students): Tzu-Yang (Peter) Huang, Faculty Engagement Scholar, iSchool, since Fall 2020; Hanlin Zhang, Computer Science, Fall 2019 - Spring 2021; Jian Jian, iSchool, Spring 2020 - Spring 2021; Rashika Singh, Faculty Engagement Scholar, iSchool, Fall 2019 - Spring 2021; Sourabh Ghosh, Faculty Engagement Scholar, iSchool, Fall 2019 - Fall 2020; Megha Ramesh Jakhotia, Faculty Engagement Scholar, previously with prof. Yang Wang, Fall 2019 - Spring 2020; Ziyue (Alan) Xiang, Computer Science, Fall 2018 - Spring 2020, now a Ph.D. student at Purdue University; Ananth Raj GV, iSchool, Spring 2019 - Spring 2020, a data scientist with Bank of America; Omkar Buchade, Computer Science, since Fall 2018 (in Summer 2019 internship with CBS Interactive); Mengyu (Mike) Liu, Computer Science, Fall 2018 - Summer 2019; Priya Matnani, iSchool (IM with CAS in Data Science), Faculty Engagement Scholar, Fall 2017 - Spring 2019 (Summer 2018 internship at Airbnb, San Francisco), data scientist at Airbnb; Xinxuan Wei, iSchool, Spring 2018 - Spring 2019, data scientist in Shanghai, China; Woojin Park, iSchool (Applied Data Science program), Faculty Engagement Scholar, Fall 2018 - Spring 2019, currently at CMU; Zexin Yao, Computer Science, Spring 2018 - Spring 2019 (Summer 2018 internship at NetEase Games, Guangzhou City, China) - will be a software engineer for Google starting June 2019; Puzhen (Price) Qian, Computer Science, Fall 2018 - Spring 2019; Shloak Gupta, iSchool, Fall 2018; Kartik Nagre, iSchool, Fall 2016 - Spring 2018, Data Scientist at NewtonX; Ziyi Qiu, Computer Engineering, Summer 2017 - Spring 2018, looking for positions in Data Science; Shengjun Zhang, MS (2017), iSchool, Bytedance Inc.; Zhida Zhao, MS (2017), iSchool, looking for positions in Data Science; Manas Sikri, MS (2017), iSchool, Goldman Sachs; Shrutik Katchhi, MS (2017), iSchool, Ernst & Young
+
+
+Software tools
+* ReviewerZero AI (https://reviewerzero.ai)
+* Exploratory Innovator of Literature Networks (https://eileen.io): Recommendation system for scientific articles. Close to 3,000 users since its launch in 2017
+* Dr. Figures. Figure element reuse detection (potential scientific fraud detection) (https://beta.drfigures.com) Currently being tried by journals, offices of research integrity, scientists, and other institutions.
+
+
+version: Feb 1, 2026

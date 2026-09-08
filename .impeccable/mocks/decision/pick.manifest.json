@@ -1,0 +1,28 @@
+{
+  "direction": "model-pick",
+  "label": "The scientific atlas",
+  "stage": "decision-round",
+  "approved": false,
+  "assets": [
+    {
+      "path": ".impeccable/mocks/decision/pick.png",
+      "role": "Full-fidelity desktop homepage direction comp",
+      "format": "png",
+      "width": 1505,
+      "height": 1045,
+      "alpha_required": false,
+      "production": "built-in image_gen",
+      "prompt": ".impeccable/mocks/decision/pick.prompt.txt",
+      "sidecar": ".impeccable/mocks/decision/pick.png.json",
+      "prompt_embedded_and_verified": true,
+      "visually_inspected": true
+    }
+  ],
+  "prospective_implementation_media": [
+    {"ingredient": "Navigation, heading, biographical content, actions, publication citations", "medium": "Semantic HTML/CSS"},
+    {"ingredient": "Daniel Acuña portrait", "medium": "Existing supplied raster", "source": "assets/images/profile_pic.png"},
+    {"ingredient": "Interactive research map with a small countable set of theme nodes and labels", "medium": "Accessible semantic HTML/SVG", "note": "Conceptual navigation; not empirical network data. The 2012 scientific-career paper belongs to the Science of science theme; do not literalize its generated connector."},
+    {"ingredient": "Blue fields, thin rules, gold accents", "medium": "CSS"}
+  ],
+  "scope_note": "This deliverable is a decision card only. It conveys no approval; no UI source files were edited."
+}

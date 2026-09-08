@@ -34,3 +34,12 @@ Gemfile.lock
 node_modules
 npm-debug.log*
 .idea
+
+# Local runtime and review output
+.venv/
+tmp/
+output/
+.impeccable/review/
+.impeccable/config.local.json
+.impeccable/questions/
+__pycache__/

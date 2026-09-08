@@ -1,0 +1,23 @@
+{
+  "task": "User-requested ASCII and dither homepage portrait",
+  "selected_asset": "assets/images/daniel-acuna-ascii.png",
+  "dimensions": {"width": 1122, "height": 1402},
+  "format": "PNG",
+  "transparency": false,
+  "generation_mode": "built-in image_gen",
+  "source": "assets/images/profile_pic.png",
+  "prompt_sidecar": "assets/images/daniel-acuna-ascii.png.json",
+  "exact_prompt_embedded_and_verified": true,
+  "visually_inspected": true,
+  "likeness": "Recognizable Daniel Acuña, with original glasses, smile, hair, mustache, goatee, collar, and tie",
+  "texture": "Dense small glyph forms and ordered stipple produce the entire face and torso; lower shoulders dissolve into sparse characters",
+  "material": "Generated raster artwork; use as an image with concise descriptive alt text",
+  "crop_notes": "Preserve full 4:5 composition where possible; crown is inset and lower shoulders already dissolve. Do not crop the facial landmarks.",
+  "css_integration_note": "Generated dark ground is approximately #02493e, slightly darker than hero #064f46; mix-blend-mode: lighten suppresses that darker background while retaining bright glyphs. Verify visually on the real page.",
+  "limitations": [
+    "Not editable ASCII text or deterministic pixel-to-glyph transcription",
+    "Background RGB values vary subtly rather than being exact #064f46",
+    "Native dimensions are 1122×1402 rather than requested 1800×2250"
+  ],
+  "scope": "Asset production only; no site source edits"
+}

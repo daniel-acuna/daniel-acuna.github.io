@@ -15,7 +15,7 @@ Dr. Acuna is an Assistant Professor in the School of Information Studies
 at Syracuse University. He currently
 works on mathematical and computational models of scientific discovery, predictability,
 and integrity. Please take a moment to look
-at his [background](/about/), [research](/research/), and [recent grants](/funding/).
+at his [background](/), [research](/research/), and [recent grants](/funding/).
 
 Professor Acuna teaches courses for the 
 Applied Data Science 
@@ -24,7 +24,7 @@ the course IST 718: Big Data Analytics.
 
 Past Master's students have done internships in Silicon Valley (e.g., Airbnb, Google), 
 are working in major consulting companies (e.g., Ernst & Young,  Goldman Sachs), and are 
-broadly working as data scientists. Please see the [People section](/people/). 
+broadly working as data scientists. Please see the [People section](https://scienceofscience.org/people/).
 
 ## About the position
  

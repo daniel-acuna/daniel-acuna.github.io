@@ -1,0 +1,51 @@
+{
+  "integrity": {
+    "label": "Research integrity",
+    "short_label": "Integrity",
+    "description": "Trustworthy research: figure and journal quality, citation practices, review bias, reproducibility, and responsible AI.",
+    "aliases": [
+      "integrity",
+      "research integrity",
+      "scientific integrity"
+    ],
+    "count": 18
+  },
+  "discovery": {
+    "label": "Peer review & discovery",
+    "short_label": "Discovery",
+    "description": "Scientific peer review, research recommendation, and computational tools for finding and interpreting scholarly information.",
+    "aliases": [
+      "discovery",
+      "computational discovery",
+      "peer review and discovery",
+      "peer review and computational discovery"
+    ],
+    "count": 24
+  },
+  "ecosystem": {
+    "label": "Science of science",
+    "short_label": "Ecosystem",
+    "description": "How careers, collaboration, funding, recognition, and scholarly infrastructure shape science.",
+    "aliases": [
+      "science of science",
+      "ecosystem",
+      "research ecosystem",
+      "scientometrics",
+      "bibliometrics",
+      "science"
+    ],
+    "count": 33
+  },
+  "foundations": {
+    "label": "Cognition & methods",
+    "short_label": "Methods",
+    "description": "Foundational work in learning, decision-making, neuroscience, human–computer interaction, and computational methods.",
+    "aliases": [
+      "cognition and methods",
+      "cognition",
+      "foundations",
+      "methods"
+    ],
+    "count": 25
+  }
+}

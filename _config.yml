@@ -19,7 +19,7 @@ locale                   : "en"
 title                    : "Daniel Acuña"
 title_separator          : "|"
 name                     : "Daniel Acuña"
-description              : "Science of science research"
+description              : "Daniel Acuña · Science of science, research integrity, and AI for discovery at the University of Colorado Boulder."
 url                      : "https://acuna.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "daniel-acuna/daniel-acuna.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -146,6 +146,14 @@ include:
   - .htaccess
   - _pages
 exclude:
+  - PRODUCT.md
+  - DESIGN.md
+  - scripts
+  - requirements-pdf.txt
+  - output
+  - .impeccable
+  - assets/fonts/Archivo.ttf
+  - assets/fonts/pdf
   - "*.sublime-project"
   - "*.sublime-workspace"
   - vendor
@@ -207,8 +215,6 @@ sass:
 
 # Outputting
 permalink: /:categories/:title/
-paginate: 10 # amount of posts to show
-paginate_path: /page:num/
 timezone: "America/Denver" # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 

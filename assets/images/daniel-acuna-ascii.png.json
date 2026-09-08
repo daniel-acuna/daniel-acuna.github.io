@@ -1,0 +1,37 @@
+{
+  "prompt": "Edit the supplied real photograph into one polished, high-resolution ASCII and ordered-dither portrait artwork for the front page of Daniel Acuña's academic website.\n\nINPUT AND IDENTITY LOCK:\nImage 1 is the edit target and the sole source of the person. Preserve Daniel's recognizable facial identity, face proportions, smiling expression with visible teeth, head angle, dark swept hair, rectangular eyeglasses, mustache and goatee, blue-suit silhouette, shirt collar, and tie exactly as they appear in that photograph. In particular, keep his actual glasses; do not invent a new face, different hairstyle, beard, head angle, or expression. Show the same head and upper torso, with the full crown of his hair safely inside the frame. His gaze and pose stay the same.\n\nOUTPUT COMPOSITION:\nCreate a striking vertical 4:5 portrait, approximately 1800 × 2250 pixels, suitable for a large homepage feature. Center the head and upper torso; the face occupies the upper-middle portion and is large enough to read immediately when the complete image is displayed at 400px wide. Keep a little breathing room above the hair and beside the shoulders. Replace all photographic background scenery with a perfectly flat, uniform deep-green ground, exact sRGB #064f46, extending continuously to every image edge. Let the shoulders and lower jacket resolve into deliberately sparse individual glyphs near the bottom instead of a hard rectangular crop. The image is an artwork asset, not a website screenshot: no interface, layout, frame, labels, logo, or typography other than the glyphs that construct the portrait.\n\nMEDIUM AND CRAFT:\nThe entire visible person must be built from thousands of genuinely recognizable, small, crisp, monospaced ASCII characters and fine ordered stipple/dither marks. It should look like an exquisitely computed tonal portrait rendered on a precise terminal character grid. Use the changing density and brightness coverage of ASCII symbols such as . : ; - + = * # % @ / and | to form the facial values, with carefully organized micro-dither between glyphs. Use a disciplined, very fine character grid: roughly 160–220 character columns across the image, many hundreds of rows. Do not use large novelty letters. Every foreground mark is a crisp glyph or tiny dither dot. Close inspection must reveal real character shapes and controlled discrete stipple, while from a distance the portrait must reconstruct Daniel's face accurately. Preserve especially the outline of his glasses, his eyes and smile, cheek contours, hairline, collar, and tie. Keep the eyes detailed and human; do not hollow them into black pits. Do not overlay characters on a smooth photograph. There must be no smooth photographic skin, no airbrushed regions, no continuous-tone face, and no gradients. All tonal variation comes only from spatial density of discrete marks. Crisp intentional pixel-level edges, confident hierarchy of light, accurate photographic likeness translated into a graphic medium.\n\nCOLOR:\nStrictly two-tone: pale lime #e5f0ca glyphs and stipple on deep green #064f46. Fine edge antialiasing may interpolate these colors only. No white, blue, black, pink, or warm sepia. The face has rich value through glyph density, not additional colors. Keep the surrounding field and corners completely uniform #064f46 so the asset visually disappears into a homepage with that exact background.\n\nEXCLUSIONS:\nNo photographic fragments, no blurred halftone, no smooth gradients, no shiny rendering, no painterly brushwork, no generic stock portrait look, no outline tracing alone, no QR-code blocks, no huge pixel squares, no decorative binary rain. Do not add readable words, code snippets, statistics, captions, logos, watermarks, borders, or a frame. No invented accessories. Do not change his identity.\n\nFINISH:\nA technically precise, memorable, beautiful computational portrait: the warmth and specificity of the real person remain clear, while the whole image is unmistakably dense ASCII and fine ordered dither. Produce the finished standalone raster asset.",
+  "approved": false,
+  "status": "complete",
+  "use_case": "identity-preserve",
+  "intended_dimensions": {
+    "width": 1800,
+    "height": 2250
+  },
+  "provenance": {
+    "mode": "built-in image_gen",
+    "reference_image": "assets/images/profile_pic.png",
+    "reference_role": "Edit target: user-provided real photograph; preserve facial identity, expression, head angle, hair, glasses, clothing silhouette",
+    "requested_by": "User requested stunning ASCII art and dithering of their picture for the front page",
+    "palette": [
+      "#064f46",
+      "#e5f0ca"
+    ],
+    "generated_source": "/Users/danielacuna/.codex/generated_images/01a07f52-fc11-7922-b288-481e18826a7e/exec-235a7087-25db-4355-b73c-ded5e4d13496.png",
+    "prompt_embedded": true
+  },
+  "actual_dimensions": {
+    "width": 1122,
+    "height": 1402
+  },
+  "validation": {
+    "portrait_identity": "Recognizable likeness; glasses, smiling teeth, hair, goatee, head angle, shirt and tie preserved",
+    "texture": "Dense small character forms and discrete dither, no smooth photo regions",
+    "framing": "Centered head and upper torso; full hair crown; lower shoulders resolve into sparse glyphs",
+    "actual_background_dominant_hex": "#02493e",
+    "limitations": [
+      "Generated background varies subtly around #02493e, darker than requested #064f46; CSS mix-blend-mode:lighten can blend the dark ground into the hero",
+      "Native generation dimensions are 1122 by 1402 rather than requested 1800 by 2250",
+      "Raster depiction of ASCII/dither; it is not editable text or a deterministic transcription"
+    ]
+  }
+}

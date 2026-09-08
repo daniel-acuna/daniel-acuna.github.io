@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-08T05:59:53.675908Z",
+  "title": "Design System: Daniel Acuña’s academic website",
+  "extensions": {
+    "colorMeta": {
+      "green": {
+        "role": "primary",
+        "displayName": "Symposium green",
+        "tonalRamp": [
+          "oklch(15.00% 0.06673 181.64)",
+          "oklch(26.43% 0.06673 181.64)",
+          "oklch(37.86% 0.06673 181.64)",
+          "oklch(49.29% 0.06673 181.64)",
+          "oklch(60.71% 0.06673 181.64)",
+          "oklch(72.14% 0.06673 181.64)",
+          "oklch(83.57% 0.06673 181.64)",
+          "oklch(95.00% 0.06673 181.64)"
+        ]
+      },
+      "green-deep": {
+        "role": "primary",
+        "displayName": "Deep symposium green",
+        "tonalRamp": [
+          "oklch(15.00% 0.05692 182.30)",
+          "oklch(26.43% 0.05692 182.30)",
+          "oklch(37.86% 0.05692 182.30)",
+          "oklch(49.29% 0.05692 182.30)",
+          "oklch(60.71% 0.05692 182.30)",
+          "oklch(72.14% 0.05692 182.30)",
+          "oklch(83.57% 0.05692 182.30)",
+          "oklch(95.00% 0.05692 182.30)"
+        ]
+      },
+      "lime": {
+        "role": "secondary",
+        "displayName": "Pale lime",
+        "tonalRamp": [
+          "oklch(15.00% 0.05134 120.52)",
+          "oklch(26.43% 0.05134 120.52)",
+          "oklch(37.86% 0.05134 120.52)",
+          "oklch(49.29% 0.05134 120.52)",
+          "oklch(60.71% 0.05134 120.52)",
+          "oklch(72.14% 0.05134 120.52)",
+          "oklch(83.57% 0.05134 120.52)",
+          "oklch(95.00% 0.05134 120.52)"
+        ]
+      },
+      "lavender": {
+        "role": "tertiary",
+        "displayName": "Lavender",
+        "tonalRamp": [
+          "oklch(15.00% 0.09678 292.75)",
+          "oklch(26.43% 0.09678 292.75)",
+          "oklch(37.86% 0.09678 292.75)",
+          "oklch(49.29% 0.09678 292.75)",
+          "oklch(60.71% 0.09678 292.75)",
+          "oklch(72.14% 0.09678 292.75)",
+          "oklch(83.57% 0.09678 292.75)",
+          "oklch(95.00% 0.09678 292.75)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Reading paper",
+        "tonalRamp": [
+          "oklch(15.00% 0.00798 114.22)",
+          "oklch(26.43% 0.00798 114.22)",
+          "oklch(37.86% 0.00798 114.22)",
+          "oklch(49.29% 0.00798 114.22)",
+          "oklch(60.71% 0.00798 114.22)",
+          "oklch(72.14% 0.00798 114.22)",
+          "oklch(83.57% 0.00798 114.22)",
+          "oklch(95.00% 0.00798 114.22)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Green ink",
+        "tonalRamp": [
+          "oklch(15.00% 0.04433 179.20)",
+          "oklch(26.43% 0.04433 179.20)",
+          "oklch(37.86% 0.04433 179.20)",
+          "oklch(49.29% 0.04433 179.20)",
+          "oklch(60.71% 0.04433 179.20)",
+          "oklch(72.14% 0.04433 179.20)",
+          "oklch(83.57% 0.04433 179.20)",
+          "oklch(95.00% 0.04433 179.20)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted green text",
+        "tonalRamp": [
+          "oklch(15.00% 0.03167 163.33)",
+          "oklch(26.43% 0.03167 163.33)",
+          "oklch(37.86% 0.03167 163.33)",
+          "oklch(49.29% 0.03167 163.33)",
+          "oklch(60.71% 0.03167 163.33)",
+          "oklch(72.14% 0.03167 163.33)",
+          "oklch(83.57% 0.03167 163.33)",
+          "oklch(95.00% 0.03167 163.33)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Paper divider",
+        "tonalRamp": [
+          "oklch(15.00% 0.02020 135.84)",
+          "oklch(26.43% 0.02020 135.84)",
+          "oklch(37.86% 0.02020 135.84)",
+          "oklch(49.29% 0.02020 135.84)",
+          "oklch(60.71% 0.02020 135.84)",
+          "oklch(72.14% 0.02020 135.84)",
+          "oklch(83.57% 0.02020 135.84)",
+          "oklch(95.00% 0.02020 135.84)"
+        ]
+      },
+      "light-line": {
+        "role": "neutral",
+        "displayName": "Dark-field divider",
+        "tonalRamp": [
+          "oklch(15.00% 0.04071 169.90)",
+          "oklch(26.43% 0.04071 169.90)",
+          "oklch(37.86% 0.04071 169.90)",
+          "oklch(49.29% 0.04071 169.90)",
+          "oklch(60.71% 0.04071 169.90)",
+          "oklch(72.14% 0.04071 169.90)",
+          "oklch(83.57% 0.04071 169.90)",
+          "oklch(95.00% 0.04071 169.90)"
+        ]
+      },
+      "focus-violet": {
+        "role": "tertiary",
+        "displayName": "Focus violet",
+        "tonalRamp": [
+          "oklch(15.00% 0.15849 293.42)",
+          "oklch(26.43% 0.15849 293.42)",
+          "oklch(37.86% 0.15849 293.42)",
+          "oklch(49.29% 0.15849 293.42)",
+          "oklch(60.71% 0.15849 293.42)",
+          "oklch(72.14% 0.15849 293.42)",
+          "oklch(83.57% 0.15849 293.42)",
+          "oklch(95.00% 0.15849 293.42)"
+        ]
+      },
+      "heading-violet": {
+        "role": "tertiary",
+        "displayName": "Heading violet",
+        "tonalRamp": [
+          "oklch(15.00% 0.10887 294.26)",
+          "oklch(26.43% 0.10887 294.26)",
+          "oklch(37.86% 0.10887 294.26)",
+          "oklch(49.29% 0.10887 294.26)",
+          "oklch(60.71% 0.10887 294.26)",
+          "oklch(72.14% 0.10887 294.26)",
+          "oklch(83.57% 0.10887 294.26)",
+          "oklch(95.00% 0.10887 294.26)"
+        ]
+      },
+      "inset-sage": {
+        "role": "neutral",
+        "displayName": "Inset sage",
+        "tonalRamp": [
+          "oklch(15.00% 0.01554 126.83)",
+          "oklch(26.43% 0.01554 126.83)",
+          "oklch(37.86% 0.01554 126.83)",
+          "oklch(49.29% 0.01554 126.83)",
+          "oklch(60.71% 0.01554 126.83)",
+          "oklch(72.14% 0.01554 126.83)",
+          "oklch(83.57% 0.01554 126.83)",
+          "oklch(95.00% 0.01554 126.83)"
+        ]
+      },
+      "topic-line": {
+        "role": "neutral",
+        "displayName": "Topic divider",
+        "tonalRamp": [
+          "oklch(15.00% 0.03677 136.06)",
+          "oklch(26.43% 0.03677 136.06)",
+          "oklch(37.86% 0.03677 136.06)",
+          "oklch(49.29% 0.03677 136.06)",
+          "oklch(60.71% 0.03677 136.06)",
+          "oklch(72.14% 0.03677 136.06)",
+          "oklch(83.57% 0.03677 136.06)",
+          "oklch(95.00% 0.03677 136.06)"
+        ]
+      },
+      "topic-muted": {
+        "role": "neutral",
+        "displayName": "Inactive topic text",
+        "tonalRamp": [
+          "oklch(15.00% 0.04682 154.24)",
+          "oklch(26.43% 0.04682 154.24)",
+          "oklch(37.86% 0.04682 154.24)",
+          "oklch(49.29% 0.04682 154.24)",
+          "oklch(60.71% 0.04682 154.24)",
+          "oklch(72.14% 0.04682 154.24)",
+          "oklch(83.57% 0.04682 154.24)",
+          "oklch(95.00% 0.04682 154.24)"
+        ]
+      },
+      "evidence-muted": {
+        "role": "neutral",
+        "displayName": "Evidence metadata",
+        "tonalRamp": [
+          "oklch(15.00% 0.05011 152.45)",
+          "oklch(26.43% 0.05011 152.45)",
+          "oklch(37.86% 0.05011 152.45)",
+          "oklch(49.29% 0.05011 152.45)",
+          "oklch(60.71% 0.05011 152.45)",
+          "oklch(72.14% 0.05011 152.45)",
+          "oklch(83.57% 0.05011 152.45)",
+          "oklch(95.00% 0.05011 152.45)"
+        ]
+      },
+      "reader-stage": {
+        "role": "neutral",
+        "displayName": "PDF stage",
+        "tonalRamp": [
+          "oklch(15.00% 0.00861 128.56)",
+          "oklch(26.43% 0.00861 128.56)",
+          "oklch(37.86% 0.00861 128.56)",
+          "oklch(49.29% 0.00861 128.56)",
+          "oklch(60.71% 0.00861 128.56)",
+          "oklch(72.14% 0.00861 128.56)",
+          "oklch(83.57% 0.00861 128.56)",
+          "oklch(95.00% 0.00861 128.56)"
+        ]
+      },
+      "reader-control-line": {
+        "role": "neutral",
+        "displayName": "PDF control border",
+        "tonalRamp": [
+          "oklch(15.00% 0.04394 139.67)",
+          "oklch(26.43% 0.04394 139.67)",
+          "oklch(37.86% 0.04394 139.67)",
+          "oklch(49.29% 0.04394 139.67)",
+          "oklch(60.71% 0.04394 139.67)",
+          "oklch(72.14% 0.04394 139.67)",
+          "oklch(83.57% 0.04394 139.67)",
+          "oklch(95.00% 0.04394 139.67)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "PDF paper",
+        "tonalRamp": [
+          "oklch(15.00% 0.00000 0.00)",
+          "oklch(26.43% 0.00000 0.00)",
+          "oklch(37.86% 0.00000 0.00)",
+          "oklch(49.29% 0.00000 0.00)",
+          "oklch(60.71% 0.00000 0.00)",
+          "oklch(72.14% 0.00000 0.00)",
+          "oklch(83.57% 0.00000 0.00)",
+          "oklch(95.00% 0.00000 0.00)"
+        ]
+      },
+      "course-line": {
+        "role": "neutral",
+        "displayName": "Course divider",
+        "tonalRamp": [
+          "oklch(15.00% 0.05058 126.41)",
+          "oklch(26.43% 0.05058 126.41)",
+          "oklch(37.86% 0.05058 126.41)",
+          "oklch(49.29% 0.05058 126.41)",
+          "oklch(60.71% 0.05058 126.41)",
+          "oklch(72.14% 0.05058 126.41)",
+          "oklch(83.57% 0.05058 126.41)",
+          "oklch(95.00% 0.05058 126.41)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home identity; responsive overrides retain the poster treatment."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Interior page titles."
+      },
+      "section": {
+        "displayName": "Section",
+        "purpose": "Publication section headings; other sections have contextual sizes."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Publication titles in the default archive row."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default reading prose."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Persistent filter labels."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Primary, lavender, and outline actions."
+      },
+      "citation": {
+        "displayName": "Citation",
+        "purpose": "Selectable BibTeX blocks."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Shared easing for icon movement and topic reveal."
+      },
+      {
+        "name": "button-colors",
+        "value": "background .2s, color .2s",
+        "purpose": "Primary, lavender, and outline hover."
+      },
+      {
+        "name": "icon-shift",
+        "value": "transform .25s var(--ease)",
+        "purpose": "Move linked arrow icons horizontally by 3px on hover."
+      },
+      {
+        "name": "topic-change",
+        "value": "topic-change .45s var(--ease)",
+        "purpose": "Reveal from clip-path inset(0 0 10% 0) and blur(2px) to inset(0) and blur(0)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media (prefers-reduced-motion: reduce)",
+        "purpose": "Disable animations and transitions; set scroll-behavior:auto. Back-to-top also chooses instant scrolling."
+      },
+      {
+        "name": "portrait-assembly",
+        "value": "2400ms",
+        "purpose": "Displaced character bands assemble the user-requested ASCII portrait, then drawing stops at rest. Replay restarts this entrance."
+      },
+      {
+        "name": "portrait-pointer-decay",
+        "value": "intensity *= pow(0.94, elapsed / 16.67); threshold 0.005",
+        "purpose": "A localized pointer displacement and ripple settle fully; touch movement is ignored to preserve scrolling."
+      },
+      {
+        "name": "portrait-replay-icon",
+        "value": "transform .25s var(--ease); rotate(60deg)",
+        "purpose": "The replay control rotates its glyph on hover."
+      },
+      {
+        "name": "portrait-fallback",
+        "value": "prefers-reduced-motion: reduce; unavailable or lost WebGL; print",
+        "purpose": "Keep or restore the accessible static ASCII image. Hidden-page and offscreen states pause drawing."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-display-min",
+        "value": "1600px"
+      },
+      {
+        "name": "compact-desktop-max",
+        "value": "1050px"
+      },
+      {
+        "name": "navigation-and-rails-max",
+        "value": "800px"
+      },
+      {
+        "name": "stacked-mobile-max",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Square primary action, with a darker hover state and moving directional icon.",
+      "html": "<div class=\"ds-root\"><a class=\"ds-button\" href=\"/assets/pdf/daniel_acuna_CV.pdf\" download>Download PDF <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M12 3v12m-5-5 5 5 5-5M5 16v4h14v-4\"/></svg></a></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-icon{flex:none; display:inline-block; vertical-align:middle; margin-left:.25em}.ds-root a .ds-icon,.ds-root button .ds-icon{transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-root a:hover .ds-icon,.ds-root button:hover .ds-icon{transform:translateX(3px)}.ds-button{display:inline-flex; align-items:center; justify-content:space-between; gap:22px; min-height:48px; padding:12px 21px; background:var(--green,#064f46); color:var(--paper,#f6f7f1); border:1px solid transparent; text-decoration:none; font-size:15px; font-weight:500; transition:background .2s,color .2s}.ds-button:hover{background:var(--green-deep,#033e37); text-decoration:none}"
+    },
+    {
+      "name": "Lavender button",
+      "kind": "button",
+      "refersTo": "button-lavender",
+      "description": "The CV action against green, with lime hover and a lavender focus outline.",
+      "html": "<div class=\"ds-root\"><a class=\"ds-button ds-button-lavender\" href=\"/cv/\">Curriculum vitae <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12h16m-6-6 6 6-6 6\"/></svg></a></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-icon{flex:none; display:inline-block; vertical-align:middle; margin-left:.25em}.ds-root a .ds-icon,.ds-root button .ds-icon{transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-root a:hover .ds-icon,.ds-root button:hover .ds-icon{transform:translateX(3px)}.ds-button{display:inline-flex; align-items:center; justify-content:space-between; gap:22px; min-height:48px; padding:12px 21px; background:var(--green,#064f46); color:var(--paper,#f6f7f1); border:1px solid transparent; text-decoration:none; font-size:15px; font-weight:500; transition:background .2s,color .2s}.ds-button:hover{background:var(--green-deep,#033e37); text-decoration:none}.ds-button-lavender{background:var(--lavender,#b6a9ed); color:var(--green-deep,#033e37)}.ds-button-lavender:hover{background:var(--lime,#e5f0ca); color:var(--green-deep,#033e37)}.ds-root{padding:20px;background:var(--green,#064f46);}.ds-root :focus-visible{outline-color:var(--lavender,#b6a9ed);}"
+    },
+    {
+      "name": "Outline button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Transparent action with a green border; hover fills with deep green.",
+      "html": "<div class=\"ds-root\"><button class=\"ds-button ds-button-outline\" type=\"button\">Clear filters</button></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-icon{flex:none; display:inline-block; vertical-align:middle; margin-left:.25em}.ds-root a .ds-icon,.ds-root button .ds-icon{transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-root a:hover .ds-icon,.ds-root button:hover .ds-icon{transform:translateX(3px)}.ds-button{display:inline-flex; align-items:center; justify-content:space-between; gap:22px; min-height:48px; padding:12px 21px; background:var(--green,#064f46); color:var(--paper,#f6f7f1); border:1px solid transparent; text-decoration:none; font-size:15px; font-weight:500; transition:background .2s,color .2s}.ds-button:hover{background:var(--green-deep,#033e37); text-decoration:none}.ds-button-outline{background:transparent; color:var(--green,#064f46); border-color:var(--green,#064f46)}.ds-button-outline:hover{color:var(--paper,#f6f7f1)}"
+    },
+    {
+      "name": "Publication search and filter",
+      "kind": "input",
+      "refersTo": "search-field",
+      "description": "Persistent search and research-area labels, bottom-ruled input, and native select; the full archive also supplies year, type, and reset controls.",
+      "html": "<div class=\"ds-root\"><div class=\"ds-filter-controls\"><label for=\"ds-pub-search\">Search the research</label><div class=\"ds-search-input\"><svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 5 5\"/></svg><input id=\"ds-pub-search\" type=\"search\" placeholder=\"Title, author, or keyword\"></div><label for=\"ds-topic\">Research area</label><select id=\"ds-topic\"><option>All research areas</option><option>Research integrity</option><option>Science of science</option><option>AI for discovery</option></select></div></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-icon{flex:none; display:inline-block; vertical-align:middle; margin-left:.25em}.ds-root a .ds-icon,.ds-root button .ds-icon{transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-root a:hover .ds-icon,.ds-root button:hover .ds-icon{transform:translateX(3px)}.ds-filter-controls{display:grid; gap:9px}.ds-filter-controls label{font-size:13px; font-weight:600; margin-top:16px}.ds-filter-controls label:first-child{margin-top:0}.ds-search-input{display:flex; align-items:center; border-bottom:1px solid var(--muted,#51675c); padding:7px 0}.ds-search-input .ds-icon{width:17px; height:17px; margin:0 9px 0 0}.ds-search-input input{width:100%; min-width:0; border:0; background:none; color:var(--green,#064f46); font-size:14px; min-height:35px}.ds-search-input input::placeholder{color:var(--muted,#51675c); opacity:1}.ds-filter-controls select{background:var(--paper,#f6f7f1); border:1px solid var(--line,#cad3c6); padding:10px 27px 10px 10px; font-size:13px; color:var(--green,#064f46); width:100%; min-height:44px}@media(max-width:800px){.ds-filter-controls{grid-template-columns:1fr 1fr; gap:10px 20px}.ds-filter-controls label{margin:0; grid-column:auto}.ds-filter-controls>label:nth-of-type(1){grid-column:1/-1}.ds-filter-controls .ds-search-input{grid-column:1/-1}.ds-filter-controls>label[for=pub-year]{grid-column:1; grid-row:3}.ds-filter-controls>label[for=pub-topic]{grid-column:2; grid-row:3}.ds-filter-controls>select{grid-row:4}.ds-filter-controls>label[for=pub-format]{grid-column:1; grid-row:5}.ds-filter-controls>select#pub-format{grid-row:6}}@media(max-width:560px){.ds-filter-controls{column-gap:14px}.ds-filter-controls select{font-size:12px}.ds-filter-controls label{font-size:12px}}.ds-root{background:var(--paper,#f6f7f1);}.ds-root input{line-height:1.65;}"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "refersTo": "main-navigation",
+      "description": "Lime links on green. The live site adds a Menu disclosure at 800px and keeps its links visible without JavaScript.",
+      "html": "<div class=\"ds-root\"><nav class=\"ds-main-nav\" aria-label=\"Main navigation\"><a href=\"/research/\">Research</a><a href=\"/publications/\" aria-current=\"page\">Publications</a><a href=\"/cv/\">CV</a><a href=\"/teaching/\">Teaching</a><a href=\"/funding/\">Funding</a><a href=\"/#contact\">Contact</a></nav></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-main-nav{display:flex; align-items:center; gap:clamp(18px,2.25vw,36px)}.ds-main-nav a{font-size:15px; text-decoration:none; padding:8px 0}.ds-main-nav a[aria-current=page],.ds-main-nav a:hover{text-decoration:underline; text-underline-offset:8px}@media(max-width:1050px){.ds-main-nav{gap:19px}.ds-main-nav a{font-size:13px}}@media(max-width:800px){.ds-main-nav{width:100%; display:flex; flex-wrap:wrap; gap:5px 24px; padding-top:10px; border-top:1px solid var(--light-line,#658579)}.ds-main-nav a{font-size:14px}}.ds-root{background:var(--green,#064f46);color:var(--lime,#e5f0ca);}.ds-root :focus-visible{outline-color:var(--lavender,#b6a9ed);}"
+    },
+    {
+      "name": "Publication record",
+      "kind": "custom",
+      "refersTo": "publication-row",
+      "description": "Open record with year and type in a rail; supporting metadata moves above the title on mobile.",
+      "html": "<div class=\"ds-root\"><article class=\"ds-publication\"><div class=\"ds-pub-meta\"><span>2025</span><span>Journal article</span></div><div class=\"ds-pub-main\"><h3><a href=\"https://doi.org/10.1126/sciadv.adt2792\">Estimating the predictability of questionable open-access journals <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a></h3><p class=\"ds-pub-venue\">Science Advances · 2025</p><div class=\"ds-pub-links\"><a class=\"ds-topic-link\" href=\"/publications/?topic=integrity\">Research integrity</a></div></div></article></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-icon{flex:none; display:inline-block; vertical-align:middle; margin-left:.25em}.ds-root a .ds-icon,.ds-root button .ds-icon{transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-root a:hover .ds-icon,.ds-root button:hover .ds-icon{transform:translateX(3px)}.ds-publication{display:grid; grid-template-columns:116px minmax(0,1fr); gap:25px; border-top:1px solid var(--line,#cad3c6); padding:30px 0; scroll-margin-top:35px}.ds-pub-meta{display:flex; flex-direction:column; gap:8px; font-size:12px; line-height:1.4; color:var(--muted,#51675c)}.ds-pub-meta>span:first-child{font-size:18px; font-variant-numeric:tabular-nums; color:var(--green,#064f46)}.ds-pub-main h3{font-size:21px; line-height:1.35}.ds-pub-main h3 a{text-decoration:none}.ds-pub-main h3 a:hover{text-decoration:underline}.ds-pub-main h3 .ds-icon{width:18px; height:18px; vertical-align:baseline}.ds-pub-venue{font-size:13px; line-height:1.55; margin-top:4px}.ds-pub-links{display:flex; flex-wrap:wrap; gap:10px 20px; margin-top:17px; align-items:baseline; font-size:12px}.ds-topic-link{text-decoration:none; color:var(--muted,#51675c)}.ds-topic-link:hover{color:var(--green,#064f46); text-decoration:underline}@media(max-width:1050px){.ds-publication{grid-template-columns:80px 1fr; gap:18px}}@media(max-width:800px){.ds-publication{grid-template-columns:90px 1fr}}@media(max-width:560px){.ds-publication{display:block; padding-block:25px}.ds-pub-meta{flex-direction:row; align-items:center; gap:16px; margin-bottom:12px; font-size:11px}.ds-pub-meta>span:first-child{font-size:14px}.ds-pub-main h3{font-size:22px; line-height:1.35}.ds-pub-venue{font-size:12px}.ds-pub-links{gap:10px 15px; font-size:11px; margin-top:15px}}.ds-pub-main h3{margin:0;font-weight:600;letter-spacing:-.018em;text-wrap:balance;}.ds-pub-main p{margin-bottom:0;}"
+    },
+    {
+      "name": "Research topic control",
+      "kind": "custom",
+      "refersTo": "topic-control",
+      "description": "Ruled research-area controls on lime. aria-pressed marks selection; the live page switches its evidence panel in place.",
+      "html": "<div class=\"ds-root\"><div class=\"ds-topic-controls\"><button type=\"button\" aria-pressed=\"true\">Research integrity <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12h16m-6-6 6 6-6 6\"/></svg></button><button type=\"button\" aria-pressed=\"false\">Science of science <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12h16m-6-6 6 6-6 6\"/></svg></button><button type=\"button\" aria-pressed=\"false\">Peer review &amp; discovery <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M4 12h16m-6-6 6 6-6 6\"/></svg></button></div></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-icon{flex:none; display:inline-block; vertical-align:middle; margin-left:.25em}.ds-root a .ds-icon,.ds-root button .ds-icon{transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-root a:hover .ds-icon,.ds-root button:hover .ds-icon{transform:translateX(3px)}.ds-topic-controls{margin-top:30px; display:none}.ds-topic-controls button{border:0; border-bottom:1px solid #a7b7a0; background:none; color:var(--green,#064f46); text-align:left; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:18px 0; font-size:15px}.ds-topic-controls button[aria-pressed=true]{font-weight:650}.ds-topic-controls button[aria-pressed=false]{color:#4a6753}.ds-topic-controls button .ds-icon{visibility:hidden}.ds-topic-controls button[aria-pressed=true] .ds-icon{visibility:visible}@media(max-width:800px){.ds-topic-controls button{font-size:13px; gap:10px}}@media(max-width:560px){.ds-topic-controls{margin-top:22px}.ds-topic-controls button{font-size:15px; padding-block:17px}}.ds-root{background:var(--lime,#e5f0ca);}.ds-topic-controls{display:grid;margin-top:0;}.ds-topic-controls button{line-height:1.65;}"
+    },
+    {
+      "name": "CV format navigation",
+      "kind": "nav",
+      "refersTo": "cv-view-navigation",
+      "description": "Links to the text and PDF routes, with a stronger current-view rule.",
+      "html": "<div class=\"ds-root\"><nav class=\"ds-cv-view-nav\" aria-label=\"CV format\"><a href=\"/cv/\" aria-current=\"page\">Read on this page</a><a href=\"/cv/pdf/\">View PDF</a></nav></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-cv-view-nav{display:flex; gap:30px; border-bottom:1px solid var(--line,#cad3c6); margin-bottom:45px}.ds-cv-view-nav a{display:inline-flex; gap:10px; align-items:center; padding:17px 0; text-decoration:none; font-size:14px}.ds-cv-view-nav a[aria-current=page]{border-bottom:2px solid var(--green,#064f46); font-weight:650}@media(max-width:560px){.ds-cv-view-nav{gap:24px; margin-bottom:26px}.ds-cv-view-nav a{font-size:13px}}"
+    },
+    {
+      "name": "PDF toolbar",
+      "kind": "custom",
+      "refersTo": "pdf-toolbar",
+      "description": "Sticky lime toolbar with bounded page input and zoom. Live reader behavior and document state come from cv-reader.js.",
+      "html": "<div class=\"ds-root\"><div class=\"ds-pdf-toolbar\"><div class=\"ds-pdf-pagination\"><button type=\"button\" disabled aria-label=\"Previous page\">Previous</button><label for=\"ds-page\">Page</label><input type=\"number\" id=\"ds-page\" value=\"1\" min=\"1\" aria-label=\"PDF page number\"><button type=\"button\" aria-label=\"Next page\">Next</button></div><div class=\"ds-pdf-zoom-control\"><label for=\"ds-zoom\">Zoom</label><select id=\"ds-zoom\"><option>Fit width</option><option>100%</option><option>125%</option><option>150%</option></select></div></div></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-pdf-toolbar{display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 16px; background:var(--lime,#e5f0ca); border:1px solid var(--line,#cad3c6); font-size:13px; position:sticky; top:0; z-index:5}.ds-pdf-pagination,.ds-pdf-zoom-control{display:flex; align-items:center; gap:10px}.ds-pdf-toolbar button,.ds-pdf-toolbar input,.ds-pdf-toolbar select{min-height:40px; border:1px solid #93a88e; background:var(--paper,#f6f7f1); color:var(--green,#064f46); padding:7px 11px; font-size:13px}.ds-pdf-toolbar button:hover:not(:disabled){background:var(--green,#064f46); color:var(--lime,#e5f0ca)}.ds-pdf-toolbar input{width:58px; text-align:center; font-variant-numeric:tabular-nums}@media(max-width:560px){.ds-pdf-toolbar{flex-wrap:wrap; padding:10px; gap:10px}.ds-pdf-pagination{gap:7px; font-size:12px}.ds-pdf-toolbar button,.ds-pdf-toolbar input,.ds-pdf-toolbar select{font-size:12px; padding:5px 8px; min-height:38px}.ds-pdf-toolbar input{width:46px}.ds-pdf-zoom-control{width:100%; justify-content:space-between}}.ds-pdf-toolbar button,.ds-pdf-toolbar input,.ds-pdf-toolbar select{line-height:1.65;}"
+    },
+    {
+      "name": "Online teaching sequence",
+      "kind": "custom",
+      "refersTo": "online-teaching",
+      "description": "A lime teaching module with the specialization title before its provider, descriptive copy, a primary action, and numbered course links; columns stack at 800px.",
+      "html": "<div class=\"ds-root\"><section class=\"ds-online-teaching\" aria-labelledby=\"ds-coursera-title\"><div class=\"ds-online-teaching-heading\"><h2 id=\"ds-coursera-title\">Machine Learning: Theory and Hands-on Practice with Python</h2><p class=\"ds-online-provider\">Coursera specialization · University of Colorado Boulder</p><p>A three-course sequence in supervised learning, unsupervised learning, and deep learning, combining mathematical foundations with Python implementations.</p><a class=\"ds-button\" href=\"https://www.coursera.org/specializations/machine-learning-specialization\">View specialization on Coursera <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a></div><ol class=\"ds-online-course-list\"><li><span aria-hidden=\"true\">01</span><a href=\"https://www.coursera.org/learn/introduction-to-machine-learning-supervised-learning\">Introduction to Machine Learning: Supervised Learning <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a></li><li><span aria-hidden=\"true\">02</span><a href=\"https://www.coursera.org/learn/unsupervised-algorithms-in-machine-learning\">Introduction to Machine Learning: Unsupervised Learning <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a></li><li><span aria-hidden=\"true\">03</span><a href=\"https://www.coursera.org/learn/introduction-to-deep-learning-boulder\">Introduction to Deep Learning <svg class=\"ds-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg></a></li></ol></section></div>",
+      "css": ".ds-root{font:400 17px/1.65 var(--font,Archivo,Arial,sans-serif);color:var(--ink,#173c35);}.ds-root :where(a){color:inherit;text-underline-offset:.22em;}.ds-root button,.ds-root input,.ds-root select{font-family:var(--font,Archivo,Arial,sans-serif);}.ds-root button{border-radius:0;cursor:pointer;}.ds-root button:disabled{cursor:default;opacity:.55;}@media(max-width:560px){.ds-root{font-size:16px;}}@media(prefers-reduced-motion:reduce){.ds-root *, .ds-root *::before, .ds-root *::after{animation:none!important;transition:none!important;}}.ds-root :focus-visible{outline:3px solid #7254bd;outline-offset:5px;}.ds-icon{flex:none; display:inline-block; vertical-align:middle; margin-left:.25em}.ds-root a .ds-icon,.ds-root button .ds-icon{transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-root a:hover .ds-icon,.ds-root button:hover .ds-icon{transform:translateX(3px)}.ds-icon{flex:none; display:inline-block; vertical-align:middle; margin-left:.25em}.ds-root a .ds-icon,.ds-root button .ds-icon{transition:transform .25s var(--ease,cubic-bezier(.16,1,.3,1))}.ds-root a:hover .ds-icon,.ds-root button:hover .ds-icon{transform:translateX(3px)}.ds-button{display:inline-flex; align-items:center; justify-content:space-between; gap:22px; min-height:48px; padding:12px 21px; background:var(--green,#064f46); color:var(--paper,#f6f7f1); border:1px solid transparent; text-decoration:none; font-size:15px; font-weight:500; transition:background .2s,color .2s}.ds-button:hover{background:var(--green-deep,#033e37); text-decoration:none}.ds-online-teaching{display:grid; grid-template-columns:minmax(0,1.12fr) minmax(0,1fr); gap:54px; padding:44px; background:var(--lime,#e5f0ca)}.ds-online-teaching-heading .ds-online-provider{font-size:13px; margin-bottom:23px; margin-top:0}.ds-online-teaching h2{font-size:clamp(27px,3vw,39px); max-width:26ch; margin-bottom:25px}.ds-online-teaching .ds-online-provider+p{font-size:16px; line-height:1.65}.ds-online-teaching .ds-button{margin-top:27px}.ds-online-course-list{list-style:none; margin:0; padding:0; align-self:center}.ds-online-course-list li{display:grid; grid-template-columns:26px 1fr; gap:17px; padding:29px 0; border-bottom:1px solid #b8c7a4}.ds-online-course-list li:first-child{border-top:1px solid #b8c7a4}.ds-online-course-list li>span{font-size:13px; font-variant-numeric:tabular-nums}.ds-online-course-list a{font-size:18px; line-height:1.4; font-weight:500; text-decoration:none}.ds-online-course-list a:hover{text-decoration:underline}@media(max-width:800px){.ds-online-teaching{grid-template-columns:1fr; gap:34px; padding:28px}}@media(max-width:560px){.ds-online-teaching{padding:25px 22px}.ds-online-teaching .ds-button{font-size:13px; padding-inline:14px; gap:14px}}.ds-online-teaching h2{margin-top:0;font-weight:600;line-height:1.12;letter-spacing:-.035em;text-wrap:balance;}.ds-online-teaching p{margin-top:0;margin-bottom:0;}.ds-online-teaching .ds-online-provider{margin-bottom:23px;}.ds-online-course-list a{color:inherit;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Scientific symposium",
+    "overview": "A large typographic introduction gives way to a readable academic record. Deep green fields, pale lime, lavender punctuation, and Archivo connect the expressive identity to compact publication, teaching, and CV rows. The system changes density with the reading task while retaining the same typography, edges, and link behavior.\n\nThis is a scan of the implemented system, not a record of a user-approved overall visual direction. “Scientific symposium” and the descriptive color names are provisional implementation language. The initial redesign authorization supplied no binding palette, typeface, approved comp, or standing workflow preference. Subsequent user corrections confirm objective academic language, matching PDF and website typography, and an ASCII/dither interpretation of the actual portrait with a dramatic assembly and pointer response. Research collaborators, prospective students, and scientific readers remain an inferred audience. Preserving the portrait's recognizable identity and accurately representing the academic record are durable constraints.",
+    "keyCharacteristics": [
+      "A single variable sans serif spans poster display, reading text, and compact metadata.",
+      "Broad color fields and fine rules organize open rows without card chrome.",
+      "Square actions, restrained icon movement, and visible keyboard focus carry interaction.",
+      "Mobile layouts preserve the content order and shift supporting metadata above the record.",
+      "Expressive portrait motion settles into a still, readable identity image."
+    ],
+    "rules": [
+      {
+        "name": "The Surface Contrast Rule",
+        "body": "Use the implemented light-surface and dark-surface text/focus pairings; lavender display punctuation is not a substitute for readable body text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Reading Scale Rule",
+        "body": "Reserve poster-scale type for identity; maintain the smaller title, prose, and metadata roles when extending the academic record.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Extend the existing tonal and ruled separation; do not add floating card shadows to record rows or controls.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** reuse Archivo, the existing surface pairings, and the appropriate reading hierarchy.",
+      "**Do** separate academic records with space and fine rules, keeping dates and source metadata legible.",
+      "**Do** preserve visible focus, real destination links, reduced motion, and readable fallback content.",
+      "**Do** keep the supplied portrait authentic and distinguish factual records from visual decoration.",
+      "**Do** use factual academic labels and describe the research methods and subjects directly."
+    ],
+    "donts": [
+      "**Don't** add rounded card shells or shadows to the implemented record patterns.",
+      "**Don't** turn topic links into decorative badges or replace field labels with placeholders.",
+      "**Don't** apply the homepage display scale to publication titles or CV records.",
+      "**Don't** describe the provisional visual language, inferred audience, or decision mock as user-approved preferences.",
+      "**Don't** replace objective research descriptions with corporate slogans or promotional claims."
+    ]
+  }
+}

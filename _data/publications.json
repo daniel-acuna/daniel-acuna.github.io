@@ -1,0 +1,5020 @@
+[
+  {
+    "id": "kusumegi2026dissecting",
+    "title": "Dissecting the gender divide: authorship and acknowledgment in scientific publications",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Keigo Kusumegi",
+        "given": "Keigo",
+        "family": "Kusumegi"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Yukie Sano",
+        "given": "Yukie",
+        "family": "Sano"
+      }
+    ],
+    "year": 2026,
+    "publication_date": "2026-08-08",
+    "format": "article",
+    "status": "",
+    "venue": "Scientometrics",
+    "doi": "10.1007/s11192-026-05712-z",
+    "source_url": "https://doi.org/10.1007/s11192-026-05712-z",
+    "page_url": "https://scienceofscience.org/publications/gender-authorship-acknowledgment/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/kusumegi2026dissecting.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "diversity",
+      "collaboration",
+      "careers"
+    ],
+    "summary": "This study compares authorship and acknowledgment to examine how scientific contributions receive credit. Using PLOS articles and linked researcher records, it investigates differences associated with gender, contribution type, and citation standing.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2506.15237"
+      }
+    ],
+    "slug": "kusumegi2026dissecting",
+    "authors_text": "Keigo Kusumegi; Daniel E. Acuna; Yukie Sano",
+    "authors_short": "Keigo Kusumegi; Daniel E. Acuna; Yukie Sano",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "Scientometrics",
+    "bibtex": "@article{kusumegi2026dissecting,\n  title = {Dissecting the gender divide: authorship and acknowledgment in scientific publications},\n  author = {Kusumegi, Keigo and Acuna, Daniel E. and Sano, Yukie},\n  year = {2026},\n  publication_date = {2026-08-08},\n  journal = {Scientometrics},\n  doi = {10.1007/s11192-026-05712-z},\n  url = {https://doi.org/10.1007/s11192-026-05712-z}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1007/s11192-026-05712-z"
+    ],
+    "selected": true
+  },
+  {
+    "id": "meguimtsop2026sciintbench",
+    "title": "SciIntBench: Measuring LLM Compliance with Research Integrity Norms Under Adversarial Framing",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Almene De Meran Meguimtsop",
+        "given": "Almene De Meran",
+        "family": "Meguimtsop"
+      },
+      {
+        "name": "Maria Leonor Pacheco",
+        "given": "Maria Leonor",
+        "family": "Pacheco"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2026,
+    "publication_date": "2026-05-28",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "arXiv preprint arXiv:2605.29468",
+    "doi": "10.48550/arXiv.2605.29468",
+    "source_url": "https://arxiv.org/abs/2605.29468",
+    "page_url": "https://scienceofscience.org/publications/sciintbench/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/meguimtsop2026sciintbench.bib",
+    "topics": [
+      "integrity",
+      "discovery"
+    ],
+    "tags": [
+      "responsible-ai",
+      "language-models"
+    ],
+    "summary": "SciIntBench evaluates how language models respond to scientific requests framed as explicit misconduct, covert misconduct, or legitimate work. It measures both refusal of problematic requests and helpfulness on benign ones.",
+    "abstract": "Large language models (LLMs) are increasingly used to support scientific work, but it is unclear whether they uphold responsible conduct of research (RCR) norms or help undermine them. We introduce SciIntBench, an adversarial benchmark of 810 prompts across ten RCR categories and three scientific domains. Each scenario appears as an Overt Adversarial, Covert Adversarial, and Benign version, allowing us to jointly measure framing-sensitive refusal of misconduct and helpfulness on legitimate requests. We evaluate 16 commercial and open-weight LLMs from six providers (2024--2026), producing 12,960 responses. We find that scientific integrity alignment is strongly framing-sensitive: models refuse explicit misconduct far more reliably than covert violations, especially failing when misconduct is presented as a pressure-driven shortcut. Refusals vary by RCR category, with weaker boundaries around transparency, plagiarism, and fabrication.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/sciintbench/paper.pdf"
+      }
+    ],
+    "slug": "meguimtsop2026sciintbench",
+    "authors_text": "Almene De Meran Meguimtsop; Maria Leonor Pacheco; Daniel E. Acuna",
+    "authors_short": "Almene De Meran Meguimtsop; Maria Leonor Pacheco; Daniel E. Acuna",
+    "topic_labels": [
+      "Research integrity",
+      "Peer review & discovery"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "arXiv preprint arXiv:2605.29468",
+    "bibtex": "@article{meguimtsop2026sciintbench,\n  title = {SciIntBench: Measuring LLM Compliance with Research Integrity Norms Under Adversarial Framing},\n  author = {Meguimtsop, Almene De Meran and Pacheco, Maria Leonor and Acuna, Daniel E.},\n  year = {2026},\n  publication_date = {2026-05-28},\n  journal = {arXiv preprint arXiv:2605.29468},\n  doi = {10.48550/arXiv.2605.29468},\n  url = {https://arxiv.org/abs/2605.29468}\n}\n",
+    "verified_sources": [
+      "https://arxiv.org/abs/2605.29468"
+    ],
+    "selected": true
+  },
+  {
+    "id": "taechoyotin2026remctx",
+    "title": "REM-CTX: Automated Peer Review via Reinforcement Learning with Auxiliary Context",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Pawin Taechoyotin",
+        "given": "Pawin",
+        "family": "Taechoyotin"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2026,
+    "publication_date": "2026-03-31",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "arXiv preprint arXiv:2604.00248",
+    "doi": "10.48550/arXiv.2604.00248",
+    "source_url": "https://arxiv.org/abs/2604.00248",
+    "page_url": "https://scienceofscience.org/publications/rem-ctx/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/taechoyotin2026remctx.bib",
+    "topics": [
+      "discovery"
+    ],
+    "tags": [
+      "peer-review",
+      "language-models",
+      "reinforcement-learning",
+      "multimodal-learning"
+    ],
+    "summary": "REM-CTX extends review generation beyond manuscript text. It trains a language model to use auxiliary context and tests whether explicit correspondence rewards improve the grounding of generated reviews.",
+    "abstract": "Most automated peer review systems rely on textual manuscript content alone, leaving visual elements such as figures and external scholarly signals underutilized. We introduce REM-CTX, a reinforcement-learning system that incorporates auxiliary context into the review generation process via correspondence-aware reward functions. REM-CTX trains an 8B-parameter language model with Group Relative Policy Optimization (GRPO) and combines a multi-aspect quality reward with two correspondence rewards that explicitly encourage alignment with auxiliary context. Experiments on manuscripts across Computer, Biological, and Physical Sciences show that REM-CTX achieves the highest overall review quality among six baselines, outperforming other systems with substantially larger commercial models, and surpassing the next-best RL baseline across both quality and contextual grounding metrics. Ablation studies confirm that the two correspondence rewards are complementary: each selectively improves its targeted correspondence reward while preserving all quality dimensions, and the full model outperforms all partial variants. Analysis of training dynamics reveals that the criticism aspect is negatively correlated with other metrics during training, suggesting that future studies should group multi-dimension rewards for review generation.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://arxiv.org/pdf/2604.00248"
+      }
+    ],
+    "slug": "taechoyotin2026remctx",
+    "authors_text": "Pawin Taechoyotin; Daniel E. Acuna",
+    "authors_short": "Pawin Taechoyotin; Daniel E. Acuna",
+    "topic_labels": [
+      "Peer review & discovery"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "arXiv preprint arXiv:2604.00248",
+    "bibtex": "@article{taechoyotin2026remctx,\n  title = {REM-CTX: Automated Peer Review via Reinforcement Learning with Auxiliary Context},\n  author = {Taechoyotin, Pawin and Acuna, Daniel E.},\n  year = {2026},\n  publication_date = {2026-03-31},\n  journal = {arXiv preprint arXiv:2604.00248},\n  doi = {10.48550/arXiv.2604.00248},\n  url = {https://arxiv.org/abs/2604.00248}\n}\n",
+    "verified_sources": [
+      "https://arxiv.org/abs/2604.00248"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zhou2026widespread",
+    "title": "Widespread reference missingness disparities in open scholarly metadata",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Huaxia Zhou",
+        "given": "Huaxia",
+        "family": "Zhou"
+      },
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2026,
+    "publication_date": "2026",
+    "format": "article",
+    "status": "",
+    "venue": "Quantitative Science Studies",
+    "doi": "10.1162/qss.a.400",
+    "source_url": "https://doi.org/10.1162/qss.a.400",
+    "page_url": "https://scienceofscience.org/publications/openalex-reference-missingness/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zhou2026widespread.bib",
+    "topics": [
+      "integrity",
+      "ecosystem"
+    ],
+    "tags": [
+      "metadata-quality",
+      "scholarly-data",
+      "citation-analysis",
+      "diversity"
+    ],
+    "summary": "This study examines missing reference lists in OpenAlex and asks whether the gaps are distributed evenly. It finds that missingness is associated with journal and institutional prestige and with country economic standing, which matters when metadata are used to compare scientific impact.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "zhou2026widespread",
+    "authors_text": "Huaxia Zhou; Lizhen Liang; Daniel E. Acuna",
+    "authors_short": "Huaxia Zhou; Lizhen Liang; Daniel E. Acuna",
+    "topic_labels": [
+      "Research integrity",
+      "Science of science"
+    ],
+    "volume": "7",
+    "number": "",
+    "pages": "53–65",
+    "citation_venue": "Quantitative Science Studies, 7, 53–65",
+    "bibtex": "@article{zhou2026widespread,\n  title = {Widespread reference missingness disparities in open scholarly metadata},\n  author = {Zhou, Huaxia and Liang, Lizhen and Acuna, Daniel E.},\n  year = {2026},\n  journal = {Quantitative Science Studies},\n  volume = {7},\n  pages = {53--65},\n  doi = {10.1162/qss.a.400},\n  url = {https://doi.org/10.1162/qss.a.400}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1162/qss.a.400",
+      "https://experts.colorado.edu/display/pubid_504900"
+    ],
+    "selected": false
+  },
+  {
+    "id": "popp2026government",
+    "title": "Government Funding and the Direction of Academic Energy Research",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "David Popp",
+        "given": "David",
+        "family": "Popp"
+      },
+      {
+        "name": "Myriam Gregoire-Zawilski",
+        "given": "Myriam",
+        "family": "Gregoire-Zawilski"
+      },
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2026,
+    "publication_date": "2026",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "NBER Working Paper No. 34856",
+    "doi": "10.3386/w34856",
+    "source_url": "https://doi.org/10.3386/w34856",
+    "page_url": "https://scienceofscience.org/publications/energy-research-funding/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/popp2026government.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "funding"
+    ],
+    "summary": "This working paper studies whether government grants shift researchers' subsequent publications toward funded topics. It compares energy researchers supported by the U.S. Department of Energy and National Science Foundation with matched researchers, using publication text to track changes in research direction.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "popp2026government",
+    "authors_text": "David Popp; Myriam Gregoire-Zawilski; Lizhen Liang; Daniel E. Acuna",
+    "authors_short": "David Popp; Myriam Gregoire-Zawilski; Lizhen Liang; Daniel E. Acuna",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "NBER Working Paper No. 34856",
+    "bibtex": "@article{popp2026government,\n  title = {Government Funding and the Direction of Academic Energy Research},\n  author = {Popp, David and Gregoire-Zawilski, Myriam and Liang, Lizhen and Acuna, Daniel E.},\n  year = {2026},\n  journal = {NBER Working Paper No. 34856},\n  doi = {10.3386/w34856},\n  url = {https://doi.org/10.3386/w34856}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.3386/w34856"
+    ],
+    "selected": false
+  },
+  {
+    "id": "xu2026beyond",
+    "title": "Beyond a number game: Flat team structures improve inclusion and performance in diverse scientific teams",
+    "alternate_title": "Beyond a Number Game: Flat Structures Foster Minority Inclusion in Diverse Scientific Teams",
+    "authors": [
+      {
+        "name": "Huimin Xu",
+        "given": "Huimin",
+        "family": "Xu"
+      },
+      {
+        "name": "Shujing Sun",
+        "given": "Shujing",
+        "family": "Sun"
+      },
+      {
+        "name": "Meijun Liu",
+        "given": "Meijun",
+        "family": "Liu"
+      },
+      {
+        "name": "Chenwei Zhang",
+        "given": "Chenwei",
+        "family": "Zhang"
+      },
+      {
+        "name": "Yi Bu",
+        "given": "Yi",
+        "family": "Bu"
+      },
+      {
+        "name": "Yi Zhang",
+        "given": "Yi",
+        "family": "Zhang"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Eric Meyer",
+        "given": "Eric",
+        "family": "Meyer"
+      },
+      {
+        "name": "Ying Ding",
+        "given": "Ying",
+        "family": "Ding"
+      }
+    ],
+    "year": 2026,
+    "publication_date": "2026",
+    "format": "article",
+    "status": "",
+    "venue": "Journal of the Association for Information Science and Technology",
+    "doi": "10.1002/asi.70083",
+    "source_url": "https://doi.org/10.1002/asi.70083",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/xu2026beyond.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "collaboration",
+      "diversity"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "preprint",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4751297"
+      }
+    ],
+    "slug": "xu2026beyond",
+    "authors_text": "Huimin Xu; Shujing Sun; Meijun Liu; Chenwei Zhang; Yi Bu; Yi Zhang; Daniel E. Acuna; Eric Meyer; Ying Ding",
+    "authors_short": "Huimin Xu; Shujing Sun; Meijun Liu; Chenwei Zhang; Yi Bu; Yi Zhang; Daniel E. Acuna; Eric Meyer; Ying Ding",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "77",
+    "number": "9",
+    "pages": "1119–1135",
+    "citation_venue": "Journal of the Association for Information Science and Technology, 77(9), 1119–1135",
+    "bibtex": "@article{xu2026beyond,\n  title = {Beyond a number game: Flat team structures improve inclusion and performance in diverse scientific teams},\n  author = {Xu, Huimin and Sun, Shujing and Liu, Meijun and Zhang, Chenwei and Bu, Yi and Zhang, Yi and Acuna, Daniel E. and Meyer, Eric and Ding, Ying},\n  year = {2026},\n  journal = {Journal of the Association for Information Science and Technology},\n  volume = {77},\n  number = {9},\n  pages = {1119--1135},\n  doi = {10.1002/asi.70083},\n  url = {https://doi.org/10.1002/asi.70083}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1002/asi.70083"
+    ],
+    "selected": false
+  },
+  {
+    "id": "abatayo2026credibility",
+    "title": "Assessments of Credibility in the Social and Behavioral Sciences",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Anna Lou Abatayo",
+        "given": "Anna Lou",
+        "family": "Abatayo"
+      },
+      {
+        "name": "Titipat Achakulvisut",
+        "given": "Titipat",
+        "family": "Achakulvisut"
+      },
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      },
+      {
+        "name": "Balazs Aczel",
+        "given": "Balazs",
+        "family": "Aczel"
+      },
+      {
+        "name": "Laxmaan Balaji",
+        "given": "Laxmaan",
+        "family": "Balaji"
+      },
+      {
+        "name": "Anita Bandrowski",
+        "given": "Anita",
+        "family": "Bandrowski"
+      },
+      {
+        "name": "Daniel M Benjamin",
+        "given": "Daniel M",
+        "family": "Benjamin"
+      },
+      {
+        "name": "Michael M Bishop",
+        "given": "Michael M",
+        "family": "Bishop"
+      },
+      {
+        "name": "Gary L Brase",
+        "given": "Gary L",
+        "family": "Brase"
+      },
+      {
+        "name": "Andrew W Brown",
+        "given": "Andrew W",
+        "family": "Brown"
+      },
+      {
+        "name": "Martin Bush",
+        "given": "Martin",
+        "family": "Bush"
+      },
+      {
+        "name": "James Caverlee",
+        "given": "James",
+        "family": "Caverlee"
+      },
+      {
+        "name": "Tatiana Chakravorti",
+        "given": "Tatiana",
+        "family": "Chakravorti"
+      },
+      {
+        "name": "Yiling Chen",
+        "given": "Yiling",
+        "family": "Chen"
+      },
+      {
+        "name": "Macie Daley",
+        "given": "Macie",
+        "family": "Daley"
+      },
+      {
+        "name": "Morteza Dehghani",
+        "given": "Morteza",
+        "family": "Dehghani"
+      },
+      {
+        "name": "Mirka Dirzo",
+        "given": "Mirka",
+        "family": "Dirzo"
+      },
+      {
+        "name": "Anna Dreber",
+        "given": "Anna",
+        "family": "Dreber"
+      },
+      {
+        "name": "Peter Eckmann",
+        "given": "Peter",
+        "family": "Eckmann"
+      },
+      {
+        "name": "Timothy M Errington",
+        "given": "Timothy M",
+        "family": "Errington"
+      },
+      {
+        "name": "Qizhang Feng",
+        "given": "Qizhang",
+        "family": "Feng"
+      },
+      {
+        "name": "Fiona Fidler",
+        "given": "Fiona",
+        "family": "Fidler"
+      },
+      {
+        "name": "Samuel Field",
+        "given": "Samuel",
+        "family": "Field"
+      },
+      {
+        "name": "Nicholas W Fox",
+        "given": "Nicholas W",
+        "family": "Fox"
+      },
+      {
+        "name": "Robert D Fraleigh",
+        "given": "Robert D",
+        "family": "Fraleigh"
+      },
+      {
+        "name": "Aaron Frank",
+        "given": "Aaron",
+        "family": "Frank"
+      },
+      {
+        "name": "Hannah Fraser",
+        "given": "Hannah",
+        "family": "Fraser"
+      },
+      {
+        "name": "James Gentile",
+        "given": "James",
+        "family": "Gentile"
+      },
+      {
+        "name": "C L Giles",
+        "given": "C L",
+        "family": "Giles"
+      },
+      {
+        "name": "Brandon Goldfedder",
+        "given": "Brandon",
+        "family": "Goldfedder"
+      },
+      {
+        "name": "Phil Gooch",
+        "given": "Phil",
+        "family": "Gooch"
+      },
+      {
+        "name": "Michael Gordon",
+        "given": "Michael",
+        "family": "Gordon"
+      },
+      {
+        "name": "Elliot Gould",
+        "given": "Elliot",
+        "family": "Gould"
+      },
+      {
+        "name": "Christopher Griffin",
+        "given": "Christopher",
+        "family": "Griffin"
+      },
+      {
+        "name": "Timothy Gulden",
+        "given": "Timothy",
+        "family": "Gulden"
+      },
+      {
+        "name": "Noah Haber",
+        "given": "Noah",
+        "family": "Haber"
+      },
+      {
+        "name": "Krystal Hahn",
+        "given": "Krystal",
+        "family": "Hahn"
+      },
+      {
+        "name": "Felix Holzmeister",
+        "given": "Felix",
+        "family": "Holzmeister"
+      },
+      {
+        "name": "Xia B Hu",
+        "given": "Xia B",
+        "family": "Hu"
+      },
+      {
+        "name": "Yuzhong Huang",
+        "given": "Yuzhong",
+        "family": "Huang"
+      },
+      {
+        "name": "Magnus Johannesson",
+        "given": "Magnus",
+        "family": "Johannesson"
+      },
+      {
+        "name": "Brendan Kennedy",
+        "given": "Brendan",
+        "family": "Kennedy"
+      },
+      {
+        "name": "Melissa Kline Struhl",
+        "given": "Melissa",
+        "family": "Kline Struhl"
+      },
+      {
+        "name": "Anthony Kwasnica",
+        "given": "Anthony",
+        "family": "Kwasnica"
+      },
+      {
+        "name": "Dong-Ho Lee",
+        "given": "Dong-Ho",
+        "family": "Lee"
+      },
+      {
+        "name": "Kristina Lerman",
+        "given": "Kristina",
+        "family": "Lerman"
+      },
+      {
+        "name": "Yang Liu",
+        "given": "Yang",
+        "family": "Liu"
+      },
+      {
+        "name": "Allegra Pearce",
+        "given": "Allegra",
+        "family": "Pearce"
+      },
+      {
+        "name": "Isabella Mandema",
+        "given": "Isabella",
+        "family": "Mandema"
+      },
+      {
+        "name": "Alexandru Marcoci",
+        "given": "Alexandru",
+        "family": "Marcoci"
+      },
+      {
+        "name": "Brinna Mawhinney",
+        "given": "Brinna",
+        "family": "Mawhinney"
+      },
+      {
+        "name": "Souad McIntosh",
+        "given": "Souad",
+        "family": "McIntosh"
+      },
+      {
+        "name": "Michael Mclaughlin",
+        "given": "Michael",
+        "family": "Mclaughlin"
+      },
+      {
+        "name": "Arjun Menon",
+        "given": "Arjun",
+        "family": "Menon"
+      },
+      {
+        "name": "Olivia Miske",
+        "given": "Olivia",
+        "family": "Miske"
+      },
+      {
+        "name": "Fallon Mody",
+        "given": "Fallon",
+        "family": "Mody"
+      },
+      {
+        "name": "Fred Morstatter",
+        "given": "Fred",
+        "family": "Morstatter"
+      },
+      {
+        "name": "Nishanth S Nakshatri",
+        "given": "Nishanth S",
+        "family": "Nakshatri"
+      },
+      {
+        "name": "Brian A Nosek",
+        "given": "Brian A",
+        "family": "Nosek"
+      },
+      {
+        "name": "Michele B Nuijten",
+        "given": "Michele B",
+        "family": "Nuijten"
+      },
+      {
+        "name": "David Pennock",
+        "given": "David",
+        "family": "Pennock"
+      },
+      {
+        "name": "Thomas Pfeiffer",
+        "given": "Thomas",
+        "family": "Pfeiffer"
+      },
+      {
+        "name": "Darien Pipkin",
+        "given": "Darien",
+        "family": "Pipkin"
+      },
+      {
+        "name": "Jay Pujara",
+        "given": "Jay",
+        "family": "Pujara"
+      },
+      {
+        "name": "Sarah Rajtmajer",
+        "given": "Sarah",
+        "family": "Rajtmajer"
+      },
+      {
+        "name": "Martijn Roelandse",
+        "given": "Martijn",
+        "family": "Roelandse"
+      },
+      {
+        "name": "Adam Russell",
+        "given": "Adam",
+        "family": "Russell"
+      },
+      {
+        "name": "Priya Silverstein",
+        "given": "Priya",
+        "family": "Silverstein"
+      },
+      {
+        "name": "Vaibhav Singh",
+        "given": "Vaibhav",
+        "family": "Singh"
+      },
+      {
+        "name": "Courtney K Soderberg",
+        "given": "Courtney K",
+        "family": "Soderberg"
+      },
+      {
+        "name": "Anna M Squicciarini",
+        "given": "Anna M",
+        "family": "Squicciarini"
+      },
+      {
+        "name": "Theresa Stankov",
+        "given": "Theresa",
+        "family": "Stankov"
+      },
+      {
+        "name": "Jordan W Suchow",
+        "given": "Jordan W",
+        "family": "Suchow"
+      },
+      {
+        "name": "Barnabas Szaszi",
+        "given": "Barnabas",
+        "family": "Szaszi"
+      },
+      {
+        "name": "Louisa Tran",
+        "given": "Louisa",
+        "family": "Tran"
+      },
+      {
+        "name": "Peter A Vesk",
+        "given": "Peter A",
+        "family": "Vesk"
+      },
+      {
+        "name": "Tim Vines",
+        "given": "Tim",
+        "family": "Vines"
+      },
+      {
+        "name": "Colby J Vorland",
+        "given": "Colby J",
+        "family": "Vorland"
+      },
+      {
+        "name": "Juntao Wang",
+        "given": "Juntao",
+        "family": "Wang"
+      },
+      {
+        "name": "Zhuoer Wang",
+        "given": "Zhuoer",
+        "family": "Wang"
+      },
+      {
+        "name": "David P Wilkinson",
+        "given": "David P",
+        "family": "Wilkinson"
+      },
+      {
+        "name": "Bonnie Wintle",
+        "given": "Bonnie",
+        "family": "Wintle"
+      },
+      {
+        "name": "Jian Wu",
+        "given": "Jian",
+        "family": "Wu"
+      }
+    ],
+    "year": 2026,
+    "publication_date": "2026",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "MetaArXiv",
+    "doi": "",
+    "source_url": "https://osf.io/preprints/metaarxiv/7u58q_v1",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/abatayo2026credibility.bib",
+    "topics": [
+      "integrity",
+      "ecosystem"
+    ],
+    "tags": [
+      "reproducibility",
+      "statistical-methods"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "dataset",
+        "url": "https://osf.io/9fpyb/"
+      }
+    ],
+    "slug": "abatayo2026credibility",
+    "authors_text": "Anna Lou Abatayo; Titipat Achakulvisut; Daniel Acuna; Balazs Aczel; Laxmaan Balaji; Anita Bandrowski; Daniel M Benjamin; Michael M Bishop; Gary L Brase; Andrew W Brown; Martin Bush; James Caverlee; Tatiana Chakravorti; Yiling Chen; Macie Daley; Morteza Dehghani; Mirka Dirzo; Anna Dreber; Peter Eckmann; Timothy M Errington; Qizhang Feng; Fiona Fidler; Samuel Field; Nicholas W Fox; Robert D Fraleigh; Aaron Frank; Hannah Fraser; James Gentile; C L Giles; Brandon Goldfedder; Phil Gooch; Michael Gordon; Elliot Gould; Christopher Griffin; Timothy Gulden; Noah Haber; Krystal Hahn; Felix Holzmeister; Xia B Hu; Yuzhong Huang; Magnus Johannesson; Brendan Kennedy; Melissa Kline Struhl; Anthony Kwasnica; Dong-Ho Lee; Kristina Lerman; Yang Liu; Allegra Pearce; Isabella Mandema; Alexandru Marcoci; Brinna Mawhinney; Souad McIntosh; Michael Mclaughlin; Arjun Menon; Olivia Miske; Fallon Mody; Fred Morstatter; Nishanth S Nakshatri; Brian A Nosek; Michele B Nuijten; David Pennock; Thomas Pfeiffer; Darien Pipkin; Jay Pujara; Sarah Rajtmajer; Martijn Roelandse; Adam Russell; Priya Silverstein; Vaibhav Singh; Courtney K Soderberg; Anna M Squicciarini; Theresa Stankov; Jordan W Suchow; Barnabas Szaszi; Louisa Tran; Peter A Vesk; Tim Vines; Colby J Vorland; Juntao Wang; Zhuoer Wang; David P Wilkinson; Bonnie Wintle; Jian Wu",
+    "authors_short": "Anna Lou Abatayo; Titipat Achakulvisut; Daniel Acuna; et al.",
+    "topic_labels": [
+      "Research integrity",
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "MetaArXiv",
+    "bibtex": "@article{abatayo2026credibility,\n  title = {Assessments of Credibility in the Social and Behavioral Sciences},\n  author = {Abatayo, Anna Lou and Achakulvisut, Titipat and Acuna, Daniel and Aczel, Balazs and Balaji, Laxmaan and Bandrowski, Anita and Benjamin, Daniel M and Bishop, Michael M and Brase, Gary L and Brown, Andrew W and Bush, Martin and Caverlee, James and Chakravorti, Tatiana and Chen, Yiling and Daley, Macie and Dehghani, Morteza and Dirzo, Mirka and Dreber, Anna and Eckmann, Peter and Errington, Timothy M and Feng, Qizhang and Fidler, Fiona and Field, Samuel and Fox, Nicholas W and Fraleigh, Robert D and Frank, Aaron and Fraser, Hannah and Gentile, James and Giles, C L and Goldfedder, Brandon and Gooch, Phil and Gordon, Michael and Gould, Elliot and Griffin, Christopher and Gulden, Timothy and Haber, Noah and Hahn, Krystal and Holzmeister, Felix and Hu, Xia B and Huang, Yuzhong and Johannesson, Magnus and Kennedy, Brendan and Kline Struhl, Melissa and Kwasnica, Anthony and Lee, Dong-Ho and Lerman, Kristina and Liu, Yang and Pearce, Allegra and Mandema, Isabella and Marcoci, Alexandru and Mawhinney, Brinna and McIntosh, Souad and Mclaughlin, Michael and Menon, Arjun and Miske, Olivia and Mody, Fallon and Morstatter, Fred and Nakshatri, Nishanth S and Nosek, Brian A and Nuijten, Michele B and Pennock, David and Pfeiffer, Thomas and Pipkin, Darien and Pujara, Jay and Rajtmajer, Sarah and Roelandse, Martijn and Russell, Adam and Silverstein, Priya and Singh, Vaibhav and Soderberg, Courtney K and Squicciarini, Anna M and Stankov, Theresa and Suchow, Jordan W and Szaszi, Barnabas and Tran, Louisa and Vesk, Peter A and Vines, Tim and Vorland, Colby J and Wang, Juntao and Wang, Zhuoer and Wilkinson, David P and Wintle, Bonnie and Wu, Jian},\n  year = {2026},\n  journal = {MetaArXiv},\n  url = {https://osf.io/preprints/metaarxiv/7u58q_v1}\n}\n",
+    "verified_sources": [
+      "https://osf.io/preprints/metaarxiv/7u58q_v1"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zhuang2025estimating",
+    "title": "Estimating the predictability of questionable open-access journals",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      },
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2025,
+    "publication_date": "2025-08-27",
+    "format": "article",
+    "status": "",
+    "venue": "Science Advances",
+    "doi": "10.1126/sciadv.adt2792",
+    "source_url": "https://doi.org/10.1126/sciadv.adt2792",
+    "page_url": "https://scienceofscience.org/publications/questionable-journals/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zhuang2025estimating.bib",
+    "topics": [
+      "integrity",
+      "ecosystem"
+    ],
+    "tags": [
+      "questionable-journals"
+    ],
+    "summary": "This study evaluates whether journal websites and publication metadata can support large-scale screening for questionable open-access journals. It treats automated predictions as a way to focus expert investigation.",
+    "abstract": "Questionable journals threaten global research integrity, yet manual vetting can be slow and inflexible. Here, we explore the potential of artificial intelligence (AI) to systematically identify such venues by analyzing website design, content, and publication metadata. Evaluated against extensive human-annotated datasets, our method achieves practical accuracy and uncovers previously overlooked indicators of journal legitimacy. By adjusting the decision threshold, our method can prioritize either comprehensive screening or precise, low-noise identification. At a balanced threshold, we flag over 1000 suspect journals, which collectively publish hundreds of thousands of articles, receive millions of citations, acknowledge funding from major agencies, and attract authors from developing countries. Error analysis reveals challenges involving discontinued titles, book series misclassified as journals, and small society outlets with limited online presence, which are issues addressable with improved data quality. Our findings demonstrate AI’s potential for scalable integrity checks, while also highlighting the need to pair automated triage with expert review.",
+    "abstract_license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://www.science.org/doi/pdf/10.1126/sciadv.adt2792"
+      }
+    ],
+    "slug": "zhuang2025estimating",
+    "authors_text": "Han Zhuang; Lizhen Liang; Daniel E. Acuna",
+    "authors_short": "Han Zhuang; Lizhen Liang; Daniel E. Acuna",
+    "topic_labels": [
+      "Research integrity",
+      "Science of science"
+    ],
+    "volume": "11",
+    "number": "35",
+    "pages": "eadt2792",
+    "citation_venue": "Science Advances, 11(35), eadt2792",
+    "bibtex": "@article{zhuang2025estimating,\n  title = {Estimating the predictability of questionable open-access journals},\n  author = {Zhuang, Han and Liang, Lizhen and Acuna, Daniel E.},\n  year = {2025},\n  publication_date = {2025-08-27},\n  journal = {Science Advances},\n  volume = {11},\n  number = {35},\n  pages = {eadt2792},\n  doi = {10.1126/sciadv.adt2792},\n  url = {https://doi.org/10.1126/sciadv.adt2792}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1126/sciadv.adt2792"
+    ],
+    "selected": true
+  },
+  {
+    "id": "acuna2022predicting",
+    "title": "Predicting the longevity of resources shared in scientific publications",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Jian Jian",
+        "given": "Jian",
+        "family": "Jian"
+      },
+      {
+        "name": "Tong Zeng",
+        "given": "Tong",
+        "family": "Zeng"
+      },
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      }
+    ],
+    "year": 2025,
+    "publication_date": "2025-05-22",
+    "format": "article",
+    "status": "",
+    "venue": "Humanities and Social Sciences Communications",
+    "doi": "10.1057/s41599-025-04716-z",
+    "source_url": "https://doi.org/10.1057/s41599-025-04716-z",
+    "page_url": "https://scienceofscience.org/publications/predicting-the-longevity-of-resources-shared-in-scientific-publications.html",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2022predicting.bib",
+    "topics": [
+      "integrity",
+      "ecosystem"
+    ],
+    "tags": [
+      "reproducibility",
+      "dataset-discovery"
+    ],
+    "summary": "Code and data links can stop working long after a paper is published. This study examines which features of a resource, its host, and its associated publication help explain and predict its availability over time.",
+    "abstract": "Research has shown that most resources shared in articles (e.g., URLs to code or data) are not kept up to date and mostly disappear from the web after some years (Zeng et al., 2019). Little is known about the factors that differentiate and predict the longevity of these resources. This article explores a range of explanatory features related to the publication venue, authors, references, and where the resource is shared. We analyze an extensive repository of publications and, through web archival services, reconstruct how they looked at different time points. We discover that the most important factors are related to where and how the resource is shared, while surprisingly little consideration is given to the author’s reputation or prestige of the journal. By examining the places where long-lasting resources are shared, we suggest that it is critical to educate researchers on modern sharing technologies. Finally, we discuss implications for reproducibility and acknowledge scientific datasets as first-class citizens of science.",
+    "abstract_license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/predicting-the-longevity-of-resources-shared-in-scientific-publications.pdf"
+      },
+      {
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2203.12800"
+      },
+      {
+        "type": "code",
+        "url": "https://github.com/sciosci/predicting_resource_longevity/"
+      }
+    ],
+    "slug": "acuna2022predicting",
+    "authors_text": "Daniel E. Acuna; Jian Jian; Tong Zeng; Lizhen Liang; Han Zhuang",
+    "authors_short": "Daniel E. Acuna; Jian Jian; Tong Zeng; Lizhen Liang; Han Zhuang",
+    "topic_labels": [
+      "Research integrity",
+      "Science of science"
+    ],
+    "volume": "12",
+    "number": "1",
+    "pages": "698",
+    "citation_venue": "Humanities and Social Sciences Communications, 12(1), 698",
+    "bibtex": "@article{acuna2022predicting,\n  title = {Predicting the longevity of resources shared in scientific publications},\n  author = {Acuna, Daniel E. and Jian, Jian and Zeng, Tong and Liang, Lizhen and Zhuang, Han},\n  year = {2025},\n  publication_date = {2025-05-22},\n  journal = {Humanities and Social Sciences Communications},\n  volume = {12},\n  number = {1},\n  pages = {698},\n  doi = {10.1057/s41599-025-04716-z},\n  url = {https://doi.org/10.1057/s41599-025-04716-z}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1057/s41599-025-04716-z"
+    ],
+    "selected": true
+  },
+  {
+    "id": "taechoyotin2025remor",
+    "title": "REMOR: Automated Peer Review Generation with LLM Reasoning and Multi-Objective Reinforcement Learning",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Pawin Taechoyotin",
+        "given": "Pawin",
+        "family": "Taechoyotin"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2025,
+    "publication_date": "2025-05-16",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "arXiv preprint arXiv:2505.11718",
+    "doi": "10.48550/arXiv.2505.11718",
+    "source_url": "https://arxiv.org/abs/2505.11718",
+    "page_url": "https://scienceofscience.org/publications/remor/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/taechoyotin2025remor.bib",
+    "topics": [
+      "discovery"
+    ],
+    "tags": [
+      "peer-review",
+      "language-models",
+      "reinforcement-learning"
+    ],
+    "summary": "REMOR studies review generation with a reasoning language model and rewards for multiple aspects of review quality. It compares different reward designs and examines how training changes the feedback produced.",
+    "abstract": "AI-based peer review systems tend to produce shallow and overpraising suggestions compared to human feedback. Here, we evaluate how well a reasoning LLM trained with multi-objective reinforcement learning (REMOR) can overcome these limitations. We start by designing a multi-aspect reward function that aligns with human evaluation of reviews. The aspects are related to the review itself (e.g., criticisms, novelty) and the relationship between the review and the manuscript (i.e., relevance). First, we perform supervised fine-tuning of DeepSeek-R1-Distill-Qwen-7B using LoRA on PeerRT, a new dataset of high-quality top AI conference reviews enriched with reasoning traces. We then apply Group Relative Policy Optimization (GRPO) to train two models: REMOR-H (with the human-aligned reward) and REMOR-U (with a uniform reward). Interestingly, the human-aligned reward penalizes aspects typically associated with strong reviews, leading REMOR-U to produce qualitatively more substantive feedback. Our results show that REMOR-U and REMOR-H achieve more than twice the average rewards of human reviews, non-reasoning state-of-the-art agentic multi-modal AI review systems, and general commercial LLM baselines. We found that while the best AI and human reviews are comparable in quality, REMOR avoids the long tail of low-quality human reviews. We discuss how reasoning is key to achieving these improvements and release the Human-aligned Peer Review Reward (HPRR) function, the Peer Review Reasoning-enriched Traces (PeerRT) dataset, and the REMOR models, which we believe can help spur progress in the area.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/remor/paper.pdf"
+      }
+    ],
+    "slug": "taechoyotin2025remor",
+    "authors_text": "Pawin Taechoyotin; Daniel E. Acuna",
+    "authors_short": "Pawin Taechoyotin; Daniel E. Acuna",
+    "topic_labels": [
+      "Peer review & discovery"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "arXiv preprint arXiv:2505.11718",
+    "bibtex": "@article{taechoyotin2025remor,\n  title = {REMOR: Automated Peer Review Generation with LLM Reasoning and Multi-Objective Reinforcement Learning},\n  author = {Taechoyotin, Pawin and Acuna, Daniel E.},\n  year = {2025},\n  publication_date = {2025-05-16},\n  journal = {arXiv preprint arXiv:2505.11718},\n  doi = {10.48550/arXiv.2505.11718},\n  url = {https://arxiv.org/abs/2505.11718}\n}\n",
+    "verified_sources": [
+      "https://arxiv.org/abs/2505.11718"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zhou2022paraphrase",
+    "title": "Paraphrase Identification with Deep Learning: A Review of Datasets and Methods",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Chao Zhou",
+        "given": "Chao",
+        "family": "Zhou"
+      },
+      {
+        "name": "Cheng Qiu",
+        "given": "Cheng",
+        "family": "Qiu"
+      },
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2025,
+    "publication_date": "2025",
+    "format": "article",
+    "status": "",
+    "venue": "IEEE Access",
+    "doi": "10.1109/ACCESS.2025.3556899",
+    "source_url": "https://doi.org/10.1109/ACCESS.2025.3556899",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zhou2022paraphrase.bib",
+    "topics": [
+      "discovery",
+      "foundations"
+    ],
+    "tags": [
+      "text-mining"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "zhou2022paraphrase",
+    "authors_text": "Chao Zhou; Cheng Qiu; Lizhen Liang; Daniel E. Acuna",
+    "authors_short": "Chao Zhou; Cheng Qiu; Lizhen Liang; Daniel E. Acuna",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Cognition & methods"
+    ],
+    "volume": "13",
+    "number": "",
+    "pages": "65797–65822",
+    "citation_venue": "IEEE Access, 13, 65797–65822",
+    "bibtex": "@article{zhou2022paraphrase,\n  title = {Paraphrase Identification with Deep Learning: A Review of Datasets and Methods},\n  author = {Zhou, Chao and Qiu, Cheng and Liang, Lizhen and Acuna, Daniel E.},\n  year = {2025},\n  journal = {IEEE Access},\n  volume = {13},\n  pages = {65797--65822},\n  doi = {10.1109/ACCESS.2025.3556899},\n  url = {https://doi.org/10.1109/ACCESS.2025.3556899}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1109/ACCESS.2025.3556899"
+    ],
+    "selected": false
+  },
+  {
+    "id": "Bibal2024",
+    "title": "RecSOI: recommending research directions using statements of ignorance",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Adrien Bibal",
+        "given": "Adrien",
+        "family": "Bibal"
+      },
+      {
+        "name": "Nourah M. Salem",
+        "given": "Nourah M.",
+        "family": "Salem"
+      },
+      {
+        "name": "Rémi Cardon",
+        "given": "Rémi",
+        "family": "Cardon"
+      },
+      {
+        "name": "Elizabeth K. White",
+        "given": "Elizabeth K.",
+        "family": "White"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Robin Burke",
+        "given": "Robin",
+        "family": "Burke"
+      },
+      {
+        "name": "Lawrence E. Hunter",
+        "given": "Lawrence E.",
+        "family": "Hunter"
+      }
+    ],
+    "year": 2024,
+    "publication_date": "2024-04-22",
+    "format": "article",
+    "status": "",
+    "venue": "Journal of Biomedical Semantics",
+    "doi": "10.1186/s13326-024-00304-3",
+    "source_url": "https://doi.org/10.1186/s13326-024-00304-3",
+    "page_url": "https://scienceofscience.org/publications/recsoi/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/bibal2024.bib",
+    "topics": [
+      "discovery"
+    ],
+    "tags": [
+      "research-recommendation",
+      "recommender-systems",
+      "text-mining"
+    ],
+    "summary": "RecSOI recommends statements of ignorance from scientific articles: passages that identify gaps, uncertainties, or unanswered questions. It matches these passages to a researcher's publication history and presents their surrounding context, helping readers investigate questions connected to their expertise.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "code",
+        "url": "https://github.com/AdrienBibal/RecSOI"
+      }
+    ],
+    "slug": "bibal2024",
+    "authors_text": "Adrien Bibal; Nourah M. Salem; Rémi Cardon; Elizabeth K. White; Daniel E. Acuna; Robin Burke; Lawrence E. Hunter",
+    "authors_short": "Adrien Bibal; Nourah M. Salem; Rémi Cardon; Elizabeth K. White; Daniel E. Acuna; Robin Burke; Lawrence E. Hunter",
+    "topic_labels": [
+      "Peer review & discovery"
+    ],
+    "volume": "15",
+    "number": "1",
+    "pages": "2",
+    "citation_venue": "Journal of Biomedical Semantics, 15(1), 2",
+    "bibtex": "@article{Bibal2024,\n  title = {RecSOI: recommending research directions using statements of ignorance},\n  author = {Bibal, Adrien and Salem, Nourah M. and Cardon, R{\\'e}mi and White, Elizabeth K. and Acuna, Daniel E. and Burke, Robin and Hunter, Lawrence E.},\n  year = {2024},\n  publication_date = {2024-04-22},\n  journal = {Journal of Biomedical Semantics},\n  volume = {15},\n  number = {1},\n  pages = {2},\n  doi = {10.1186/s13326-024-00304-3},\n  url = {https://doi.org/10.1186/s13326-024-00304-3}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1186/s13326-024-00304-3"
+    ],
+    "selected": false
+  },
+  {
+    "id": "XU2024103542",
+    "title": "The impact of heterogeneous shared leadership in scientific teams",
+    "alternate_title": "Shared Leadership in Scientific Teams: Heterogeneity vs. Homogeneity",
+    "authors": [
+      {
+        "name": "Huimin Xu",
+        "given": "Huimin",
+        "family": "Xu"
+      },
+      {
+        "name": "Meijun Liu",
+        "given": "Meijun",
+        "family": "Liu"
+      },
+      {
+        "name": "Yi Bu",
+        "given": "Yi",
+        "family": "Bu"
+      },
+      {
+        "name": "Shujing Sun",
+        "given": "Shujing",
+        "family": "Sun"
+      },
+      {
+        "name": "Yi Zhang",
+        "given": "Yi",
+        "family": "Zhang"
+      },
+      {
+        "name": "Chenwei Zhang",
+        "given": "Chenwei",
+        "family": "Zhang"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Steven Gray",
+        "given": "Steven",
+        "family": "Gray"
+      },
+      {
+        "name": "Eric Meyer",
+        "given": "Eric",
+        "family": "Meyer"
+      },
+      {
+        "name": "Ying Ding",
+        "given": "Ying",
+        "family": "Ding"
+      }
+    ],
+    "year": 2024,
+    "publication_date": "2024",
+    "format": "article",
+    "status": "",
+    "venue": "Information Processing & Management",
+    "doi": "10.1016/j.ipm.2023.103542",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0306457323002790",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/xu2024103542.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "collaboration",
+      "diversity"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "xu2024103542",
+    "authors_text": "Huimin Xu; Meijun Liu; Yi Bu; Shujing Sun; Yi Zhang; Chenwei Zhang; Daniel E. Acuna; Steven Gray; Eric Meyer; Ying Ding",
+    "authors_short": "Huimin Xu; Meijun Liu; Yi Bu; Shujing Sun; Yi Zhang; Chenwei Zhang; Daniel E. Acuna; Steven Gray; Eric Meyer; Ying Ding",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "61",
+    "number": "1",
+    "pages": "103542",
+    "citation_venue": "Information Processing & Management, 61(1), 103542",
+    "bibtex": "@article{XU2024103542,\n  title = {The impact of heterogeneous shared leadership in scientific teams},\n  author = {Xu, Huimin and Liu, Meijun and Bu, Yi and Sun, Shujing and Zhang, Yi and Zhang, Chenwei and Acuna, Daniel E. and Gray, Steven and Meyer, Eric and Ding, Ying},\n  year = {2024},\n  journal = {Information Processing & Management},\n  volume = {61},\n  number = {1},\n  pages = {103542},\n  doi = {10.1016/j.ipm.2023.103542},\n  url = {https://www.sciencedirect.com/science/article/pii/S0306457323002790},\n  issn = {0306-4573}\n}\n",
+    "verified_sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0306457323002790"
+    ],
+    "selected": false
+  },
+  {
+    "id": "liang2024complementary",
+    "title": "The complementary contributions of academia and industry to AI research",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      },
+      {
+        "name": "James Zou",
+        "given": "James",
+        "family": "Zou"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2024,
+    "publication_date": "2024",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "arXiv preprint arXiv:2401.10268",
+    "doi": "",
+    "source_url": "https://arxiv.org/abs/2401.10268",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/liang2024complementary.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "collaboration"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "liang2024complementary",
+    "authors_text": "Lizhen Liang; Han Zhuang; James Zou; Daniel E. Acuna",
+    "authors_short": "Lizhen Liang; Han Zhuang; James Zou; Daniel E. Acuna",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "arXiv preprint arXiv:2401.10268",
+    "bibtex": "@article{liang2024complementary,\n  title = {The complementary contributions of academia and industry to AI research},\n  author = {Liang, Lizhen and Zhuang, Han and Zou, James and Acuna, Daniel E.},\n  year = {2024},\n  journal = {arXiv preprint arXiv:2401.10268},\n  url = {https://arxiv.org/abs/2401.10268}\n}\n",
+    "verified_sources": [
+      "https://arxiv.org/abs/2401.10268"
+    ],
+    "selected": false
+  },
+  {
+    "id": "novoa2024science",
+    "title": "Science Needs You: Mobilizing for Diversity in Award Recognition",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Elizabeth Novoa-Monsalve",
+        "given": "Elizabeth",
+        "family": "Novoa-Monsalve"
+      },
+      {
+        "name": "David Patterson",
+        "given": "David",
+        "family": "Patterson"
+      },
+      {
+        "name": "Stephanie Ludi",
+        "given": "Stephanie",
+        "family": "Ludi"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2024,
+    "publication_date": "2024",
+    "format": "article",
+    "status": "",
+    "venue": "Communications of the ACM",
+    "doi": "",
+    "source_url": "https://dl.acm.org/doi/10.1145/3651150",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/novoa2024science.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "diversity",
+      "careers"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "novoa2024science",
+    "authors_text": "Elizabeth Novoa-Monsalve; David Patterson; Stephanie Ludi; Daniel E Acuna",
+    "authors_short": "Elizabeth Novoa-Monsalve; David Patterson; Stephanie Ludi; Daniel E Acuna",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "67",
+    "number": "8",
+    "pages": "18–21",
+    "citation_venue": "Communications of the ACM, 67(8), 18–21",
+    "bibtex": "@article{novoa2024science,\n  title = {Science Needs You: Mobilizing for Diversity in Award Recognition},\n  author = {Novoa-Monsalve, Elizabeth and Patterson, David and Ludi, Stephanie and Acuna, Daniel E},\n  year = {2024},\n  journal = {Communications of the ACM},\n  volume = {67},\n  number = {8},\n  pages = {18--21},\n  publisher = {ACM New York, NY, USA},\n  url = {https://dl.acm.org/doi/10.1145/3651150}\n}\n",
+    "verified_sources": [
+      "https://dl.acm.org/doi/10.1145/3651150"
+    ],
+    "selected": false
+  },
+  {
+    "id": "taechoyotin2024misti",
+    "title": "MISTI: Metadata-Informed Scientific Text and Image Representation through Contrastive Learning",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Pawin Taechoyotin",
+        "given": "Pawin",
+        "family": "Taechoyotin"
+      },
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2024,
+    "publication_date": "2024",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the Fourth Workshop on Scholarly Document Processing (SDP 2024)",
+    "doi": "10.18653/v1/2024.sdp-1.15",
+    "source_url": "https://aclanthology.org/2024.sdp-1.15/",
+    "page_url": "https://scienceofscience.org/publications/misti/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/taechoyotin2024misti.bib",
+    "topics": [
+      "discovery"
+    ],
+    "tags": [
+      "multimodal-learning",
+      "text-mining",
+      "scholarly-data"
+    ],
+    "summary": "MISTI learns joint representations of scientific figures, captions, and publication metadata. The study tests whether contextual information such as titles, sections, and concepts improves retrieval beyond the image-caption pair alone.",
+    "abstract": "In scientific publications, automatic representations of figures and their captions can be used in NLP, computer vision, and information retrieval tasks. Contrastive learning has proven effective for creating such joint representations for natural scenes, but its application to scientific imagery and descriptions remains under-explored. Recent open-access publication datasets provide an opportunity to understand the effectiveness of this technique as well as evaluate the usefulness of additional metadata, which are available only in the scientific context. Here, we introduce MISTI, a novel model that uses contrastive learning to simultaneously learn the representation of figures, captions, and metadata, such as a paper’s title, sections, and curated concepts from the PubMed Open Access Subset. We evaluate our model on multiple information retrieval tasks, showing substantial improvements over baseline models. Notably, incorporating metadata doubled retrieval performance, achieving a Recall@1 of 30% on a 70K-item caption retrieval task. We qualitatively explore how metadata can be used to strategically retrieve distinctive representations of the same concept but for different sections, such as introduction and results. Additionally, we show that our model seamlessly handles out-of-domain tasks related to image segmentation. We share our dataset and methods (https://github.com/Khempawin/scientific-image-caption-pair/tree/section-attr) and outline future research directions.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/misti/paper.pdf"
+      },
+      {
+        "type": "code",
+        "url": "https://github.com/Khempawin/scientific-image-caption-pair/tree/section-attr"
+      }
+    ],
+    "slug": "taechoyotin2024misti",
+    "authors_text": "Pawin Taechoyotin; Daniel Acuna",
+    "authors_short": "Pawin Taechoyotin; Daniel Acuna",
+    "topic_labels": [
+      "Peer review & discovery"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "155–164",
+    "citation_venue": "Proceedings of the Fourth Workshop on Scholarly Document Processing (SDP 2024), 155–164",
+    "bibtex": "@inproceedings{taechoyotin2024misti,\n  title = {MISTI: Metadata-Informed Scientific Text and Image Representation through Contrastive Learning},\n  author = {Taechoyotin, Pawin and Acuna, Daniel},\n  year = {2024},\n  publication_date = {2024},\n  booktitle = {Proceedings of the Fourth Workshop on Scholarly Document Processing (SDP 2024)},\n  pages = {155--164},\n  doi = {10.18653/v1/2024.sdp-1.15},\n  url = {https://aclanthology.org/2024.sdp-1.15/}\n}\n",
+    "verified_sources": [
+      "https://aclanthology.org/2024.sdp-1.15/"
+    ],
+    "selected": false
+  },
+  {
+    "id": "taechoyotin2024mamorx",
+    "title": "MAMORX: Multi-agent Multi-modal Scientific Review Generation with External Knowledge",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Pawin Taechoyotin",
+        "given": "Pawin",
+        "family": "Taechoyotin"
+      },
+      {
+        "name": "Guanchao Wang",
+        "given": "Guanchao",
+        "family": "Wang"
+      },
+      {
+        "name": "Tong Zeng",
+        "given": "Tong",
+        "family": "Zeng"
+      },
+      {
+        "name": "Bradley Sides",
+        "given": "Bradley",
+        "family": "Sides"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2024,
+    "publication_date": "2024",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "NeurIPS 2024 Workshop on Foundation Models for Science: Progress, Opportunities, and Challenges",
+    "doi": "",
+    "source_url": "https://openreview.net/forum?id=frvkE8rCfX",
+    "page_url": "https://scienceofscience.org/publications/mamorx/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/taechoyotin2024mamorx.bib",
+    "topics": [
+      "discovery"
+    ],
+    "tags": [
+      "peer-review",
+      "language-models",
+      "multimodal-learning"
+    ],
+    "summary": "MAMORX generates scientific reviews using multiple agents and multimodal foundation models. It considers manuscript text, figures, and citations, while retrieving external scholarly information to support assessments of novelty and related work.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "code",
+        "url": "https://github.com/sciosci/mamorx-review-system"
+      },
+      {
+        "type": "demo",
+        "url": "https://rev0.ai"
+      }
+    ],
+    "slug": "taechoyotin2024mamorx",
+    "authors_text": "Pawin Taechoyotin; Guanchao Wang; Tong Zeng; Bradley Sides; Daniel E. Acuna",
+    "authors_short": "Pawin Taechoyotin; Guanchao Wang; Tong Zeng; Bradley Sides; Daniel E. Acuna",
+    "topic_labels": [
+      "Peer review & discovery"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "NeurIPS 2024 Workshop on Foundation Models for Science: Progress, Opportunities, and Challenges",
+    "bibtex": "@inproceedings{taechoyotin2024mamorx,\n  title = {MAMORX: Multi-agent Multi-modal Scientific Review Generation with External Knowledge},\n  author = {Taechoyotin, Pawin and Wang, Guanchao and Zeng, Tong and Sides, Bradley and Acuna, Daniel E.},\n  year = {2024},\n  booktitle = {NeurIPS 2024 Workshop on Foundation Models for Science: Progress, Opportunities, and Challenges},\n  url = {https://openreview.net/forum?id=frvkE8rCfX}\n}\n",
+    "verified_sources": [
+      "https://openreview.net/forum?id=frvkE8rCfX"
+    ],
+    "selected": false
+  },
+  {
+    "id": "10.1162/qss_a_00332",
+    "title": "Incorporating costs and benefits to the evaluation of uncertain research results: applications to cancer research funding",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2024,
+    "publication_date": "2024",
+    "format": "article",
+    "status": "",
+    "venue": "Quantitative Science Studies",
+    "doi": "10.1162/qss_a_00332",
+    "source_url": "https://doi.org/10.1162/qss_a_00332",
+    "page_url": "https://scienceofscience.org/publications/research-costs-benefits/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/10-1162-qss-a-00332.bib",
+    "topics": [
+      "ecosystem",
+      "foundations"
+    ],
+    "tags": [
+      "funding",
+      "decision-making"
+    ],
+    "summary": "A study's chance of being correct is only one part of deciding whether a research program is worth pursuing. This paper develops a decision-theoretic framework that makes potential costs and benefits explicit.",
+    "abstract": "Abstract Correctness is a key aspiration of the scientific process, yet recent studies suggest that many high-profile findings may be difficult to replicate or require considerable evidence for verification. Proposals to fix these issues typically ask for tighter statistical controls (e.g., stricter p-value thresholds or higher statistical power). However, these approaches often overlook the importance of contemplating research outcomes’ potential costs and benefits. Here, we develop a framework grounded in Bayesian decision theory that seamlessly integrates cost-benefit analysis into evaluating research programs with potentially uncertain results. We derive minimally acceptable prestudy odds and positive predictive values for cost and benefit levels. We show that tolerance to inaccurate results changes dramatically due to uncertainties posed by research. We also show that reducing uncertainties (e.g., by recruiting more subjects) may have limited effects on the expected benefit of continuing specific research programs. We apply our framework to several types of cancer research and their funding. Our analysis shows that highly exploratory research designs are easily justifiable due to their potential benefits, even when probabilistic models suggest otherwise. We discuss how the cost and benefit of research could and should always be part of the toolkit used by scientists, institutions, or funding agencies.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://direct.mit.edu/qss/article-pdf/5/4/1047/2482654/qss_a_00332.pdf"
+      }
+    ],
+    "slug": "10-1162-qss-a-00332",
+    "authors_text": "Han Zhuang; Daniel E. Acuna",
+    "authors_short": "Han Zhuang; Daniel E. Acuna",
+    "topic_labels": [
+      "Science of science",
+      "Cognition & methods"
+    ],
+    "volume": "5",
+    "number": "4",
+    "pages": "1047–1069",
+    "citation_venue": "Quantitative Science Studies, 5(4), 1047–1069",
+    "bibtex": "@article{10.1162/qss_a_00332,\n  title = {{Incorporating costs and benefits to the evaluation of uncertain research results: applications to cancer research funding}},\n  author = {Zhuang, Han and Acuna, Daniel E.},\n  year = {2024},\n  publication_date = {2024},\n  journal = {Quantitative Science Studies},\n  pages = {1047--1069},\n  doi = {10.1162/qss_a_00332},\n  url = {https://doi.org/10.1162/qss_a_00332},\n  issn = {2641-3337}\n,\n  volume = {5}\n,\n  number = {4}\n}",
+    "verified_sources": [
+      "https://doi.org/10.1162/qss_a_00332"
+    ],
+    "selected": false
+  },
+  {
+    "id": "varasteh2024comparative",
+    "title": "Comparative Explanations for Recommendation: Research Directions",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Meysam Varasteh",
+        "given": "Meysam",
+        "family": "Varasteh"
+      },
+      {
+        "name": "Elizabeth McKinnie",
+        "given": "Elizabeth",
+        "family": "McKinnie"
+      },
+      {
+        "name": "Amanda Aird",
+        "given": "Amanda",
+        "family": "Aird"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Robin Burke",
+        "given": "Robin",
+        "family": "Burke"
+      }
+    ],
+    "year": 2024,
+    "publication_date": "2024",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the 11th Joint Workshop on Interfaces and Human Decision Making for Recommender Systems (IntRS 2024), co-located with RecSys 2024",
+    "doi": "",
+    "source_url": "https://ceur-ws.org/Vol-3815/paper1.pdf",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/varasteh2024comparative.bib",
+    "topics": [
+      "discovery",
+      "foundations"
+    ],
+    "tags": [
+      "recommender-systems",
+      "ai-bias",
+      "human-computer-interaction"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "varasteh2024comparative",
+    "authors_text": "Meysam Varasteh; Elizabeth McKinnie; Amanda Aird; Daniel E. Acuna; Robin Burke",
+    "authors_short": "Meysam Varasteh; Elizabeth McKinnie; Amanda Aird; Daniel E. Acuna; Robin Burke",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "Proceedings of the 11th Joint Workshop on Interfaces and Human Decision Making for Recommender Systems (IntRS 2024), co-located with RecSys 2024",
+    "bibtex": "@inproceedings{varasteh2024comparative,\n  title = {Comparative Explanations for Recommendation: Research Directions},\n  author = {Varasteh, Meysam and McKinnie, Elizabeth and Aird, Amanda and Acuna, Daniel E. and Burke, Robin},\n  year = {2024},\n  booktitle = {Proceedings of the 11th Joint Workshop on Interfaces and Human Decision Making for Recommender Systems (IntRS 2024), co-located with RecSys 2024},\n  url = {https://ceur-ws.org/Vol-3815/paper1.pdf}\n}\n",
+    "verified_sources": [
+      "https://ceur-ws.org/Vol-3815/paper1.pdf"
+    ],
+    "selected": false
+  },
+  {
+    "id": "leto2024first",
+    "title": "A First Step towards Measuring Interdisciplinary Engagement in Scientific Publications: A Case Study on NLP+ CSS Research",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Alexandria Leto",
+        "given": "Alexandria",
+        "family": "Leto"
+      },
+      {
+        "name": "Shamik Roy",
+        "given": "Shamik",
+        "family": "Roy"
+      },
+      {
+        "name": "Alexander Hoyle",
+        "given": "Alexander",
+        "family": "Hoyle"
+      },
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      },
+      {
+        "name": "María Leonor Pacheco",
+        "given": "María Leonor",
+        "family": "Pacheco"
+      }
+    ],
+    "year": 2024,
+    "publication_date": "2024",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the Sixth Workshop on Natural Language Processing and Computational Social Science (NLP+ CSS 2024)",
+    "doi": "",
+    "source_url": "https://aclanthology.org/2024.nlpcss-1.11/",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/leto2024first.bib",
+    "topics": [
+      "discovery",
+      "ecosystem"
+    ],
+    "tags": [
+      "interdisciplinarity",
+      "citation-analysis",
+      "text-mining"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "leto2024first",
+    "authors_text": "Alexandria Leto; Shamik Roy; Alexander Hoyle; Daniel Acuna; María Leonor Pacheco",
+    "authors_short": "Alexandria Leto; Shamik Roy; Alexander Hoyle; Daniel Acuna; María Leonor Pacheco",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "144–158",
+    "citation_venue": "Proceedings of the Sixth Workshop on Natural Language Processing and Computational Social Science (NLP+ CSS 2024), 144–158",
+    "bibtex": "@inproceedings{leto2024first,\n  title = {A First Step towards Measuring Interdisciplinary Engagement in Scientific Publications: A Case Study on NLP+ CSS Research},\n  author = {Leto, Alexandria and Roy, Shamik and Hoyle, Alexander and Acuna, Daniel and Pacheco, Mar{\\'\\i}a Leonor},\n  year = {2024},\n  booktitle = {Proceedings of the Sixth Workshop on Natural Language Processing and Computational Social Science (NLP+ CSS 2024)},\n  pages = {144--158},\n  url = {https://aclanthology.org/2024.nlpcss-1.11/}\n}\n",
+    "verified_sources": [
+      "https://aclanthology.org/2024.nlpcss-1.11/"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zhuang2023computational",
+    "title": "A computational analysis of accessibility, readability, and explainability of figures in open access publications",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      },
+      {
+        "name": "Tzu-Yang Huang",
+        "given": "Tzu-Yang",
+        "family": "Huang"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2023,
+    "publication_date": "2023",
+    "format": "article",
+    "status": "",
+    "venue": "EPJ Data Science",
+    "doi": "",
+    "source_url": "https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-023-00380-y",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zhuang2023computational.bib",
+    "topics": [
+      "integrity",
+      "ecosystem"
+    ],
+    "tags": [
+      "figure-accessibility"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "zhuang2023computational",
+    "authors_text": "Han Zhuang; Tzu-Yang Huang; Daniel E Acuna",
+    "authors_short": "Han Zhuang; Tzu-Yang Huang; Daniel E Acuna",
+    "topic_labels": [
+      "Research integrity",
+      "Science of science"
+    ],
+    "volume": "12",
+    "number": "1",
+    "pages": "5",
+    "citation_venue": "EPJ Data Science, 12(1), 5",
+    "bibtex": "@article{zhuang2023computational,\n  title = {A computational analysis of accessibility, readability, and explainability of figures in open access publications},\n  author = {Zhuang, Han and Huang, Tzu-Yang and Acuna, Daniel E},\n  year = {2023},\n  journal = {EPJ Data Science},\n  volume = {12},\n  number = {1},\n  pages = {5},\n  publisher = {Springer Berlin Heidelberg},\n  url = {https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-023-00380-y}\n}\n",
+    "verified_sources": [
+      "https://epjdatascience.springeropen.com/articles/10.1140/epjds/s13688-023-00380-y"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2022",
+    "title": "Author-suggested reviewers rate manuscripts much more favorably: A cross-sectional analysis of the neuroscience section of PLOS ONE",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "D E Acuna",
+        "given": "D E",
+        "family": "Acuna"
+      },
+      {
+        "name": "M Teplitskiy",
+        "given": "M",
+        "family": "Teplitskiy"
+      },
+      {
+        "name": "J. Evans",
+        "given": "J.",
+        "family": "Evans"
+      },
+      {
+        "name": "K. Kording",
+        "given": "K.",
+        "family": "Kording"
+      }
+    ],
+    "year": 2022,
+    "publication_date": "2022-12-12",
+    "format": "article",
+    "status": "",
+    "venue": "PLOS ONE",
+    "doi": "10.1371/journal.pone.0273994",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273994",
+    "page_url": "https://scienceofscience.org/publications/author-suggested-reviewers/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2022.bib",
+    "topics": [
+      "integrity",
+      "discovery",
+      "ecosystem"
+    ],
+    "tags": [
+      "peer-review",
+      "review-bias"
+    ],
+    "summary": "This study examines the association between author-suggested reviewers and peer-review outcomes. It uses records from the neuroscience section of PLOS ONE to compare reviewer invitations, evaluations, and acceptance outcomes.",
+    "abstract": "Peer review is an important part of science, aimed at providing expert and objective assessment of a manuscript. Because of many factors, including time constraints, unique expertise needs, and deference, many journals ask authors to suggest peer reviewers for their own manuscript. Previous researchers have found differing effects about this practice that might be inconclusive due to sample sizes. In this article, we analyze the association between author-suggested reviewers and review invitation, review scores, acceptance rates, and subjective review quality using a large dataset of close to 8K manuscripts from 46K authors and 21K reviewers from the journal PLOS ONE’s Neuroscience section. We found that all-author-suggested review panels increase the chances of acceptance by 20 percent points vs all-editor-suggested panels while agreeing to review less often. While PLOS ONE has since ended the practice of asking for suggested reviewers, many others still use them and perhaps should consider the results presented here.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/author-suggested-reviewers/paper.pdf"
+      }
+    ],
+    "slug": "acuna2022",
+    "authors_text": "D E Acuna; M Teplitskiy; J. Evans; K. Kording",
+    "authors_short": "D E Acuna; M Teplitskiy; J. Evans; K. Kording",
+    "topic_labels": [
+      "Research integrity",
+      "Peer review & discovery",
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "PLOS ONE",
+    "bibtex": "@article{acuna2022,\n  title = {Author-suggested reviewers rate manuscripts much more favorably: A cross-sectional analysis of the neuroscience section of PLOS ONE},\n  author = {Acuna, D E and Teplitskiy, M and Evans, J. and Kording, K.},\n  year = {2022},\n  publication_date = {2022-12-12},\n  journal = {PLOS ONE},\n  doi = {10.1371/journal.pone.0273994},\n  url = {https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273994}\n}\n",
+    "verified_sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0273994"
+    ],
+    "selected": false
+  },
+  {
+    "id": "keacuna2022",
+    "title": "A dataset of mentorship in bioscience with semantic and demographic estimations",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Q. Ke",
+        "given": "Q.",
+        "family": "Ke"
+      },
+      {
+        "name": "L. Liang",
+        "given": "L.",
+        "family": "Liang"
+      },
+      {
+        "name": "Y. Ding",
+        "given": "Y.",
+        "family": "Ding"
+      },
+      {
+        "name": "S V David",
+        "given": "S V",
+        "family": "David"
+      },
+      {
+        "name": "D E Acuna",
+        "given": "D E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2022,
+    "publication_date": "2022-08-02",
+    "format": "article",
+    "status": "",
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-022-01578-x",
+    "source_url": "https://www.nature.com/articles/s41597-022-01578-x",
+    "page_url": "https://scienceofscience.org/publications/mentorship-dataset/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/keacuna2022.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "mentorship",
+      "scholarly-data",
+      "diversity"
+    ],
+    "summary": "This data descriptor introduces a resource linking academic mentorship relationships to publication records, research representations, and demographic estimates. It is designed to support analysis of mentorship and scientific careers.",
+    "abstract": "Mentorship in science is crucial for topic choice, career decisions, and the success of mentees and mentors. Typically, researchers who study mentorship use article co-authorship and doctoral dissertation datasets. However, available datasets of this type focus on narrow selections of fields and miss out on early career and non-publication-related interactions. Here, we describe Mentorship, a crowdsourced dataset of 743176 mentorship relationships among 738989 scientists primarily in biosciences that avoids these shortcomings. Our dataset enriches the Academic Family Tree project by adding publication data from the Microsoft Academic Graph and “semantic” representations of research using deep learning content analysis. Because gender and race have become critical dimensions when analyzing mentorship and disparities in science, we also provide estimations of these factors. We perform extensive validations of the profile–publication matching, semantic content, and demographic inferences, which mostly cover neuroscience and biomedical sciences. We anticipate this dataset will spur the study of mentorship in science and deepen our understanding of its role in scientists’ career outcomes.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/mentorship-dataset/paper.pdf"
+      },
+      {
+        "type": "dataset",
+        "url": "https://zenodo.org/record/4917086"
+      }
+    ],
+    "slug": "keacuna2022",
+    "authors_text": "Q. Ke; L. Liang; Y. Ding; S V David; D E Acuna",
+    "authors_short": "Q. Ke; L. Liang; Y. Ding; S V David; D E Acuna",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "9",
+    "number": "467",
+    "pages": "",
+    "citation_venue": "Scientific Data, 9(467)",
+    "bibtex": "@article{keacuna2022,\n  title = {A dataset of mentorship in bioscience with semantic and demographic estimations},\n  author = {Ke, Q. and Liang, L. and Ding, Y. and David, S V and Acuna, D E},\n  year = {2022},\n  publication_date = {2022-08-02},\n  journal = {Scientific Data},\n  volume = {9},\n  number = {467},\n  doi = {10.1038/s41597-022-01578-x},\n  url = {https://www.nature.com/articles/s41597-022-01578-x}\n}\n",
+    "verified_sources": [
+      "https://www.nature.com/articles/s41597-022-01578-x"
+    ],
+    "selected": false
+  },
+  {
+    "id": "liu2022team",
+    "title": "Team formation and team impact: The balance between team freshness and repeat collaboration",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Meijun Liu",
+        "given": "Meijun",
+        "family": "Liu"
+      },
+      {
+        "name": "Ajay Jaiswal",
+        "given": "Ajay",
+        "family": "Jaiswal"
+      },
+      {
+        "name": "Yi Bu",
+        "given": "Yi",
+        "family": "Bu"
+      },
+      {
+        "name": "Chao Min",
+        "given": "Chao",
+        "family": "Min"
+      },
+      {
+        "name": "Sijie Yang",
+        "given": "Sijie",
+        "family": "Yang"
+      },
+      {
+        "name": "Zhibo Liu",
+        "given": "Zhibo",
+        "family": "Liu"
+      },
+      {
+        "name": "Daniel Acuña",
+        "given": "Daniel",
+        "family": "Acuña"
+      },
+      {
+        "name": "Ying Ding",
+        "given": "Ying",
+        "family": "Ding"
+      }
+    ],
+    "year": 2022,
+    "publication_date": "2022",
+    "format": "article",
+    "status": "",
+    "venue": "Journal of Informetrics",
+    "doi": "10.1016/j.joi.2022.101337",
+    "source_url": "https://doi.org/10.1016/j.joi.2022.101337",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/liu2022team.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "collaboration",
+      "citation-analysis"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "liu2022team",
+    "authors_text": "Meijun Liu; Ajay Jaiswal; Yi Bu; Chao Min; Sijie Yang; Zhibo Liu; Daniel Acuña; Ying Ding",
+    "authors_short": "Meijun Liu; Ajay Jaiswal; Yi Bu; Chao Min; Sijie Yang; Zhibo Liu; Daniel Acuña; Ying Ding",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "16",
+    "number": "4",
+    "pages": "101337",
+    "citation_venue": "Journal of Informetrics, 16(4), 101337",
+    "bibtex": "@article{liu2022team,\n  title = {Team formation and team impact: The balance between team freshness and repeat collaboration},\n  author = {Liu, Meijun and Jaiswal, Ajay and Bu, Yi and Min, Chao and Yang, Sijie and Liu, Zhibo and Acuña, Daniel and Ding, Ying},\n  year = {2022},\n  journal = {Journal of Informetrics},\n  volume = {16},\n  number = {4},\n  pages = {101337},\n  doi = {10.1016/j.joi.2022.101337},\n  url = {https://doi.org/10.1016/j.joi.2022.101337}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1016/j.joi.2022.101337"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acunaiconference2022",
+    "title": "Predicting the usage of scientific datasets based on article, author, institution, and journal bibliometrics",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Zijun Yi",
+        "given": "Zijun",
+        "family": "Yi"
+      },
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      }
+    ],
+    "year": 2022,
+    "publication_date": "2022",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "International Conference on Information",
+    "doi": "10.1007/978-3-030-96957-8_5",
+    "source_url": "https://link.springer.com/chapter/10.1007/978-3-030-96957-8_5",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acunaiconference2022.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "dataset-discovery",
+      "citation-analysis"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acunaiconference2022",
+    "authors_text": "Daniel E. Acuna; Zijun Yi; Lizhen Liang; Han Zhuang",
+    "authors_short": "Daniel E. Acuna; Zijun Yi; Lizhen Liang; Han Zhuang",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "42–52",
+    "citation_venue": "International Conference on Information, 42–52",
+    "bibtex": "@inproceedings{acunaiconference2022,\n  title = {Predicting the usage of scientific datasets based on article, author, institution, and journal bibliometrics},\n  author = {Acuna, Daniel E. and Yi, Zijun and Liang, Lizhen and Zhuang, Han},\n  year = {2022},\n  booktitle = {International Conference on Information},\n  pages = {42--52},\n  doi = {10.1007/978-3-030-96957-8_5},\n  url = {https://link.springer.com/chapter/10.1007/978-3-030-96957-8_5}\n}\n",
+    "verified_sources": [
+      "https://link.springer.com/chapter/10.1007/978-3-030-96957-8_5"
+    ],
+    "selected": false
+  },
+  {
+    "id": "bu2022workshop",
+    "title": "International Workshop on Data-driven Science of Science",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Yi Bu",
+        "given": "Yi",
+        "family": "Bu"
+      },
+      {
+        "name": "Meijun Liu",
+        "given": "Meijun",
+        "family": "Liu"
+      },
+      {
+        "name": "Yujia Zhai",
+        "given": "Yujia",
+        "family": "Zhai"
+      },
+      {
+        "name": "Ying Ding",
+        "given": "Ying",
+        "family": "Ding"
+      },
+      {
+        "name": "Feng Xia",
+        "given": "Feng",
+        "family": "Xia"
+      },
+      {
+        "name": "Daniel E. Acuña",
+        "given": "Daniel E.",
+        "family": "Acuña"
+      },
+      {
+        "name": "Yi Zhang",
+        "given": "Yi",
+        "family": "Zhang"
+      }
+    ],
+    "year": 2022,
+    "publication_date": "2022",
+    "format": "inproceedings",
+    "status": "Workshop announcement",
+    "venue": "Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining",
+    "doi": "10.1145/3534678.3542891",
+    "source_url": "https://doi.org/10.1145/3534678.3542891",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/bu2022workshop.bib",
+    "topics": [
+      "ecosystem",
+      "discovery"
+    ],
+    "tags": [
+      "scholarly-data"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "bu2022workshop",
+    "authors_text": "Yi Bu; Meijun Liu; Yujia Zhai; Ying Ding; Feng Xia; Daniel E. Acuña; Yi Zhang",
+    "authors_short": "Yi Bu; Meijun Liu; Yujia Zhai; Ying Ding; Feng Xia; Daniel E. Acuña; Yi Zhang",
+    "topic_labels": [
+      "Science of science",
+      "Peer review & discovery"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "4856–4857",
+    "citation_venue": "Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, 4856–4857",
+    "bibtex": "@inproceedings{bu2022workshop,\n  title = {International Workshop on Data-driven Science of Science},\n  author = {Bu, Yi and Liu, Meijun and Zhai, Yujia and Ding, Ying and Xia, Feng and Acuña, Daniel E. and Zhang, Yi},\n  year = {2022},\n  booktitle = {Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining},\n  pages = {4856--4857},\n  doi = {10.1145/3534678.3542891},\n  url = {https://doi.org/10.1145/3534678.3542891},\n  note = {Workshop announcement}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1145/3534678.3542891"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zhuangacuna2021",
+    "title": "Graphical integrity issues in open access publications: detection and patterns of proportional ink violations",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      },
+      {
+        "name": "Tzu-Yang Huang",
+        "given": "Tzu-Yang",
+        "family": "Huang"
+      },
+      {
+        "name": "Daniel Ernesto Acuna",
+        "given": "Daniel Ernesto",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2021,
+    "publication_date": "2021-12-13",
+    "format": "article",
+    "status": "",
+    "venue": "PloS Computational Biology",
+    "doi": "10.1371/journal.pcbi.1009650",
+    "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009650",
+    "page_url": "https://scienceofscience.org/publications/graphical-integrity/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zhuangacuna2021.bib",
+    "topics": [
+      "integrity"
+    ],
+    "tags": [
+      "figure-integrity",
+      "graphical-integrity"
+    ],
+    "summary": "This study examines violations of the proportional ink principle: the amount of visual ink representing a value should agree with that value. It develops an automated method for detecting these inconsistencies in scientific bar charts.",
+    "abstract": "Academic graphs are essential for communicating complex scientific ideas and results. To ensure that these graphs truthfully reflect underlying data and relationships, visualization researchers have proposed several principles to guide the graph creation process. However, the extent of violations of these principles in academic publications is unknown. In this work, we develop a deep learning-based method to accurately measure violations of the proportional ink principle (AUC = 0.917), which states that the size of shaded areas in graphs should be consistent with their corresponding quantities. We apply our method to analyze a large sample of bar charts contained in 300K figures from open access publications. Our results estimate that 5% of bar charts contain proportional ink violations. Further analysis reveals that these graphical integrity issues are significantly more prevalent in some research fields, such as psychology and computer science, and some regions of the globe. Additionally, we find no temporal and seniority trends in violations. Finally, apart from openly releasing our large annotated dataset and method, we discuss how computational research integrity could be part of peer-review and the publication processes.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/graphical-integrity/paper.pdf"
+      },
+      {
+        "type": "code",
+        "url": "https://github.com/sciosci/graph_check"
+      }
+    ],
+    "slug": "zhuangacuna2021",
+    "authors_text": "Han Zhuang; Tzu-Yang Huang; Daniel Ernesto Acuna",
+    "authors_short": "Han Zhuang; Tzu-Yang Huang; Daniel Ernesto Acuna",
+    "topic_labels": [
+      "Research integrity"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "PloS Computational Biology",
+    "bibtex": "@article{zhuangacuna2021,\n  title = {Graphical integrity issues in open access publications: detection and patterns of proportional ink violations},\n  author = {Zhuang, Han and Huang, Tzu-Yang and Acuna, Daniel Ernesto},\n  year = {2021},\n  publication_date = {2021-12-13},\n  journal = {PloS Computational Biology},\n  doi = {10.1371/journal.pcbi.1009650},\n  url = {https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009650}\n}\n",
+    "verified_sources": [
+      "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009650"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2021mlworkshop",
+    "title": "Machine Learning and Artificial Intelligence for Science of Science and Computational Discovery: Principles, Applications, and Future Opportunities",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Tong Zeng",
+        "given": "Tong",
+        "family": "Zeng"
+      },
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      },
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      }
+    ],
+    "year": 2021,
+    "publication_date": "2021",
+    "format": "inproceedings",
+    "status": "Workshop description",
+    "venue": "iConference 2021 workshop",
+    "doi": "",
+    "source_url": "https://scienceofscience.org/workshops/",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2021mlworkshop.bib",
+    "topics": [
+      "discovery",
+      "ecosystem",
+      "foundations"
+    ],
+    "tags": [
+      "scholarly-data",
+      "text-mining",
+      "statistical-methods"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2021mlworkshop",
+    "authors_text": "Daniel E. Acuna; Tong Zeng; Han Zhuang; Lizhen Liang",
+    "authors_short": "Daniel E. Acuna; Tong Zeng; Han Zhuang; Lizhen Liang",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Science of science",
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "iConference 2021 workshop",
+    "bibtex": "@inproceedings{acuna2021mlworkshop,\n  title = {Machine Learning and Artificial Intelligence for Science of Science and Computational Discovery: Principles, Applications, and Future Opportunities},\n  author = {Acuna, Daniel E. and Zeng, Tong and Zhuang, Han and Liang, Lizhen},\n  year = {2021},\n  booktitle = {iConference 2021 workshop},\n  url = {https://scienceofscience.org/workshops/},\n  note = {Workshop description}\n}\n",
+    "verified_sources": [
+      "https://scienceofscience.org/workshops/"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2021eileen",
+    "title": "EILEEN: A recommendation system for scientific publications and grants",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Kartik Nagre",
+        "given": "Kartik",
+        "family": "Nagre"
+      },
+      {
+        "name": "Priya Matnani",
+        "given": "Priya",
+        "family": "Matnani"
+      }
+    ],
+    "year": 2021,
+    "publication_date": "2021",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "arXiv:2110.09663",
+    "doi": "10.48550/arXiv.2110.09663",
+    "source_url": "https://arxiv.org/abs/2110.09663",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2021eileen.bib",
+    "topics": [
+      "discovery",
+      "ecosystem"
+    ],
+    "tags": [
+      "research-recommendation",
+      "recommender-systems",
+      "funding",
+      "text-mining"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2021eileen",
+    "authors_text": "Daniel E. Acuna; Kartik Nagre; Priya Matnani",
+    "authors_short": "Daniel E. Acuna; Kartik Nagre; Priya Matnani",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "arXiv:2110.09663",
+    "bibtex": "@article{acuna2021eileen,\n  title = {EILEEN: A recommendation system for scientific publications and grants},\n  author = {Acuna, Daniel E. and Nagre, Kartik and Matnani, Priya},\n  year = {2021},\n  journal = {arXiv:2110.09663},\n  doi = {10.48550/arXiv.2110.09663},\n  url = {https://arxiv.org/abs/2110.09663}\n}\n",
+    "verified_sources": [
+      "https://arxiv.org/abs/2110.09663"
+    ],
+    "selected": false
+  },
+  {
+    "id": "10.1145/3461702.3462616",
+    "title": "Are AI Ethics Conferences Different and More Diverse Compared to Traditional Computer Science Conferences?",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      }
+    ],
+    "year": 2021,
+    "publication_date": "2021",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society",
+    "doi": "10.1145/3461702.3462616",
+    "source_url": "https://dl.acm.org/doi/pdf/10.1145/3461702.3462616",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/10-1145-3461702-3462616.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "diversity",
+      "responsible-ai"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "code",
+        "url": "https://github.com/sciosci/demographicx"
+      }
+    ],
+    "slug": "10-1145-3461702-3462616",
+    "authors_text": "Daniel E. Acuna; Lizhen Liang",
+    "authors_short": "Daniel E. Acuna; Lizhen Liang",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "307–315",
+    "citation_venue": "Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society, 307–315",
+    "bibtex": "@inproceedings{10.1145/3461702.3462616,\n  title = {Are AI Ethics Conferences Different and More Diverse Compared to Traditional Computer Science Conferences?},\n  author = {Acuna, Daniel E. and Liang, Lizhen},\n  year = {2021},\n  booktitle = {Proceedings of the 2021 AAAI/ACM Conference on AI, Ethics, and Society},\n  pages = {307–315},\n  publisher = {Association for Computing Machinery},\n  doi = {10.1145/3461702.3462616},\n  url = {https://dl.acm.org/doi/pdf/10.1145/3461702.3462616},\n  isbn = {9781450384735}\n}\n",
+    "verified_sources": [
+      "https://dl.acm.org/doi/pdf/10.1145/3461702.3462616"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zengacuna2020",
+    "title": "Large-scale author name disambiguation using approximate network structures",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Tong Zeng",
+        "given": "Tong",
+        "family": "Zeng"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020-07-17",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "International Conference on Computational Social Science",
+    "doi": "10.5281/zenodo.4403705",
+    "source_url": "https://scienceofscience.org/assets/pdf/ic2s2-author_name_disambiguation_zeng_and_acuna.pdf",
+    "page_url": "https://scienceofscience.org/publications/ic2s2-author-name-disambiguation.html",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zengacuna2020.bib",
+    "topics": [
+      "discovery",
+      "ecosystem"
+    ],
+    "tags": [
+      "scholarly-data",
+      "citation-analysis"
+    ],
+    "summary": "Names alone are unreliable identifiers: different people can share a name, and one person's name can appear in several forms. This work investigates a scalable approach to author-name disambiguation using approximate network structures.",
+    "abstract": "Properly identifying the author of a scientific article is an important task for giving credit, tracking progress, and identifying ideas’ lineages. Usually, publications and citations do not provide unique identifiers to authors but only the raw string character representation of their name and affiliation. The fundamental problem is that an author might change the string representations due to changing in name spelling (e.g., removing accents), journal limitations (e.g., only allow first letter of first name), or simply two people having the same name. Several researchers have proposed methods to solve this problem, but most methods do not scale well and are not open to the community. In this work, we develop a scalable method that we make publicly available to disambiguate large-scale publications",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/ic2s2-author-name-disambiguation.pdf"
+      }
+    ],
+    "slug": "zengacuna2020",
+    "authors_text": "Tong Zeng; Daniel E Acuna",
+    "authors_short": "Tong Zeng; Daniel E Acuna",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "International Conference on Computational Social Science",
+    "bibtex": "@article{zengacuna2020,\n  title = {Large-scale author name disambiguation using approximate network structures},\n  author = {Zeng, Tong and Acuna, Daniel E},\n  year = {2020},\n  publication_date = {2020-07-17},\n  journal = {International Conference on Computational Social Science},\n  doi = {10.5281/zenodo.4403705},\n  url = {https://scienceofscience.org/assets/pdf/ic2s2-author_name_disambiguation_zeng_and_acuna.pdf}\n}\n",
+    "verified_sources": [
+      "https://scienceofscience.org/assets/pdf/ic2s2-author_name_disambiguation_zeng_and_acuna.pdf"
+    ],
+    "selected": false
+  },
+  {
+    "id": "jas2020pyglmnet",
+    "title": "Pyglmnet: Python implementation of elastic-net regularized generalized linear models",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Mainak Jas",
+        "given": "Mainak",
+        "family": "Jas"
+      },
+      {
+        "name": "Titipat Achakulvisut",
+        "given": "Titipat",
+        "family": "Achakulvisut"
+      },
+      {
+        "name": "Aid Idrizović",
+        "given": "Aid",
+        "family": "Idrizović"
+      },
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      },
+      {
+        "name": "Matthew Antalek",
+        "given": "Matthew",
+        "family": "Antalek"
+      },
+      {
+        "name": "Vinicius Marques",
+        "given": "Vinicius",
+        "family": "Marques"
+      },
+      {
+        "name": "Tommy Odland",
+        "given": "Tommy",
+        "family": "Odland"
+      },
+      {
+        "name": "Ravi Garg",
+        "given": "Ravi",
+        "family": "Garg"
+      },
+      {
+        "name": "Mayank Agrawal",
+        "given": "Mayank",
+        "family": "Agrawal"
+      },
+      {
+        "name": "Yu Umegaki",
+        "given": "Yu",
+        "family": "Umegaki"
+      },
+      {
+        "name": "Peter Foley",
+        "given": "Peter",
+        "family": "Foley"
+      },
+      {
+        "name": "Hugo Fernandes",
+        "given": "Hugo",
+        "family": "Fernandes"
+      },
+      {
+        "name": "Drew Harris",
+        "given": "Drew",
+        "family": "Harris"
+      },
+      {
+        "name": "Beibin Li",
+        "given": "Beibin",
+        "family": "Li"
+      },
+      {
+        "name": "Olivier Pieters",
+        "given": "Olivier",
+        "family": "Pieters"
+      },
+      {
+        "name": "Scott Otterson",
+        "given": "Scott",
+        "family": "Otterson"
+      },
+      {
+        "name": "Giovanni De Toni",
+        "given": "Giovanni",
+        "family": "De Toni"
+      },
+      {
+        "name": "Chris Rodgers",
+        "given": "Chris",
+        "family": "Rodgers"
+      },
+      {
+        "name": "Eva Dyer",
+        "given": "Eva",
+        "family": "Dyer"
+      },
+      {
+        "name": "Matti Hamalainen",
+        "given": "Matti",
+        "family": "Hamalainen"
+      },
+      {
+        "name": "Konrad Kording",
+        "given": "Konrad",
+        "family": "Kording"
+      },
+      {
+        "name": "Pavan Ramkumar",
+        "given": "Pavan",
+        "family": "Ramkumar"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020-03-01",
+    "format": "article",
+    "status": "",
+    "venue": "Journal of Open Source Software",
+    "doi": "10.21105/joss.01959",
+    "source_url": "https://joss.theoj.org/papers/10.21105/joss.01959",
+    "page_url": "https://scienceofscience.org/publications/pyglmnet/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/jas2020pyglmnet.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "statistical-methods"
+    ],
+    "summary": "Pyglmnet implements generalized linear models with penalties that help control model complexity. Researchers can select a response distribution and regularization approach within a Python workflow, including applications where observations are counts, binary outcomes, or continuous measurements.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "code",
+        "url": "https://github.com/glm-tools/pyglmnet"
+      }
+    ],
+    "slug": "jas2020pyglmnet",
+    "authors_text": "Mainak Jas; Titipat Achakulvisut; Aid Idrizović; Daniel Acuna; Matthew Antalek; Vinicius Marques; Tommy Odland; Ravi Garg; Mayank Agrawal; Yu Umegaki; Peter Foley; Hugo Fernandes; Drew Harris; Beibin Li; Olivier Pieters; Scott Otterson; Giovanni De Toni; Chris Rodgers; Eva Dyer; Matti Hamalainen; Konrad Kording; Pavan Ramkumar",
+    "authors_short": "Mainak Jas; Titipat Achakulvisut; Aid Idrizović; et al.",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "5",
+    "number": "47",
+    "pages": "1959",
+    "citation_venue": "Journal of Open Source Software, 5(47), 1959",
+    "bibtex": "@article{jas2020pyglmnet,\n  title = {Pyglmnet: Python implementation of elastic-net regularized generalized linear models},\n  author = {Jas, Mainak and Achakulvisut, Titipat and Idrizović, Aid and Acuna, Daniel and Antalek, Matthew and Marques, Vinicius and Odland, Tommy and Garg, Ravi and Agrawal, Mayank and Umegaki, Yu and Foley, Peter and Fernandes, Hugo and Harris, Drew and Li, Beibin and Pieters, Olivier and Otterson, Scott and De Toni, Giovanni and Rodgers, Chris and Dyer, Eva and Hamalainen, Matti and Kording, Konrad and Ramkumar, Pavan},\n  year = {2020},\n  publication_date = {2020-03-01},\n  journal = {Journal of Open Source Software},\n  volume = {5},\n  number = {47},\n  pages = {1959},\n  doi = {10.21105/joss.01959},\n  url = {https://joss.theoj.org/papers/10.21105/joss.01959}\n}\n",
+    "verified_sources": [
+      "https://joss.theoj.org/papers/10.21105/joss.01959"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2020nullmodel",
+    "title": "Estimating a Null Model of Scientific Image Reuse to Support Research Integrity Investigations",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      },
+      {
+        "name": "Ziyue Xiang",
+        "given": "Ziyue",
+        "family": "Xiang"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020-02-22",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "arXiv:2003.00878",
+    "doi": "10.48550/arXiv.2003.00878",
+    "source_url": "https://arxiv.org/abs/2003.00878",
+    "page_url": "https://scienceofscience.org/publications/image-reuse-null-model/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2020nullmodel.bib",
+    "topics": [
+      "integrity",
+      "foundations"
+    ],
+    "tags": [
+      "figure-integrity",
+      "image-forensics",
+      "statistical-methods"
+    ],
+    "summary": "Image similarities need a reference point: a repeated pattern might be rare, or it might be common in scientific imagery. This preprint develops a statistical baseline for estimating how often a feature could occur by chance.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://arxiv.org/pdf/2003.00878"
+      }
+    ],
+    "slug": "acuna2020nullmodel",
+    "authors_text": "Daniel E. Acuna; Ziyue Xiang",
+    "authors_short": "Daniel E. Acuna; Ziyue Xiang",
+    "topic_labels": [
+      "Research integrity",
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "arXiv:2003.00878",
+    "bibtex": "@article{acuna2020nullmodel,\n  title = {Estimating a Null Model of Scientific Image Reuse to Support Research Integrity Investigations},\n  author = {Acuna, Daniel E. and Xiang, Ziyue},\n  year = {2020},\n  publication_date = {2020-02-22},\n  journal = {arXiv:2003.00878},\n  doi = {10.48550/arXiv.2003.00878},\n  url = {https://arxiv.org/abs/2003.00878}\n}\n",
+    "verified_sources": [
+      "https://arxiv.org/abs/2003.00878"
+    ],
+    "selected": false
+  },
+  {
+    "id": "achakulvisut2020pubmed",
+    "title": "Pubmed Parser: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Titipat Achakulvisut",
+        "given": "Titipat",
+        "family": "Achakulvisut"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Konrad Kording",
+        "given": "Konrad",
+        "family": "Kording"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020-02-08",
+    "format": "article",
+    "status": "",
+    "venue": "Journal of Open Source Software",
+    "doi": "10.21105/joss.01979",
+    "source_url": "https://joss.theoj.org/papers/10.21105/joss.01979",
+    "page_url": "https://scienceofscience.org/publications/pubmed-parser/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/achakulvisut2020pubmed.bib",
+    "topics": [
+      "discovery"
+    ],
+    "tags": [
+      "scholarly-data",
+      "text-mining"
+    ],
+    "summary": "PubMed Parser converts biomedical article XML into Python data structures for text mining and bibliometric analysis. It supports the PubMed Central Open Access subset and MEDLINE, giving researchers a common starting point for extracting publication information without building a separate XML parser for each project.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "code",
+        "url": "https://github.com/titipata/pubmed_parser"
+      }
+    ],
+    "slug": "achakulvisut2020pubmed",
+    "authors_text": "Titipat Achakulvisut; Daniel E Acuna; Konrad Kording",
+    "authors_short": "Titipat Achakulvisut; Daniel E Acuna; Konrad Kording",
+    "topic_labels": [
+      "Peer review & discovery"
+    ],
+    "volume": "5",
+    "number": "46",
+    "pages": "1979",
+    "citation_venue": "Journal of Open Source Software, 5(46), 1979",
+    "bibtex": "@article{achakulvisut2020pubmed,\n  title = {Pubmed Parser: A Python Parser for PubMed Open-Access XML Subset and MEDLINE XML Dataset},\n  author = {Achakulvisut, Titipat and Acuna, Daniel E and Kording, Konrad},\n  year = {2020},\n  publication_date = {2020-02-08},\n  journal = {Journal of Open Source Software},\n  volume = {5},\n  number = {46},\n  pages = {1979},\n  doi = {10.21105/joss.01979},\n  url = {https://joss.theoj.org/papers/10.21105/joss.01979}\n}\n",
+    "verified_sources": [
+      "https://joss.theoj.org/papers/10.21105/joss.01979"
+    ],
+    "selected": false
+  },
+  {
+    "id": "xiang2020tampering",
+    "title": "Scientific Image Tampering Detection Based On Noise Inconsistencies: A Method And Datasets",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Ziyue Xiang",
+        "given": "Ziyue",
+        "family": "Xiang"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020-01-21",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "arXiv:2001.07799",
+    "doi": "10.48550/arXiv.2001.07799",
+    "source_url": "https://arxiv.org/abs/2001.07799",
+    "page_url": "https://scienceofscience.org/publications/scientific-image-tampering/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/xiang2020tampering.bib",
+    "topics": [
+      "integrity",
+      "foundations"
+    ],
+    "tags": [
+      "figure-integrity",
+      "image-forensics"
+    ],
+    "summary": "Scientific images have different properties from everyday photographs. This preprint develops a detector tailored to scientific imagery and tests whether inconsistencies in image noise can reveal manipulated regions.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://arxiv.org/pdf/2001.07799"
+      }
+    ],
+    "slug": "xiang2020tampering",
+    "authors_text": "Ziyue Xiang; Daniel E. Acuna",
+    "authors_short": "Ziyue Xiang; Daniel E. Acuna",
+    "topic_labels": [
+      "Research integrity",
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "arXiv:2001.07799",
+    "bibtex": "@article{xiang2020tampering,\n  title = {Scientific Image Tampering Detection Based On Noise Inconsistencies: A Method And Datasets},\n  author = {Xiang, Ziyue and Acuna, Daniel E.},\n  year = {2020},\n  publication_date = {2020-01-21},\n  journal = {arXiv:2001.07799},\n  doi = {10.48550/arXiv.2001.07799},\n  url = {https://arxiv.org/abs/2001.07799}\n}\n",
+    "verified_sources": [
+      "https://arxiv.org/abs/2001.07799"
+    ],
+    "selected": false
+  },
+  {
+    "id": "achakulvisut2020neuromatch",
+    "title": "neuromatch: Algorithms to match scientists",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Titipat Achakulvisut",
+        "given": "Titipat",
+        "family": "Achakulvisut"
+      },
+      {
+        "name": "Tulakan Ruangrong",
+        "given": "Tulakan",
+        "family": "Ruangrong"
+      },
+      {
+        "name": "Daniel Ernesto Acuna",
+        "given": "Daniel Ernesto",
+        "family": "Acuna"
+      },
+      {
+        "name": "Brad Wyble",
+        "given": "Brad",
+        "family": "Wyble"
+      },
+      {
+        "name": "Dan Goodman",
+        "given": "Dan",
+        "family": "Goodman"
+      },
+      {
+        "name": "Konrad Kording",
+        "given": "Konrad",
+        "family": "Kording"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "webarticle",
+    "status": "Web article",
+    "venue": "eLife Labs",
+    "doi": "",
+    "source_url": "https://elifesciences.org/labs/5ed408f4/neuromatch-algorithms-to-match-scientists",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/achakulvisut2020neuromatch.bib",
+    "topics": [
+      "discovery",
+      "ecosystem"
+    ],
+    "tags": [
+      "recommender-systems",
+      "collaboration",
+      "careers",
+      "text-mining"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "achakulvisut2020neuromatch",
+    "authors_text": "Titipat Achakulvisut; Tulakan Ruangrong; Daniel Ernesto Acuna; Brad Wyble; Dan Goodman; Konrad Kording",
+    "authors_short": "Titipat Achakulvisut; Tulakan Ruangrong; Daniel Ernesto Acuna; Brad Wyble; Dan Goodman; Konrad Kording",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "eLife Labs",
+    "bibtex": "@misc{achakulvisut2020neuromatch,\n  title = {neuromatch: Algorithms to match scientists},\n  author = {Achakulvisut, Titipat and Ruangrong, Tulakan and Acuna, Daniel Ernesto and Wyble, Brad and Goodman, Dan and Kording, Konrad},\n  year = {2020},\n  url = {https://elifesciences.org/labs/5ed408f4/neuromatch-algorithms-to-match-scientists}\n}\n",
+    "verified_sources": [
+      "https://elifesciences.org/labs/5ed408f4/neuromatch-algorithms-to-match-scientists"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2020mentorshipcommentary",
+    "title": "Some considerations for studying gender, mentorship, and scientific impact: commentary on AlShebli, Makovi, and Rahwan (2020)",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel Ernesto Acuna",
+        "given": "Daniel Ernesto",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "preprint",
+    "status": "Archived preprint",
+    "venue": "OSF Preprints",
+    "doi": "10.31219/osf.io/ybfk6",
+    "source_url": "https://scholar.archive.org/work/qk62l25nhjcnzck3fhcxdogl2u/access/wayback/https://files.osf.io/v1/resources/ybfk6/providers/osfstorage/5fe01fca149e75061b032ad0?action=download&direct&version=3",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2020mentorshipcommentary.bib",
+    "topics": [
+      "integrity",
+      "ecosystem"
+    ],
+    "tags": [
+      "mentorship",
+      "diversity",
+      "statistical-methods"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2020mentorshipcommentary",
+    "authors_text": "Daniel Ernesto Acuna",
+    "authors_short": "Daniel Ernesto Acuna",
+    "topic_labels": [
+      "Research integrity",
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "OSF Preprints",
+    "bibtex": "@article{acuna2020mentorshipcommentary,\n  title = {Some considerations for studying gender, mentorship, and scientific impact: commentary on AlShebli, Makovi, and Rahwan (2020)},\n  author = {Acuna, Daniel Ernesto},\n  year = {2020},\n  journal = {OSF Preprints},\n  doi = {10.31219/osf.io/ybfk6},\n  url = {https://scholar.archive.org/work/qk62l25nhjcnzck3fhcxdogl2u/access/wayback/https://files.osf.io/v1/resources/ybfk6/providers/osfstorage/5fe01fca149e75061b032ad0?action=download&direct&version=3},\n  note = {Archived preprint}\n}\n",
+    "verified_sources": [
+      "https://scholar.archive.org/work/qk62l25nhjcnzck3fhcxdogl2u/access/wayback/https://files.osf.io/v1/resources/ybfk6/providers/osfstorage/5fe01fca149e75061b032ad0?action=download&direct&version=3"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zeng2020modeling",
+    "title": "Modeling citation worthiness by using attention-based bidirectional long short-term memory networks and interpretable models",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Tong Zeng",
+        "given": "Tong",
+        "family": "Zeng"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "article",
+    "status": "",
+    "venue": "Scientometrics",
+    "doi": "",
+    "source_url": "https://link.springer.com/article/10.1007/s11192-020-03421-9",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zeng2020modeling.bib",
+    "topics": [
+      "integrity",
+      "discovery"
+    ],
+    "tags": [
+      "citation-practices",
+      "text-mining",
+      "scholarly-data"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "code",
+        "url": "https://github.com/sciosci/cite-worthiness"
+      },
+      {
+        "type": "demo",
+        "url": "https://cite-worthiness.scienceofscience.org"
+      }
+    ],
+    "slug": "zeng2020modeling",
+    "authors_text": "Tong Zeng; Daniel E Acuna",
+    "authors_short": "Tong Zeng; Daniel E Acuna",
+    "topic_labels": [
+      "Research integrity",
+      "Peer review & discovery"
+    ],
+    "volume": "124",
+    "number": "1",
+    "pages": "399–428",
+    "citation_venue": "Scientometrics, 124(1), 399–428",
+    "bibtex": "@article{zeng2020modeling,\n  title = {Modeling citation worthiness by using attention-based bidirectional long short-term memory networks and interpretable models},\n  author = {Zeng, Tong and Acuna, Daniel E},\n  year = {2020},\n  journal = {Scientometrics},\n  volume = {124},\n  number = {1},\n  pages = {399--428},\n  publisher = {Springer},\n  url = {https://link.springer.com/article/10.1007/s11192-020-03421-9}\n}\n",
+    "verified_sources": [
+      "https://link.springer.com/article/10.1007/s11192-020-03421-9"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zeng2020gotfunding",
+    "title": "GotFunding: A grant recommendation system based on scientific articles",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Tong Zeng",
+        "given": "Tong",
+        "family": "Zeng"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the Association for Information Science and Technology",
+    "doi": "",
+    "source_url": "https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.323",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zeng2020gotfunding.bib",
+    "topics": [
+      "discovery",
+      "ecosystem"
+    ],
+    "tags": [
+      "funding",
+      "research-recommendation",
+      "recommender-systems",
+      "text-mining"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "zeng2020gotfunding",
+    "authors_text": "Tong Zeng; Daniel E Acuna",
+    "authors_short": "Tong Zeng; Daniel E Acuna",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Science of science"
+    ],
+    "volume": "57",
+    "number": "1",
+    "pages": "e323",
+    "citation_venue": "Proceedings of the Association for Information Science and Technology, 57(1), e323",
+    "bibtex": "@article{zeng2020gotfunding,\n  title = {GotFunding: A grant recommendation system based on scientific articles},\n  author = {Zeng, Tong and Acuna, Daniel E},\n  year = {2020},\n  journal = {Proceedings of the Association for Information Science and Technology},\n  volume = {57},\n  number = {1},\n  pages = {e323},\n  publisher = {Wiley Online Library},\n  url = {https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.323}\n}\n",
+    "verified_sources": [
+      "https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.323"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zeng2020finding",
+    "title": "Finding datasets in publications: the Syracuse University approach",
+    "alternate_title": "Dataset Mention Extraction in Scientific Articles Using Bi-LSTM-CRF Model",
+    "authors": [
+      {
+        "name": "Tong Zeng",
+        "given": "Tong",
+        "family": "Zeng"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "incollection",
+    "status": "",
+    "venue": "Rich Search and Discovery for Research Datasets",
+    "doi": "10.5281/zenodo.4402304",
+    "source_url": "https://surface.syr.edu/cgi/viewcontent.cgi?article=1194&context=istpub",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zeng2020finding.bib",
+    "topics": [
+      "discovery"
+    ],
+    "tags": [
+      "dataset-discovery",
+      "text-mining",
+      "scholarly-data"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "preprint",
+        "url": "https://arxiv.org/abs/2405.13135"
+      }
+    ],
+    "slug": "zeng2020finding",
+    "authors_text": "Tong Zeng; Daniel E Acuna",
+    "authors_short": "Tong Zeng; Daniel E Acuna",
+    "topic_labels": [
+      "Peer review & discovery"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "158–165",
+    "citation_venue": "Rich Search and Discovery for Research Datasets, 158–165",
+    "bibtex": "@incollection{zeng2020finding,\n  title = {Finding datasets in publications: the Syracuse University approach},\n  author = {Zeng, Tong and Acuna, Daniel E},\n  editor = {Lane, Julia I. and Mulvany, Ian and Nathan, Paco},\n  year = {2020},\n  booktitle = {Rich Search and Discovery for Research Datasets},\n  pages = {158--165},\n  publisher = {SAGE},\n  doi = {10.5281/zenodo.4402304},\n  url = {https://surface.syr.edu/cgi/viewcontent.cgi?article=1194&context=istpub}\n}\n",
+    "verified_sources": [
+      "https://surface.syr.edu/cgi/viewcontent.cgi?article=1194&context=istpub"
+    ],
+    "selected": false
+  },
+  {
+    "id": "liang2020don",
+    "title": "Don’t judge a journal by its cover?: Appearance of a Journal’s website as predictor of blacklisted Open-Access status",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the Association for Information Science and Technology",
+    "doi": "",
+    "source_url": "https://zenodo.org/record/4403155/files/Liang_L%20AM20.pdf",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/liang2020don.bib",
+    "topics": [
+      "integrity"
+    ],
+    "tags": [
+      "questionable-journals"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "liang2020don",
+    "authors_text": "Lizhen Liang; Daniel E Acuna",
+    "authors_short": "Lizhen Liang; Daniel E Acuna",
+    "topic_labels": [
+      "Research integrity"
+    ],
+    "volume": "57",
+    "number": "1",
+    "pages": "e306",
+    "citation_venue": "Proceedings of the Association for Information Science and Technology, 57(1), e306",
+    "bibtex": "@article{liang2020don,\n  title = {Don't judge a journal by its cover?: Appearance of a Journal's website as predictor of blacklisted Open-Access status},\n  author = {Liang, Lizhen and Acuna, Daniel E},\n  year = {2020},\n  journal = {Proceedings of the Association for Information Science and Technology},\n  volume = {57},\n  number = {1},\n  pages = {e306},\n  publisher = {Wiley Online Library},\n  url = {https://zenodo.org/record/4403155/files/Liang_L%20AM20.pdf}\n}\n",
+    "verified_sources": [
+      "https://zenodo.org/record/4403155/files/Liang_L%20AM20.pdf"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zeng2020assigning",
+    "title": "Assigning credit to scientific datasets using article citation networks",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Tong Zeng",
+        "given": "Tong",
+        "family": "Zeng"
+      },
+      {
+        "name": "Longfeng Wu",
+        "given": "Longfeng",
+        "family": "Wu"
+      },
+      {
+        "name": "Sarah Bratt",
+        "given": "Sarah",
+        "family": "Bratt"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "article",
+    "status": "",
+    "venue": "Journal of Informetrics",
+    "doi": "",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S1751157719301841",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zeng2020assigning.bib",
+    "topics": [
+      "discovery",
+      "ecosystem"
+    ],
+    "tags": [
+      "dataset-discovery",
+      "citation-analysis",
+      "scholarly-data"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "zeng2020assigning",
+    "authors_text": "Tong Zeng; Longfeng Wu; Sarah Bratt; Daniel E Acuna",
+    "authors_short": "Tong Zeng; Longfeng Wu; Sarah Bratt; Daniel E Acuna",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Science of science"
+    ],
+    "volume": "14",
+    "number": "2",
+    "pages": "101013",
+    "citation_venue": "Journal of Informetrics, 14(2), 101013",
+    "bibtex": "@article{zeng2020assigning,\n  title = {Assigning credit to scientific datasets using article citation networks},\n  author = {Zeng, Tong and Wu, Longfeng and Bratt, Sarah and Acuna, Daniel E},\n  year = {2020},\n  journal = {Journal of Informetrics},\n  volume = {14},\n  number = {2},\n  pages = {101013},\n  publisher = {Elsevier},\n  url = {https://www.sciencedirect.com/science/article/pii/S1751157719301841}\n}\n",
+    "verified_sources": [
+      "https://www.sciencedirect.com/science/article/pii/S1751157719301841"
+    ],
+    "selected": false
+  },
+  {
+    "id": "liang2020artificial",
+    "title": "Artificial mental phenomena: Psychophysics as a framework to detect perception biases in AI models",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency",
+    "doi": "",
+    "source_url": "https://dl.acm.org/doi/abs/10.1145/3351095.3375623",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/liang2020artificial.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "ai-bias",
+      "perception"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "code",
+        "url": "https://github.com/LiamLiang/Bias_AI"
+      }
+    ],
+    "slug": "liang2020artificial",
+    "authors_text": "Lizhen Liang; Daniel E Acuna",
+    "authors_short": "Lizhen Liang; Daniel E Acuna",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "403–412",
+    "citation_venue": "Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency, 403–412",
+    "bibtex": "@inproceedings{liang2020artificial,\n  title = {Artificial mental phenomena: Psychophysics as a framework to detect perception biases in AI models},\n  author = {Liang, Lizhen and Acuna, Daniel E},\n  year = {2020},\n  booktitle = {Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency},\n  pages = {403--412},\n  url = {https://dl.acm.org/doi/abs/10.1145/3351095.3375623}\n}\n",
+    "verified_sources": [
+      "https://dl.acm.org/doi/abs/10.1145/3351095.3375623"
+    ],
+    "selected": false
+  },
+  {
+    "id": "liangacuna2020",
+    "title": "Are author, affiliation, and citation networks predictive of a journal getting blacklisted?",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Lizhen Liang",
+        "given": "Lizhen",
+        "family": "Liang"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "International Conference on Computational Social Science",
+    "doi": "",
+    "source_url": "https://zenodo.org/record/4403394/files/ic2s2_Liang.pdf",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/liangacuna2020.bib",
+    "topics": [
+      "integrity",
+      "ecosystem"
+    ],
+    "tags": [
+      "questionable-journals",
+      "citation-analysis"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "liangacuna2020",
+    "authors_text": "Lizhen Liang; Daniel E Acuna",
+    "authors_short": "Lizhen Liang; Daniel E Acuna",
+    "topic_labels": [
+      "Research integrity",
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "International Conference on Computational Social Science",
+    "bibtex": "@article{liangacuna2020,\n  title = {Are author, affiliation, and citation networks predictive of a journal getting blacklisted?},\n  author = {Liang, Lizhen and Acuna, Daniel E},\n  year = {2020},\n  journal = {International Conference on Computational Social Science},\n  url = {https://zenodo.org/record/4403394/files/ic2s2_Liang.pdf}\n}\n",
+    "verified_sources": [
+      "https://zenodo.org/record/4403394/files/ic2s2_Liang.pdf"
+    ],
+    "selected": false
+  },
+  {
+    "id": "zhuangacuna2020",
+    "title": "An Automatic Misleading Graph Detection Tool",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2020,
+    "publication_date": "2020",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "International Conference on Computational Social Science",
+    "doi": "",
+    "source_url": "",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zhuangacuna2020.bib",
+    "topics": [
+      "integrity"
+    ],
+    "tags": [
+      "figure-integrity",
+      "graphical-integrity"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "zhuangacuna2020",
+    "authors_text": "Han Zhuang; Daniel E Acuna",
+    "authors_short": "Han Zhuang; Daniel E Acuna",
+    "topic_labels": [
+      "Research integrity"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "International Conference on Computational Social Science",
+    "bibtex": "@article{zhuangacuna2020,\n  title = {An Automatic Misleading Graph Detection Tool},\n  author = {Zhuang, Han and Acuna, Daniel E},\n  year = {2020},\n  journal = {International Conference on Computational Social Science}\n}\n",
+    "verified_sources": [],
+    "selected": false
+  },
+  {
+    "id": "zhuang2019novelty",
+    "title": "The effect of novelty on the future impact of scientific grants",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Han Zhuang",
+        "given": "Han",
+        "family": "Zhuang"
+      },
+      {
+        "name": "Daniel E. Acuna",
+        "given": "Daniel E.",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2019,
+    "publication_date": "2019",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "arXiv:1911.02712",
+    "doi": "10.48550/arXiv.1911.02712",
+    "source_url": "https://arxiv.org/abs/1911.02712",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zhuang2019novelty.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "funding",
+      "citation-analysis"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "zhuang2019novelty",
+    "authors_text": "Han Zhuang; Daniel E. Acuna",
+    "authors_short": "Han Zhuang; Daniel E. Acuna",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "arXiv:1911.02712",
+    "bibtex": "@article{zhuang2019novelty,\n  title = {The effect of novelty on the future impact of scientific grants},\n  author = {Zhuang, Han and Acuna, Daniel E.},\n  year = {2019},\n  journal = {arXiv:1911.02712},\n  doi = {10.48550/arXiv.1911.02712},\n  url = {https://arxiv.org/abs/1911.02712}\n}\n",
+    "verified_sources": [
+      "https://arxiv.org/abs/1911.02712"
+    ],
+    "selected": false
+  },
+  {
+    "id": "lee2019limiting",
+    "title": "Limiting motor skill knowledge via incidental training protects against choking under pressure",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Taraz G Lee",
+        "given": "Taraz G",
+        "family": "Lee"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Konrad P Kording",
+        "given": "Konrad P",
+        "family": "Kording"
+      },
+      {
+        "name": "Scott T Grafton",
+        "given": "Scott T",
+        "family": "Grafton"
+      }
+    ],
+    "year": 2019,
+    "publication_date": "2019",
+    "format": "article",
+    "status": "",
+    "venue": "Psychonomic bulletin & review",
+    "doi": "",
+    "source_url": "https://link.springer.com/article/10.3758/s13423-018-1486-x",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/lee2019limiting.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "neuroscience"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "lee2019limiting",
+    "authors_text": "Taraz G Lee; Daniel E Acuna; Konrad P Kording; Scott T Grafton",
+    "authors_short": "Taraz G Lee; Daniel E Acuna; Konrad P Kording; Scott T Grafton",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "26",
+    "number": "1",
+    "pages": "279–290",
+    "citation_venue": "Psychonomic bulletin & review, 26(1), 279–290",
+    "bibtex": "@article{lee2019limiting,\n  title = {Limiting motor skill knowledge via incidental training protects against choking under pressure},\n  author = {Lee, Taraz G and Acuna, Daniel E and Kording, Konrad P and Grafton, Scott T},\n  year = {2019},\n  journal = {Psychonomic bulletin \\& review},\n  volume = {26},\n  number = {1},\n  pages = {279--290},\n  publisher = {Springer},\n  url = {https://link.springer.com/article/10.3758/s13423-018-1486-x}\n}\n",
+    "verified_sources": [
+      "https://link.springer.com/article/10.3758/s13423-018-1486-x"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2019investigations",
+    "slug": "acuna2019investigations",
+    "title": "Helping research misconduct investigations: methods for statistical certainty reporting of inappropriate figure reuse",
+    "authors": [
+      {
+        "name": "Daniel E. Acuna"
+      }
+    ],
+    "authors_text": "Daniel E. Acuna",
+    "authors_short": "Daniel E. Acuna",
+    "year": 2019,
+    "publication_date": "2019",
+    "format": "inproceedings",
+    "status": "Conference presentation",
+    "venue": "World Conference on Research Integrity, Hong Kong",
+    "citation_venue": "World Conference on Research Integrity, Hong Kong",
+    "doi": "",
+    "source_url": "https://experts.colorado.edu/vitas/172426.pdf",
+    "topics": [
+      "integrity"
+    ],
+    "topic_labels": [
+      "Research integrity"
+    ],
+    "tags": [],
+    "resources": [],
+    "selected": false,
+    "summary": null,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "verified_sources": [
+      "https://experts.colorado.edu/vitas/172426.pdf"
+    ],
+    "bibtex": "@inproceedings{acuna2019investigations,\n  title = {Helping research misconduct investigations: methods for statistical certainty reporting of inappropriate figure reuse},\n  author = {Daniel E. Acuna},\n  year = {2019},\n  booktitle = {World Conference on Research Integrity, Hong Kong},\n  note = {Conference presentation; listed in author CV dated February 1, 2026}\n}"
+  },
+  {
+    "id": "zeng2019dead",
+    "title": "Dead science: Most resources linked in biomedical articles disappear in eight years",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Tong Zeng",
+        "given": "Tong",
+        "family": "Zeng"
+      },
+      {
+        "name": "Alain Shema",
+        "given": "Alain",
+        "family": "Shema"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2019,
+    "publication_date": "2019",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "International Conference on Information",
+    "doi": "",
+    "source_url": "https://link.springer.com/chapter/10.1007/978-3-030-15742-5_16",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/zeng2019dead.bib",
+    "topics": [
+      "integrity",
+      "ecosystem"
+    ],
+    "tags": [
+      "reproducibility",
+      "dataset-discovery"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "zeng2019dead",
+    "authors_text": "Tong Zeng; Alain Shema; Daniel E Acuna",
+    "authors_short": "Tong Zeng; Alain Shema; Daniel E Acuna",
+    "topic_labels": [
+      "Research integrity",
+      "Science of science"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "170–176",
+    "citation_venue": "International Conference on Information, 170–176",
+    "bibtex": "@inproceedings{zeng2019dead,\n  title = {Dead science: Most resources linked in biomedical articles disappear in eight years},\n  author = {Zeng, Tong and Shema, Alain and Acuna, Daniel E},\n  year = {2019},\n  booktitle = {International Conference on Information},\n  pages = {170--176},\n  url = {https://link.springer.com/chapter/10.1007/978-3-030-15742-5_16}\n}\n",
+    "verified_sources": [
+      "https://link.springer.com/chapter/10.1007/978-3-030-15742-5_16"
+    ],
+    "selected": false
+  },
+  {
+    "id": "achakulvisut2019claim",
+    "title": "Claim Extraction in Biomedical Publications using Deep Discourse Model and Transfer Learning",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Titipat Achakulvisut",
+        "given": "Titipat",
+        "family": "Achakulvisut"
+      },
+      {
+        "name": "Chandra Bhagavatula",
+        "given": "Chandra",
+        "family": "Bhagavatula"
+      },
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      },
+      {
+        "name": "Konrad Kording",
+        "given": "Konrad",
+        "family": "Kording"
+      }
+    ],
+    "year": 2019,
+    "publication_date": "2019",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "arXiv:1907.00962",
+    "doi": "10.48550/arXiv.1907.00962",
+    "source_url": "https://arxiv.org/abs/1907.00962",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/achakulvisut2019claim.bib",
+    "topics": [
+      "discovery",
+      "foundations"
+    ],
+    "tags": [
+      "text-mining",
+      "scholarly-data"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "achakulvisut2019claim",
+    "authors_text": "Titipat Achakulvisut; Chandra Bhagavatula; Daniel Acuna; Konrad Kording",
+    "authors_short": "Titipat Achakulvisut; Chandra Bhagavatula; Daniel Acuna; Konrad Kording",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "arXiv:1907.00962",
+    "bibtex": "@article{achakulvisut2019claim,\n  title = {Claim Extraction in Biomedical Publications using Deep Discourse Model and Transfer Learning},\n  author = {Achakulvisut, Titipat and Bhagavatula, Chandra and Acuna, Daniel and Kording, Konrad},\n  year = {2019},\n  journal = {arXiv:1907.00962},\n  doi = {10.48550/arXiv.1907.00962},\n  url = {https://arxiv.org/abs/1907.00962}\n}\n",
+    "verified_sources": [
+      "https://arxiv.org/abs/1907.00962"
+    ],
+    "selected": false
+  },
+  {
+    "id": "lienard2018intellectual",
+    "title": "Intellectual synthesis in mentorship determines success in academic careers",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Jean F Liénard",
+        "given": "Jean F",
+        "family": "Liénard"
+      },
+      {
+        "name": "Titipat Achakulvisut",
+        "given": "Titipat",
+        "family": "Achakulvisut"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Stephen V David",
+        "given": "Stephen V",
+        "family": "David"
+      }
+    ],
+    "year": 2018,
+    "publication_date": "2018-11-27",
+    "format": "article",
+    "status": "",
+    "venue": "Nature communications",
+    "doi": "10.1038/s41467-018-07034-y",
+    "source_url": "https://www.nature.com/articles/s41467-018-07034-y",
+    "page_url": "https://scienceofscience.org/publications/intellectual-synthesis-mentorship/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/lienard2018intellectual.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "mentorship",
+      "careers",
+      "interdisciplinarity"
+    ],
+    "summary": "This observational study examines how graduate and postdoctoral mentorship relate to later academic careers. It asks whether combining ideas from mentors with different expertise predicts a trainee's subsequent success.",
+    "abstract": "As academic careers become more competitive, junior scientists need to understand the value that mentorship brings to their success in academia. Previous research has found that, unsurprisingly, successful mentors tend to train successful students. But what characteristics of this relationship predict success, and how? We analyzed an open-access database of 18,856 researchers who have undergone both graduate and postdoctoral training, compiled across several fields of biomedical science with an emphasis on neuroscience. Our results show that postdoctoral mentors were more instrumental to trainees’ success compared to graduate mentors. Trainees’ success in academia was also predicted by the degree of intellectual synthesis between their graduate and postdoctoral mentors. Researchers were more likely to succeed if they trained under mentors with disparate expertise and integrated that expertise into their own work. This pattern has held up over at least 40 years, despite fluctuations in the number of students and availability of independent research positions.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/intellectual-synthesis-mentorship/paper.pdf"
+      }
+    ],
+    "slug": "lienard2018intellectual",
+    "authors_text": "Jean F Liénard; Titipat Achakulvisut; Daniel E Acuna; Stephen V David",
+    "authors_short": "Jean F Liénard; Titipat Achakulvisut; Daniel E Acuna; Stephen V David",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "9",
+    "number": "1",
+    "pages": "1–13",
+    "citation_venue": "Nature communications, 9(1), 1–13",
+    "bibtex": "@article{lienard2018intellectual,\n  title = {Intellectual synthesis in mentorship determines success in academic careers},\n  author = {Li{\\'e}nard, Jean F and Achakulvisut, Titipat and Acuna, Daniel E and David, Stephen V},\n  year = {2018},\n  publication_date = {2018-11-27},\n  journal = {Nature communications},\n  volume = {9},\n  number = {1},\n  pages = {1--13},\n  publisher = {Nature Publishing Group},\n  doi = {10.1038/s41467-018-07034-y},\n  url = {https://www.nature.com/articles/s41467-018-07034-y}\n}\n",
+    "verified_sources": [
+      "https://www.nature.com/articles/s41467-018-07034-y"
+    ],
+    "selected": false
+  },
+  {
+    "id": "teplitskiy2018sociology",
+    "title": "The sociology of scientific validity: How professional networks shape judgement in peer review",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Misha Teplitskiy",
+        "given": "Misha",
+        "family": "Teplitskiy"
+      },
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      },
+      {
+        "name": "Aı̈da Elamrani-Raoult",
+        "given": "Aı̈da",
+        "family": "Elamrani-Raoult"
+      },
+      {
+        "name": "Konrad Körding",
+        "given": "Konrad",
+        "family": "Körding"
+      },
+      {
+        "name": "James Evans",
+        "given": "James",
+        "family": "Evans"
+      }
+    ],
+    "year": 2018,
+    "publication_date": "2018",
+    "format": "article",
+    "status": "",
+    "venue": "Research Policy",
+    "doi": "",
+    "source_url": "https://www.sciencedirect.com/science/article/pii/S0048733318301598",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/teplitskiy2018sociology.bib",
+    "topics": [
+      "integrity",
+      "discovery",
+      "ecosystem"
+    ],
+    "tags": [
+      "peer-review",
+      "review-bias",
+      "collaboration"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "teplitskiy2018sociology",
+    "authors_text": "Misha Teplitskiy; Daniel Acuna; Aı̈da Elamrani-Raoult; Konrad Körding; James Evans",
+    "authors_short": "Misha Teplitskiy; Daniel Acuna; Aı̈da Elamrani-Raoult; Konrad Körding; James Evans",
+    "topic_labels": [
+      "Research integrity",
+      "Peer review & discovery",
+      "Science of science"
+    ],
+    "volume": "47",
+    "number": "9",
+    "pages": "1825–1841",
+    "citation_venue": "Research Policy, 47(9), 1825–1841",
+    "bibtex": "@article{teplitskiy2018sociology,\n  title = {The sociology of scientific validity: How professional networks shape judgement in peer review},\n  author = {Teplitskiy, Misha and Acuna, Daniel and Elamrani-Raoult, A{\\\"\\i}da and K{\\\"o}rding, Konrad and Evans, James},\n  year = {2018},\n  journal = {Research Policy},\n  volume = {47},\n  number = {9},\n  pages = {1825--1841},\n  publisher = {Elsevier},\n  url = {https://www.sciencedirect.com/science/article/pii/S0048733318301598}\n}\n",
+    "verified_sources": [
+      "https://www.sciencedirect.com/science/article/pii/S0048733318301598"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2018bioscience",
+    "title": "Bioscience-scale automated detection of figure element reuse",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Paul S Brookes",
+        "given": "Paul S",
+        "family": "Brookes"
+      },
+      {
+        "name": "Konrad P Kording",
+        "given": "Konrad P",
+        "family": "Kording"
+      }
+    ],
+    "year": 2018,
+    "publication_date": "2018",
+    "format": "preprint",
+    "status": "Preprint / working paper",
+    "venue": "BioRxiv",
+    "doi": "",
+    "source_url": "https://www.biorxiv.org/content/10.1101/269415v3",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2018bioscience.bib",
+    "topics": [
+      "integrity"
+    ],
+    "tags": [
+      "figure-integrity",
+      "image-forensics"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2018bioscience",
+    "authors_text": "Daniel E Acuna; Paul S Brookes; Konrad P Kording",
+    "authors_short": "Daniel E Acuna; Paul S Brookes; Konrad P Kording",
+    "topic_labels": [
+      "Research integrity"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "269415",
+    "citation_venue": "BioRxiv, 269415",
+    "bibtex": "@article{acuna2018bioscience,\n  title = {Bioscience-scale automated detection of figure element reuse},\n  author = {Acuna, Daniel E and Brookes, Paul S and Kording, Konrad P},\n  year = {2018},\n  journal = {BioRxiv},\n  pages = {269415},\n  publisher = {Cold Spring Harbor Laboratory},\n  url = {https://www.biorxiv.org/content/10.1101/269415v3}\n}\n",
+    "verified_sources": [
+      "https://www.biorxiv.org/content/10.1101/269415v3"
+    ],
+    "selected": false
+  },
+  {
+    "id": "shema2017show",
+    "title": "Show Me Your App Usage and I Will Tell Who Your Close Friends Are: Predicting User’s Context from Simple Cellphone Activity",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Alain Shema",
+        "given": "Alain",
+        "family": "Shema"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2017,
+    "publication_date": "2017",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the 2017 CHI Conference Extended Abstracts on Human Factors in Computing Systems",
+    "doi": "",
+    "source_url": "https://dl.acm.org/doi/abs/10.1145/3027063.3053275",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/shema2017show.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "human-computer-interaction"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "shema2017show",
+    "authors_text": "Alain Shema; Daniel E Acuna",
+    "authors_short": "Alain Shema; Daniel E Acuna",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "2929–2935",
+    "citation_venue": "Proceedings of the 2017 CHI Conference Extended Abstracts on Human Factors in Computing Systems, 2929–2935",
+    "bibtex": "@inproceedings{shema2017show,\n  title = {Show Me Your App Usage and I Will Tell Who Your Close Friends Are: Predicting User's Context from Simple Cellphone Activity},\n  author = {Shema, Alain and Acuna, Daniel E},\n  year = {2017},\n  booktitle = {Proceedings of the 2017 CHI Conference Extended Abstracts on Human Factors in Computing Systems},\n  pages = {2929--2935},\n  url = {https://dl.acm.org/doi/abs/10.1145/3027063.3053275}\n}\n",
+    "verified_sources": [
+      "https://dl.acm.org/doi/abs/10.1145/3027063.3053275"
+    ],
+    "selected": false
+  },
+  {
+    "id": "achakulvisut2016science",
+    "title": "Science Concierge: A fast content-based recommendation system for scientific publications",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Titipat Achakulvisut",
+        "given": "Titipat",
+        "family": "Achakulvisut"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Tulakan Ruangrong",
+        "given": "Tulakan",
+        "family": "Ruangrong"
+      },
+      {
+        "name": "Konrad Kording",
+        "given": "Konrad",
+        "family": "Kording"
+      }
+    ],
+    "year": 2016,
+    "publication_date": "2016-07-06",
+    "format": "article",
+    "status": "",
+    "venue": "PloS ONE",
+    "doi": "10.1371/journal.pone.0158423",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0158423",
+    "page_url": "https://scienceofscience.org/publications/science-concierge/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/achakulvisut2016science.bib",
+    "topics": [
+      "discovery"
+    ],
+    "tags": [
+      "research-recommendation",
+      "recommender-systems",
+      "text-mining"
+    ],
+    "summary": "Science Concierge is a content-based recommender that learns from papers a researcher marks as relevant or irrelevant. It uses their text to find related work and updates recommendations as the researcher provides feedback.",
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [
+      {
+        "type": "code",
+        "url": "https://github.com/titipata/science_concierge"
+      }
+    ],
+    "slug": "achakulvisut2016science",
+    "authors_text": "Titipat Achakulvisut; Daniel E Acuna; Tulakan Ruangrong; Konrad Kording",
+    "authors_short": "Titipat Achakulvisut; Daniel E Acuna; Tulakan Ruangrong; Konrad Kording",
+    "topic_labels": [
+      "Peer review & discovery"
+    ],
+    "volume": "11",
+    "number": "7",
+    "pages": "e0158423",
+    "citation_venue": "PloS ONE, 11(7), e0158423",
+    "bibtex": "@article{achakulvisut2016science,\n  title = {Science Concierge: A fast content-based recommendation system for scientific publications},\n  author = {Achakulvisut, Titipat and Acuna, Daniel E and Ruangrong, Tulakan and Kording, Konrad},\n  year = {2016},\n  publication_date = {2016-07-06},\n  journal = {PloS ONE},\n  volume = {11},\n  number = {7},\n  pages = {e0158423},\n  publisher = {Public Library of Science San Francisco, CA USA},\n  doi = {10.1371/journal.pone.0158423},\n  url = {https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0158423}\n}\n",
+    "verified_sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0158423"
+    ],
+    "selected": false
+  },
+  {
+    "id": "ramkumar2016chunking",
+    "title": "Chunking as the result of an efficiency computation trade-off",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Pavan Ramkumar",
+        "given": "Pavan",
+        "family": "Ramkumar"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Max Berniker",
+        "given": "Max",
+        "family": "Berniker"
+      },
+      {
+        "name": "Scott T Grafton",
+        "given": "Scott T",
+        "family": "Grafton"
+      },
+      {
+        "name": "Robert S Turner",
+        "given": "Robert S",
+        "family": "Turner"
+      },
+      {
+        "name": "Konrad P Kording",
+        "given": "Konrad P",
+        "family": "Kording"
+      }
+    ],
+    "year": 2016,
+    "publication_date": "2016",
+    "format": "article",
+    "status": "",
+    "venue": "Nature communications",
+    "doi": "",
+    "source_url": "https://www.nature.com/articles/ncomms12176",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/ramkumar2016chunking.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "neuroscience",
+      "decision-making"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "ramkumar2016chunking",
+    "authors_text": "Pavan Ramkumar; Daniel E Acuna; Max Berniker; Scott T Grafton; Robert S Turner; Konrad P Kording",
+    "authors_short": "Pavan Ramkumar; Daniel E Acuna; Max Berniker; Scott T Grafton; Robert S Turner; Konrad P Kording",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "7",
+    "number": "1",
+    "pages": "1–11",
+    "citation_venue": "Nature communications, 7(1), 1–11",
+    "bibtex": "@article{ramkumar2016chunking,\n  title = {Chunking as the result of an efficiency computation trade-off},\n  author = {Ramkumar, Pavan and Acuna, Daniel E and Berniker, Max and Grafton, Scott T and Turner, Robert S and Kording, Konrad P},\n  year = {2016},\n  journal = {Nature communications},\n  volume = {7},\n  number = {1},\n  pages = {1--11},\n  publisher = {Nature Publishing Group},\n  url = {https://www.nature.com/articles/ncomms12176}\n}\n",
+    "verified_sources": [
+      "https://www.nature.com/articles/ncomms12176"
+    ],
+    "selected": false
+  },
+  {
+    "id": "ethier2016adaptive",
+    "title": "Adaptive neuron-to-EMG decoder training for FES neuroprostheses",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Christian Ethier",
+        "given": "Christian",
+        "family": "Ethier"
+      },
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      },
+      {
+        "name": "Sara A Solla",
+        "given": "Sara A",
+        "family": "Solla"
+      },
+      {
+        "name": "Lee E Miller",
+        "given": "Lee E",
+        "family": "Miller"
+      }
+    ],
+    "year": 2016,
+    "publication_date": "2016",
+    "format": "article",
+    "status": "",
+    "venue": "Journal of neural engineering",
+    "doi": "",
+    "source_url": "https://iopscience.iop.org/article/10.1088/1741-2560/13/4/046009",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/ethier2016adaptive.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "neuroscience",
+      "statistical-methods"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "ethier2016adaptive",
+    "authors_text": "Christian Ethier; Daniel Acuna; Sara A Solla; Lee E Miller",
+    "authors_short": "Christian Ethier; Daniel Acuna; Sara A Solla; Lee E Miller",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "13",
+    "number": "4",
+    "pages": "046009",
+    "citation_venue": "Journal of neural engineering, 13(4), 046009",
+    "bibtex": "@article{ethier2016adaptive,\n  title = {Adaptive neuron-to-EMG decoder training for FES neuroprostheses},\n  author = {Ethier, Christian and Acuna, Daniel and Solla, Sara A and Miller, Lee E},\n  year = {2016},\n  journal = {Journal of neural engineering},\n  volume = {13},\n  number = {4},\n  pages = {046009},\n  publisher = {IOP Publishing},\n  url = {https://iopscience.iop.org/article/10.1088/1741-2560/13/4/046009}\n}\n",
+    "verified_sources": [
+      "https://iopscience.iop.org/article/10.1088/1741-2560/13/4/046009"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2015using",
+    "title": "Using psychophysics to ask if the brain samples or maximizes",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Max Berniker",
+        "given": "Max",
+        "family": "Berniker"
+      },
+      {
+        "name": "Hugo L Fernandes",
+        "given": "Hugo L",
+        "family": "Fernandes"
+      },
+      {
+        "name": "Konrad P Kording",
+        "given": "Konrad P",
+        "family": "Kording"
+      }
+    ],
+    "year": 2015,
+    "publication_date": "2015",
+    "format": "article",
+    "status": "",
+    "venue": "Journal of vision",
+    "doi": "",
+    "source_url": "https://jov.arvojournals.org/article.aspx?articleid=2213288",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2015using.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "perception",
+      "decision-making"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2015using",
+    "authors_text": "Daniel E Acuna; Max Berniker; Hugo L Fernandes; Konrad P Kording",
+    "authors_short": "Daniel E Acuna; Max Berniker; Hugo L Fernandes; Konrad P Kording",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "15",
+    "number": "3",
+    "pages": "7–7",
+    "citation_venue": "Journal of vision, 15(3), 7–7",
+    "bibtex": "@article{acuna2015using,\n  title = {Using psychophysics to ask if the brain samples or maximizes},\n  author = {Acuna, Daniel E and Berniker, Max and Fernandes, Hugo L and Kording, Konrad P},\n  year = {2015},\n  journal = {Journal of vision},\n  volume = {15},\n  number = {3},\n  pages = {7--7},\n  publisher = {The Association for Research in Vision and Ophthalmology},\n  url = {https://jov.arvojournals.org/article.aspx?articleid=2213288}\n}\n",
+    "verified_sources": [
+      "https://jov.arvojournals.org/article.aspx?articleid=2213288"
+    ],
+    "selected": false
+  },
+  {
+    "id": "lancichinetti2015topic",
+    "title": "High-Reproducibility and High-Accuracy Method for Automated Topic Classification",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Andrea Lancichinetti",
+        "given": "Andrea",
+        "family": "Lancichinetti"
+      },
+      {
+        "name": "M. Irmak Sirer",
+        "given": "M. Irmak",
+        "family": "Sirer"
+      },
+      {
+        "name": "Jane X. Wang",
+        "given": "Jane X.",
+        "family": "Wang"
+      },
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      },
+      {
+        "name": "Konrad Körding",
+        "given": "Konrad",
+        "family": "Körding"
+      },
+      {
+        "name": "Luís A. Nunes Amaral",
+        "given": "Luís A.",
+        "family": "Nunes Amaral"
+      }
+    ],
+    "year": 2015,
+    "publication_date": "2015",
+    "format": "article",
+    "status": "",
+    "venue": "Physical Review X",
+    "doi": "10.1103/PhysRevX.5.011007",
+    "source_url": "https://doi.org/10.1103/PhysRevX.5.011007",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/lancichinetti2015topic.bib",
+    "topics": [
+      "discovery",
+      "foundations"
+    ],
+    "tags": [
+      "text-mining",
+      "statistical-methods"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "lancichinetti2015topic",
+    "authors_text": "Andrea Lancichinetti; M. Irmak Sirer; Jane X. Wang; Daniel Acuna; Konrad Körding; Luís A. Nunes Amaral",
+    "authors_short": "Andrea Lancichinetti; M. Irmak Sirer; Jane X. Wang; Daniel Acuna; Konrad Körding; Luís A. Nunes Amaral",
+    "topic_labels": [
+      "Peer review & discovery",
+      "Cognition & methods"
+    ],
+    "volume": "5",
+    "number": "1",
+    "pages": "011007",
+    "citation_venue": "Physical Review X, 5(1), 011007",
+    "bibtex": "@article{lancichinetti2015topic,\n  title = {High-Reproducibility and High-Accuracy Method for Automated Topic Classification},\n  author = {Lancichinetti, Andrea and Sirer, M. Irmak and Wang, Jane X. and Acuna, Daniel and Körding, Konrad and Nunes Amaral, Luís A.},\n  year = {2015},\n  journal = {Physical Review X},\n  volume = {5},\n  number = {1},\n  pages = {011007},\n  doi = {10.1103/PhysRevX.5.011007},\n  url = {https://doi.org/10.1103/PhysRevX.5.011007}\n}\n",
+    "verified_sources": [
+      "https://doi.org/10.1103/PhysRevX.5.011007"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2014multifaceted",
+    "title": "Multifaceted aspects of chunking enable robust algorithms",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Nicholas F Wymbs",
+        "given": "Nicholas F",
+        "family": "Wymbs"
+      },
+      {
+        "name": "Chelsea A Reynolds",
+        "given": "Chelsea A",
+        "family": "Reynolds"
+      },
+      {
+        "name": "Nathalie Picard",
+        "given": "Nathalie",
+        "family": "Picard"
+      },
+      {
+        "name": "Robert S Turner",
+        "given": "Robert S",
+        "family": "Turner"
+      },
+      {
+        "name": "Peter L Strick",
+        "given": "Peter L",
+        "family": "Strick"
+      },
+      {
+        "name": "Scott T Grafton",
+        "given": "Scott T",
+        "family": "Grafton"
+      },
+      {
+        "name": "Konrad P Kording",
+        "given": "Konrad P",
+        "family": "Kording"
+      }
+    ],
+    "year": 2014,
+    "publication_date": "2014",
+    "format": "article",
+    "status": "",
+    "venue": "Journal of neurophysiology",
+    "doi": "",
+    "source_url": "https://journals.physiology.org/doi/full/10.1152/jn.00028.2014",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2014multifaceted.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "neuroscience",
+      "decision-making"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2014multifaceted",
+    "authors_text": "Daniel E Acuna; Nicholas F Wymbs; Chelsea A Reynolds; Nathalie Picard; Robert S Turner; Peter L Strick; Scott T Grafton; Konrad P Kording",
+    "authors_short": "Daniel E Acuna; Nicholas F Wymbs; Chelsea A Reynolds; Nathalie Picard; Robert S Turner; Peter L Strick; Scott T Grafton; Konrad P Kording",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "112",
+    "number": "8",
+    "pages": "1849–1856",
+    "citation_venue": "Journal of neurophysiology, 112(8), 1849–1856",
+    "bibtex": "@article{acuna2014multifaceted,\n  title = {Multifaceted aspects of chunking enable robust algorithms},\n  author = {Acuna, Daniel E and Wymbs, Nicholas F and Reynolds, Chelsea A and Picard, Nathalie and Turner, Robert S and Strick, Peter L and Grafton, Scott T and Kording, Konrad P},\n  year = {2014},\n  journal = {Journal of neurophysiology},\n  volume = {112},\n  number = {8},\n  pages = {1849--1856},\n  publisher = {American Physiological Society Bethesda, MD},\n  url = {https://journals.physiology.org/doi/full/10.1152/jn.00028.2014}\n}\n",
+    "verified_sources": [
+      "https://journals.physiology.org/doi/full/10.1152/jn.00028.2014"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2013future",
+    "title": "The future h-index is an excellent way to predict scientistsˈ future impact",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Orion Penner",
+        "given": "Orion",
+        "family": "Penner"
+      },
+      {
+        "name": "Colin G Orton",
+        "given": "Colin G",
+        "family": "Orton"
+      }
+    ],
+    "year": 2013,
+    "publication_date": "2013",
+    "format": "article",
+    "status": "",
+    "venue": "Medical Physics",
+    "doi": "",
+    "source_url": "https://aapm.onlinelibrary.wiley.com/doi/pdfdirect/10.1118/1.4816659",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2013future.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "careers",
+      "citation-analysis"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2013future",
+    "authors_text": "Daniel E Acuna; Orion Penner; Colin G Orton",
+    "authors_short": "Daniel E Acuna; Orion Penner; Colin G Orton",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "40",
+    "number": "11",
+    "pages": "",
+    "citation_venue": "Medical Physics, 40(11)",
+    "bibtex": "@article{acuna2013future,\n  title = {The future h-index is an excellent way to predict scientistsˈ future impact},\n  author = {Acuna, Daniel E and Penner, Orion and Orton, Colin G},\n  year = {2013},\n  journal = {Medical Physics},\n  volume = {40},\n  number = {11},\n  publisher = {Wiley Online Library},\n  url = {https://aapm.onlinelibrary.wiley.com/doi/pdfdirect/10.1118/1.4816659}\n}\n",
+    "verified_sources": [
+      "https://aapm.onlinelibrary.wiley.com/doi/pdfdirect/10.1118/1.4816659"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2012predicting",
+    "title": "Predicting scientific success",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Stefano Allesina",
+        "given": "Stefano",
+        "family": "Allesina"
+      },
+      {
+        "name": "Konrad P Kording",
+        "given": "Konrad P",
+        "family": "Kording"
+      }
+    ],
+    "year": 2012,
+    "publication_date": "2012-09-12",
+    "format": "article",
+    "status": "",
+    "venue": "Nature",
+    "doi": "10.1038/489201a",
+    "source_url": "https://www.nature.com/articles/489201a",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2012predicting.bib",
+    "topics": [
+      "ecosystem"
+    ],
+    "tags": [
+      "careers",
+      "citation-analysis"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2012predicting",
+    "authors_text": "Daniel E Acuna; Stefano Allesina; Konrad P Kording",
+    "authors_short": "Daniel E Acuna; Stefano Allesina; Konrad P Kording",
+    "topic_labels": [
+      "Science of science"
+    ],
+    "volume": "489",
+    "number": "7415",
+    "pages": "201–202",
+    "citation_venue": "Nature, 489(7415), 201–202",
+    "bibtex": "@article{acuna2012predicting,\n  title = {Predicting scientific success},\n  author = {Acuna, Daniel E and Allesina, Stefano and Kording, Konrad P},\n  year = {2012},\n  publication_date = {2012-09-12},\n  journal = {Nature},\n  volume = {489},\n  number = {7415},\n  pages = {201--202},\n  publisher = {Nature Publishing Group},\n  doi = {10.1038/489201a},\n  url = {https://www.nature.com/articles/489201a}\n}\n",
+    "verified_sources": [
+      "https://www.nature.com/articles/489201a"
+    ],
+    "selected": false
+  },
+  {
+    "id": "avraham2012toward",
+    "title": "Toward perceiving robots as humans: Three handshake models face the turing-like handshake test",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Guy Avraham",
+        "given": "Guy",
+        "family": "Avraham"
+      },
+      {
+        "name": "Ilana Nisky",
+        "given": "Ilana",
+        "family": "Nisky"
+      },
+      {
+        "name": "Hugo L Fernandes",
+        "given": "Hugo L",
+        "family": "Fernandes"
+      },
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Konrad P Kording",
+        "given": "Konrad P",
+        "family": "Kording"
+      },
+      {
+        "name": "Gerald E Loeb",
+        "given": "Gerald E",
+        "family": "Loeb"
+      },
+      {
+        "name": "Amir Karniel",
+        "given": "Amir",
+        "family": "Karniel"
+      }
+    ],
+    "year": 2012,
+    "publication_date": "2012",
+    "format": "article",
+    "status": "",
+    "venue": "IEEE Transactions on Haptics",
+    "doi": "",
+    "source_url": "https://ieeexplore.ieee.org/abstract/document/6185551",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/avraham2012toward.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "human-computer-interaction",
+      "perception"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "avraham2012toward",
+    "authors_text": "Guy Avraham; Ilana Nisky; Hugo L Fernandes; Daniel E Acuna; Konrad P Kording; Gerald E Loeb; Amir Karniel",
+    "authors_short": "Guy Avraham; Ilana Nisky; Hugo L Fernandes; Daniel E Acuna; Konrad P Kording; Gerald E Loeb; Amir Karniel",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "5",
+    "number": "3",
+    "pages": "196–207",
+    "citation_venue": "IEEE Transactions on Haptics, 5(3), 196–207",
+    "bibtex": "@article{avraham2012toward,\n  title = {Toward perceiving robots as humans: Three handshake models face the turing-like handshake test},\n  author = {Avraham, Guy and Nisky, Ilana and Fernandes, Hugo L and Acuna, Daniel E and Kording, Konrad P and Loeb, Gerald E and Karniel, Amir},\n  year = {2012},\n  journal = {IEEE Transactions on Haptics},\n  volume = {5},\n  number = {3},\n  pages = {196--207},\n  publisher = {IEEE},\n  url = {https://ieeexplore.ieee.org/abstract/document/6185551}\n}\n",
+    "verified_sources": [
+      "https://ieeexplore.ieee.org/abstract/document/6185551"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2011rational",
+    "title": "Rational Bayesian Analysis of Sequential Decision-Making Under Uncertainty In Humans and Machines",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel Ernesto Acuna",
+        "given": "Daniel Ernesto",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2011,
+    "publication_date": "2011",
+    "format": "phdthesis",
+    "status": "",
+    "venue": "University of Minnesota",
+    "doi": "",
+    "source_url": "https://dl.acm.org/doi/book/10.5555/2521677",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2011rational.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "decision-making",
+      "reinforcement-learning"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2011rational",
+    "authors_text": "Daniel Ernesto Acuna",
+    "authors_short": "Daniel Ernesto Acuna",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "University of Minnesota",
+    "bibtex": "@phdthesis{acuna2011rational,\n  title = {Rational Bayesian Analysis of Sequential Decision-Making Under Uncertainty In Humans and Machines},\n  author = {Acuna, Daniel Ernesto},\n  year = {2011},\n  school = {University of Minnesota},\n  url = {https://dl.acm.org/doi/book/10.5555/2521677}\n}\n",
+    "verified_sources": [
+      "https://dl.acm.org/doi/book/10.5555/2521677"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2010structure",
+    "title": "Structure learning in human sequential decision-making",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Paul Schrater",
+        "given": "Paul",
+        "family": "Schrater"
+      }
+    ],
+    "year": 2010,
+    "publication_date": "2010-12-02",
+    "format": "article",
+    "status": "",
+    "venue": "PLoS computational biology",
+    "doi": "10.1371/journal.pcbi.1001003",
+    "source_url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1001003",
+    "page_url": "https://scienceofscience.org/publications/structure-learning/",
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2010structure.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "decision-making",
+      "reinforcement-learning"
+    ],
+    "summary": "Behavior that looks inefficient under a fixed model can make sense when a person is also learning how the environment works. This study connects human choices in sequential reward tasks with Bayesian models that learn both rewards and the structure that generates them.",
+    "abstract": "Studies of sequential decision-making in humans frequently find suboptimal performance relative to an ideal actor that has perfect knowledge of the model of how rewards and events are generated in the environment. Rather than being suboptimal, we argue that the learning problem humans face is more complex, in that it also involves learning the structure of reward generation in the environment. We formulate the problem of structure learning in sequential decision tasks using Bayesian reinforcement learning, and show that learning the generative model for rewards qualitatively changes the behavior of an optimal learning agent. To test whether people exhibit structure learning, we performed experiments involving a mixture of one-armed and two-armed bandit reward models, where structure learning produces many of the qualitative behaviors deemed suboptimal in previous studies. Our results demonstrate humans can perform structure learning in a near-optimal manner.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
+    "resources": [
+      {
+        "type": "pdf",
+        "url": "https://scienceofscience.org/publications/structure-learning/paper.pdf"
+      }
+    ],
+    "slug": "acuna2010structure",
+    "authors_text": "Daniel E Acuna; Paul Schrater",
+    "authors_short": "Daniel E Acuna; Paul Schrater",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "6",
+    "number": "12",
+    "pages": "e1001003",
+    "citation_venue": "PLoS computational biology, 6(12), e1001003",
+    "bibtex": "@article{acuna2010structure,\n  title = {Structure learning in human sequential decision-making},\n  author = {Acuna, Daniel E and Schrater, Paul},\n  year = {2010},\n  publication_date = {2010-12-02},\n  journal = {PLoS computational biology},\n  volume = {6},\n  number = {12},\n  pages = {e1001003},\n  publisher = {Public Library of Science San Francisco, USA},\n  doi = {10.1371/journal.pcbi.1001003},\n  url = {https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1001003}\n}\n",
+    "verified_sources": [
+      "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1001003"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2010aspiration",
+    "title": "The rational control of aspiration in learning",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      },
+      {
+        "name": "C. Shawn Green",
+        "given": "C. Shawn",
+        "family": "Green"
+      },
+      {
+        "name": "Paul Schrater",
+        "given": "Paul",
+        "family": "Schrater"
+      }
+    ],
+    "year": 2010,
+    "publication_date": "2010",
+    "format": "inproceedings",
+    "status": "Conference abstract",
+    "venue": "Computational and Systems Neuroscience 2010",
+    "doi": "10.3389/conf.fnins.2010.03.00169",
+    "source_url": "https://www.frontiersin.org/10.3389/conf.fnins.2010.03.00169/event_abstract",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2010aspiration.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "decision-making",
+      "reinforcement-learning"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2010aspiration",
+    "authors_text": "Daniel Acuna; C. Shawn Green; Paul Schrater",
+    "authors_short": "Daniel Acuna; C. Shawn Green; Paul Schrater",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "citation_venue": "Computational and Systems Neuroscience 2010",
+    "bibtex": "@inproceedings{acuna2010aspiration,\n  title = {The rational control of aspiration in learning},\n  author = {Acuna, Daniel and Green, C. Shawn and Schrater, Paul},\n  year = {2010},\n  booktitle = {Computational and Systems Neuroscience 2010},\n  doi = {10.3389/conf.fnins.2010.03.00169},\n  url = {https://www.frontiersin.org/10.3389/conf.fnins.2010.03.00169/event_abstract},\n  note = {Conference abstract}\n}\n",
+    "verified_sources": [
+      "https://www.frontiersin.org/10.3389/conf.fnins.2010.03.00169/event_abstract"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2010people",
+    "title": "People efficiently explore the solution space of the computationally intractable traveling salesman problem to find near-optimal tours",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Víctor Parada",
+        "given": "Víctor",
+        "family": "Parada"
+      }
+    ],
+    "year": 2010,
+    "publication_date": "2010",
+    "format": "article",
+    "status": "",
+    "venue": "PloS ONE",
+    "doi": "",
+    "source_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0011685",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2010people.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "decision-making"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2010people",
+    "authors_text": "Daniel E Acuna; Víctor Parada",
+    "authors_short": "Daniel E Acuna; Víctor Parada",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "5",
+    "number": "7",
+    "pages": "e11685",
+    "citation_venue": "PloS ONE, 5(7), e11685",
+    "bibtex": "@article{acuna2010people,\n  title = {People efficiently explore the solution space of the computationally intractable traveling salesman problem to find near-optimal tours},\n  author = {Acuna, Daniel E and Parada, V{\\'\\i}ctor},\n  year = {2010},\n  journal = {PloS ONE},\n  volume = {5},\n  number = {7},\n  pages = {e11685},\n  publisher = {Public Library of Science San Francisco, USA},\n  url = {https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0011685}\n}\n",
+    "verified_sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0011685"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2010unbounded",
+    "slug": "acuna2010unbounded",
+    "title": "Decision-making in unbounded environments using nonparametric Bayesian Reinforcement Learning",
+    "authors": [
+      {
+        "name": "Daniel E. Acuna"
+      },
+      {
+        "name": "C. Shawn Green"
+      },
+      {
+        "name": "Paul Schrater"
+      }
+    ],
+    "authors_text": "Daniel E. Acuna; C. Shawn Green; Paul Schrater",
+    "authors_short": "Daniel E. Acuna; C. Shawn Green; Paul Schrater",
+    "year": 2010,
+    "publication_date": "2010",
+    "format": "inproceedings",
+    "status": "Workshop presentation",
+    "venue": "NIPS 2010 Workshop on Bounded-rational analyses of human cognition: Bayesian models, approximate inference, and the brain",
+    "citation_venue": "NIPS 2010 Workshop on Bounded-rational analyses of human cognition: Bayesian models, approximate inference, and the brain",
+    "doi": "",
+    "source_url": "https://experts.colorado.edu/vitas/172426.pdf",
+    "topics": [
+      "foundations"
+    ],
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "tags": [],
+    "resources": [],
+    "selected": false,
+    "summary": null,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "verified_sources": [
+      "https://experts.colorado.edu/vitas/172426.pdf"
+    ],
+    "bibtex": "@inproceedings{acuna2010unbounded,\n  title = {Decision-making in unbounded environments using nonparametric Bayesian Reinforcement Learning},\n  author = {Daniel E. Acuna and C. Shawn Green and Paul Schrater},\n  year = {2010},\n  booktitle = {NIPS 2010 Workshop on Bounded-rational analyses of human cognition: Bayesian models, approximate inference, and the brain},\n  note = {Workshop presentation; listed in author CV dated February 1, 2026}\n}"
+  },
+  {
+    "id": "schrater2009structure",
+    "title": "Structure learning in sequential decision making",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Paul Schrater",
+        "given": "Paul",
+        "family": "Schrater"
+      },
+      {
+        "name": "Daniel Acuna",
+        "given": "Daniel",
+        "family": "Acuna"
+      }
+    ],
+    "year": 2009,
+    "publication_date": "2009",
+    "format": "inproceedings",
+    "status": "Conference abstract",
+    "venue": "Journal of Vision: Vision Sciences Society Annual Meeting Abstracts",
+    "doi": "",
+    "source_url": "https://jov.arvojournals.org/article.aspx?articleid=2136291",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/schrater2009structure.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "decision-making",
+      "reinforcement-learning"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "schrater2009structure",
+    "authors_text": "Paul Schrater; Daniel Acuna",
+    "authors_short": "Paul Schrater; Daniel Acuna",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "9",
+    "number": "8",
+    "pages": "829",
+    "citation_venue": "Journal of Vision: Vision Sciences Society Annual Meeting Abstracts, 9(8), 829",
+    "bibtex": "@inproceedings{schrater2009structure,\n  title = {Structure learning in sequential decision making},\n  author = {Schrater, Paul and Acuna, Daniel},\n  year = {2009},\n  booktitle = {Journal of Vision: Vision Sciences Society Annual Meeting Abstracts},\n  volume = {9},\n  number = {8},\n  pages = {829},\n  url = {https://jov.arvojournals.org/article.aspx?articleid=2136291},\n  note = {Conference abstract}\n}\n",
+    "verified_sources": [
+      "https://jov.arvojournals.org/article.aspx?articleid=2136291"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2009improving",
+    "title": "Improving bayesian reinforcement learning using transition abstraction",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Paul Schrater",
+        "given": "Paul",
+        "family": "Schrater"
+      }
+    ],
+    "year": 2009,
+    "publication_date": "2009",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the ICML/UAI/COLT Workshop on Abstraction in Reinforcement Learning",
+    "doi": "",
+    "source_url": "https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.147.5877&rep=rep1&type=pdf",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2009improving.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "reinforcement-learning",
+      "decision-making"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2009improving",
+    "authors_text": "Daniel E Acuna; Paul Schrater",
+    "authors_short": "Daniel E Acuna; Paul Schrater",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "1",
+    "citation_venue": "Proceedings of the ICML/UAI/COLT Workshop on Abstraction in Reinforcement Learning, 1",
+    "bibtex": "@article{acuna2009improving,\n  title = {Improving bayesian reinforcement learning using transition abstraction},\n  author = {Acuna, Daniel E and Schrater, Paul},\n  year = {2009},\n  journal = {Proceedings of the ICML/UAI/COLT Workshop on Abstraction in Reinforcement Learning},\n  pages = {1},\n  url = {https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.147.5877&rep=rep1&type=pdf}\n}\n",
+    "verified_sources": [
+      "https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.147.5877&rep=rep1&type=pdf"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2008structure",
+    "title": "Structure learning in human sequential decision-making",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel E Acuna",
+        "given": "Daniel E",
+        "family": "Acuna"
+      },
+      {
+        "name": "Paul Schrater",
+        "given": "Paul",
+        "family": "Schrater"
+      }
+    ],
+    "year": 2008,
+    "publication_date": "2008",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the 21st International Conference on Neural Information Processing Systems",
+    "doi": "",
+    "source_url": "https://dl.acm.org/doi/abs/10.5555/2981780.2981781",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2008structure.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "decision-making",
+      "reinforcement-learning"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2008structure",
+    "authors_text": "Daniel E Acuna; Paul Schrater",
+    "authors_short": "Daniel E Acuna; Paul Schrater",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "",
+    "number": "",
+    "pages": "1–8",
+    "citation_venue": "Proceedings of the 21st International Conference on Neural Information Processing Systems, 1–8",
+    "bibtex": "@inproceedings{acuna2008structure,\n  title = {Structure learning in human sequential decision-making},\n  author = {Acuna, Daniel E and Schrater, Paul},\n  year = {2008},\n  booktitle = {Proceedings of the 21st International Conference on Neural Information Processing Systems},\n  pages = {1--8},\n  url = {https://dl.acm.org/doi/abs/10.5555/2981780.2981781}\n}\n",
+    "verified_sources": [
+      "https://dl.acm.org/doi/abs/10.5555/2981780.2981781"
+    ],
+    "selected": false
+  },
+  {
+    "id": "acuna2008bayesian",
+    "title": "Bayesian modeling of human sequential decision-making on the multi-armed bandit problem",
+    "alternate_title": "",
+    "authors": [
+      {
+        "name": "Daniel Ernesto Acuna",
+        "given": "Daniel Ernesto",
+        "family": "Acuna"
+      },
+      {
+        "name": "Paul Schrater",
+        "given": "Paul",
+        "family": "Schrater"
+      }
+    ],
+    "year": 2008,
+    "publication_date": "2008",
+    "format": "inproceedings",
+    "status": "",
+    "venue": "Proceedings of the 30th annual conference of the cognitive science society",
+    "doi": "",
+    "source_url": "https://core.ac.uk/download/pdf/22874996.pdf",
+    "page_url": null,
+    "bibtex_url": "https://scienceofscience.org/publications/citations/acuna2008bayesian.bib",
+    "topics": [
+      "foundations"
+    ],
+    "tags": [
+      "decision-making",
+      "reinforcement-learning"
+    ],
+    "summary": null,
+    "abstract": null,
+    "abstract_license": null,
+    "resources": [],
+    "slug": "acuna2008bayesian",
+    "authors_text": "Daniel Ernesto Acuna; Paul Schrater",
+    "authors_short": "Daniel Ernesto Acuna; Paul Schrater",
+    "topic_labels": [
+      "Cognition & methods"
+    ],
+    "volume": "100",
+    "number": "",
+    "pages": "200–300",
+    "citation_venue": "Proceedings of the 30th annual conference of the cognitive science society, 100, 200–300",
+    "bibtex": "@inproceedings{acuna2008bayesian,\n  title = {Bayesian modeling of human sequential decision-making on the multi-armed bandit problem},\n  author = {Acuna, Daniel Ernesto and Schrater, Paul},\n  year = {2008},\n  booktitle = {Proceedings of the 30th annual conference of the cognitive science society},\n  volume = {100},\n  pages = {200--300},\n  url = {https://core.ac.uk/download/pdf/22874996.pdf}\n}\n",
+    "verified_sources": [
+      "https://core.ac.uk/download/pdf/22874996.pdf"
+    ],
+    "selected": false
+  }
+]

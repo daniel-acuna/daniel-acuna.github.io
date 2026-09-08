@@ -1,0 +1,317 @@
+{
+  "name": "Daniel Ernesto Acuña",
+  "display_name": "Daniel Acuña",
+  "publishing_name": "Daniel E. Acuna",
+  "email": "daniel.acuna@colorado.edu",
+  "website": "https://acuna.io",
+  "lab_url": "https://scienceofscience.org",
+  "scholar_url": "https://scholar.google.com/citations?user=GAi23ssAAAAJ",
+  "orcid": "https://orcid.org/0000-0002-7765-1595",
+  "location": "Boulder, Colorado",
+  "updated": "2026-09-07",
+  "source_version": "February 1, 2026",
+  "source_url": "https://docs.google.com/document/d/1ZQNl2Rrn-21c-ltdpihhs-I9onLcoIo3zL6lIPbbAWU/edit",
+  "appointments": [
+    {
+      "dates": "August 2022–present",
+      "title": "Associate Professor of Computer Science",
+      "institution": "University of Colorado Boulder",
+      "location": "Boulder, CO"
+    },
+    {
+      "dates": "December 2022–present",
+      "title": "Affiliate Professor of Information Science",
+      "institution": "University of Colorado Boulder",
+      "location": "Boulder, CO"
+    },
+    {
+      "dates": "July 2022",
+      "title": "Associate Professor",
+      "institution": "School of Information Studies, Syracuse University",
+      "location": "Syracuse, NY"
+    },
+    {
+      "dates": "2016–2022",
+      "title": "Assistant Professor",
+      "institution": "School of Information Studies, Syracuse University",
+      "location": "Syracuse, NY"
+    },
+    {
+      "dates": "2011–2016",
+      "title": "Postdoctoral Researcher and Research Affiliate",
+      "institution": "Northwestern University & Rehabilitation Institute of Chicago",
+      "location": "Chicago, IL",
+      "detail": "Sensory Motor Performance Program; School of Engineering and Applied Science and Biomedical Engineering. PI: Konrad Kording."
+    }
+  ],
+  "education": [
+    {
+      "dates": "2006–2011",
+      "title": "Ph.D. in Computer Science",
+      "institution": "University of Minnesota",
+      "location": "Minneapolis, MN",
+      "detail": "Thesis: Rational analysis of sequential decision-making in humans and machines. Advisor: Paul Schrater."
+    },
+    {
+      "dates": "2004",
+      "title": "Bachelor’s and Master’s in Computer Science",
+      "institution": "University of Santiago",
+      "location": "Santiago, Chile"
+    }
+  ],
+  "honors": [
+    {
+      "dates": "2023",
+      "title": "CU Lab Venture Challenge Winner",
+      "detail": "$125,000 award."
+    },
+    {
+      "dates": "2022",
+      "title": "Best Short Research Paper Finalist",
+      "detail": "iConference."
+    },
+    {
+      "dates": "2019",
+      "title": "Best Poster Award",
+      "detail": "Metascience, with Han Zhuang."
+    },
+    {
+      "dates": "2011",
+      "title": "Probabilistic Models of Cognition",
+      "detail": "IPAM School, UCLA; full tuition and lodging."
+    },
+    {
+      "dates": "2008–2010",
+      "title": "NIH Neuro-physical-computational Sciences Graduate Training Fellowship",
+      "detail": "1R90 DK71500-04; full tuition, stipend, and conference travel."
+    },
+    {
+      "dates": "2006–2010",
+      "title": "CONICYT–World Bank International Graduate Student Fellowship",
+      "detail": "Tuition, stipend, and books."
+    },
+    {
+      "dates": "2008",
+      "title": "NIPS travel award",
+      "detail": "Year as listed in source CV."
+    }
+  ],
+  "funding": [
+    {
+      "dates": "2024 – 2027",
+      "title": "NSF (co-PI) 'The impact of socioeconomic diversity on science and innovation' with Aaron Clauset and Dan Larremore."
+    },
+    {
+      "dates": "2021 – 2023",
+      "title": "DHHS-Office of Research Integrity:  (Conference grant) Computational Research Integrity Conference (CRI-CON) 2023 (sole PI, $ 50,000)"
+    },
+    {
+      "dates": "2020 – 2022",
+      "title": "DHHS-Office of Research Integrity: Large-scale High-Quality Labeled Datasets and Competitions to Advance Artificial Intelligence for Computational Research Integrity (sole PI, $ 100,000)"
+    },
+    {
+      "dates": "2020 – 2023",
+      "title": "Sloan Foundation: Does Government Funding Change What You Do? The Effects of Funding on the Direction and Impact of Academic Energy Research (co-PI with David Popp, $145,467 [Total $349,380])"
+    },
+    {
+      "dates": "2019 – 2021",
+      "title": "DHHS-ORI: (Conference grant) Computational Research Integrity Conference (CRI-CON) (sole PI, $ 50,000)"
+    },
+    {
+      "dates": "2019 – 2021",
+      "title": "DHHS-ORI: Human-centered automatic tracing, detection, and evaluation of image and data tampering (sole PI, $ 150,000)"
+    },
+    {
+      "dates": "2019 – 2022",
+      "title": "NSF-SciSIP: Collaborative Research: Social Dynamics of Knowledge Transfer Through Scientific Mentorship and Publication (PI, $ 176,475, co-PI Stephen David)"
+    },
+    {
+      "dates": "2019 – 2022",
+      "title": "DARPA: Systematizing Confidence in Open Research and Evidence (SCORE) (Subcontractor, $ 129,552 [Total $ 7,672,188], leader is Center for Open Science)"
+    },
+    {
+      "dates": "2018 – 2020",
+      "title": "DHHS-ORI: Methods and tools for scalable figure reuse detection with statistical certainty reporting (sole PI, $150,000)"
+    },
+    {
+      "dates": "2018 – 2022",
+      "title": "NSF-SciSIP: Optimizing Scientific Peer Review (PI, $ 214,144 [Total: $531,339] co-PI with Konrad Kording and James Evans)"
+    },
+    {
+      "dates": "2016 – 2018",
+      "title": "NSF EAGER: Improving scientific innovation by linking funding and scholarly literature (Sole PI, $ 168,711)"
+    },
+    {
+      "dates": "2015 – 2016",
+      "title": "Microsoft Azure Research Award ($ 20,000)"
+    },
+    {
+      "dates": "2014 – 2016",
+      "title": "University of Chicago’s Knowledge Lab Grant (co-I) “Optimizing scientific peer review”"
+    },
+    {
+      "dates": "2014 – 2015",
+      "title": "Amazon AWS Educational Grant “Automatic detection of figure element reuse in biological sciences” ($ 19,850)"
+    }
+  ],
+  "talks": [
+    "Moderator for the panel 'The Other Side: Junk, Fraud, Retractions, and Paper Mills' at the International Conference on Science of Science and Innovation 2024 (Washington, DC)",
+    "November 2, 2023 - invited speaker - Colorado Clinical and Translational Sciences Institute - What research can teach us about research integrity and culture? University of Colorado Anschutz Medical Campus",
+    "December 14, 2022 - invited speaker (virtual) - Forensic Analysis of Scientific Images: Challenges and Opportunities - Detect and Correct Interest Group (Global)",
+    "August 22, 2022 - talk - Large-scale nearest neighbor search for research integrity - Ray Summit, San Francisco, CA",
+    "June 11, 2022 - invited speaker - International Conference on Data Intelligence & Information Service Development, Tianjin Normal University, China (virtual)",
+    "November 18, 2021 - invited speaker and discussant - Future of Privacy Forum (fpf.org) “Promoting Responsible Research Data Access”, Virtual",
+    "June 10, 2019 - Invited talk and panel discussion - Science of bad science, Science of Science conference at the University of Chicago Center in Beijing, Beijing, China",
+    "May 10, 2019 - Keynote speaker - To catch a science cheater: detecting imagery fraud in biomedical research, 8th Annual Ethics in Biomedical Research Lecture, University of Rochester School of Medicine and Dentistry",
+    "March 10, 2019 - Invited talk - The effect of innovation on the future impact of scientific grants, Research Institute of Electrical Communication, Tohoku University, Sendai, Japan",
+    "November 2018 - Invited talk and panel discussion - Bias in Deep Learning Models - Journalist & Artificial Intelligence: Consequences and Opportunities in Emerging Tech - Diversity, Inclusion, & Bias in AI, Newhouse, Syracuse University",
+    "November 2017 - Invited Talk - Data Science of Data Science: Should you improve your Hadoop skills or learn time-series analytics? Computer Science, Syracuse University",
+    "October 2017 - Invited Talk Data Science of Data Science: Should you improve your Hadoop skills or learn time-series analytics? Rochester Institute of Technology",
+    "October 2016 - Invited talk - Improving Scientific Innovation: A Data Science Perspective, Research Computing, Syracuse University",
+    "May 2016 - Invited webinar - Evaluating Merit Review: Content-Based Reviewer-Manuscript Assignment and Bayesian Article Scoring, American Institute of Biological Sciences Scientific, Peer Advisory and Review Services",
+    "April 2016 - Plenary talk - Tools to improve peer review and scholarly research, University of Wisconsin, Madison",
+    "March 2016 - Plenary talk - Data science to understand knowledge discovery and expertise, ChiPy (Chicago Python), Chicago, IL",
+    "“Should journals allow authors to suggest reviewers?” (talk), Quantifying Science, (European) Conference on Complex Systems ’15, Temple, Arizona, Summer 2015",
+    "“Machine learning tools for improving Science” (talk), Metaknowledge Research Network, Summer Retreat, California, Summer 2015",
+    "“Big data science of science” (talk), Metaknowledge Research Network, Spring Retreat, University of Chicago, Winter 2015",
+    "\"Automatic detection of figure element reuse in biological science articles\", (talk) Science of Team Science Conference, Austin, TX, August 2014",
+    "\"Big data machine learning for prediction and classification\" (Invited academic speaker, plenary), The Tenth Workshop on the Development of Advanced Algorithms for Security Applications (ADSA10), Boston, MA, April 2014,",
+    "“An investigation of how prior beliefs influence decision-making under uncertainty in a 2AFC task”, (Plenary talk, 3% acceptance rate) Computational and Systems Neuroscience (COSYNE), Salk Lake City, UT, March 2013",
+    "\"Rational analysis of human problem solving and sequential decision-making under uncertainty \", (Invited talk) Rehabilitation Institute of Chicago, Northwestern University, Chicago, IL, July 2010",
+    "\"Rational analysis of human sequential decision-making under uncertainty and human problem solving,\" (Invited talk) Department of Brain and Cognitive Sciences, MIT, Cambridge, MA, June 2010"
+  ],
+  "patents": [
+    "Daniel E. Acuna, Konrad Kording, \"System and method for automated detection of figure element reuse,\" US Patent App. 16/752,113, 2020 (assignee Syracuse University, Northwestern University, and Rehabilitation Institute of Chicago)",
+    "Konrad Kording, Daniel E. Acuna, Titipat Achakulvisut. “Data Butler.” U.S. Provisional Patent Application No. 62/218,998, filed September 15, 2015 (assignee Rehabilitation Institution of Chicago)",
+    "SYSTEM FOR EXTRACTING AND QUANTIFYING STATISTICAL PROBLEMS IN DOCUMENTS. Inventors: ACUNA, Daniel Ernesto; MONSALVE, Elizabeth Exter. Application Number: PCT/US2024/046747. Publication Date: March 20, 2025.",
+    "SYSTEM AND METHOD FOR EVALUATING THE QUALITY OF VISUAL REPRESENTATIONS. Inventors: ACUNA, Daniel; ZHUANG, Han; BRINGHAM, John C. Application Number: PCT/US2025/017808. Publication Date: September 4, 2025.",
+    "MULTI-AGENT MULTI-MODAL SCIENTIFIC REVIEW GENERATION WITH EXTERNAL KNOWLEDGE. Inventors: WANG, Guanchao; TAECHOYOTIN, Pawin; ZENG, Tong; SIDES, Bradley; ACUNA, Daniel Ernesto. Application Number: US 63/718,281. Filing Date: November 8, 2024."
+  ],
+  "academic_service": [
+    "Member of Program Committee of the 9th Atlanta Conference on Science and Innovation Policy (hosted by the Georgia Institute of Technology)",
+    "Member of Program Committee for the 9th International Conference on Computational Social Science (IC2S2) (hosted by the University of Copenhagen)",
+    "Program Committee Co-Chair for the 2nd International Conference on Science of Science and Innovation (hosted by Northwestern University)",
+    "Organizer of ORI-funded Data2Graph and Text Paraphrasing competitions at Eval.ai (http://competition.cri-conf.org/)",
+    "2022-present: Member of the ACM Diversity, Equity, and Inclusion (DEI) Council leading the Social Justice in Publications, Reviews, Awards, & Research focus.",
+    "Co-Organizer Data-Driven Science of Science workshop at KDD 2022, August 14 - 18, 2022",
+    "Co-Organizer of them NSF-funded Science of Science Summer School (S4) 2021 and 2022, virtually hosted by Syracuse University, Syracuse, NY (https://s4.scienceofscience.org)",
+    "Organizer of the ORI-funded Computational Research Integrity Conference (CRICONF) 2021 and 2023, Washington, DC (https://cri-conf.org)",
+    "Organizer of iConference 2021 workshop: Machine Learning and Artificial Intelligence for Science of Science and Computational Discovery: Principles, Applications, and Future Opportunities (https://scienceofscience.org/workshops/)",
+    "Editorial Board: Journal of Social Computing (IEEE Xplore), Humanities & Social Sciences Communications (Springer Nature)",
+    "Committee member: 2nd Workshop on Scholarly Document Processing 2021 (https://2021.naacl.org/)",
+    "Member of the Data Science Leadership of the Academic Data Science Alliance (ADSA)",
+    "Associate Chair: Late-Breaking Work CHI 2017",
+    "Reviewer for: Nature Communications, Scientometrics, Journal of Informetrics, Research Policy, IEEE Transactions on Human-Machine Systems, Journal of the Royal Society Interface, Research Evaluation, Operations Research, PLoS Computational Biology, PLoS ONE, NIPS 2009, NIPS 2010, CogSci 2009",
+    "Ad-hoc reviewer: NSF's Science of Science and Innovation Policy, Department of Energy Office of Science’s Office of Advanced Scientific Computing Research"
+  ],
+  "boulder_service": [
+    "2025 - Present: Advisory Committee for Student Health, Wellness and Flourishing Initiative",
+    "2025 - 2026: Graduate Committee (CS) Partial contribution to PhD recruitment",
+    "2023 - 2024: Chair of NLP Search Committee",
+    "2022-: Graduate Committee",
+    "2022-: Participant of the Graduate School DEAI Summit and Subsequent Meetings"
+  ],
+  "syracuse_service": [
+    "2021-2022: Research Technology Committee",
+    "2020-2021: ADS Program Committee, Doctoral Program Committee",
+    "2019-2020: ADS Program Committee, Doctoral Program Committee, BLIST adviser",
+    "2018-2019: Doctoral Program Committee, Black and Latinx Information Science and Technology Society (BLISTS)",
+    "2017-2018: Doctoral Program Committee, Personnel"
+  ],
+  "media": [
+    "Our work on Estimating the predictability of questionable open-access journals has received widespread attention in:",
+    "Science: AI tool labels more than 1000 journals as ‘questionable’ for possibly shady practices",
+    "Nature: AI flags 1000s of ‘predatory’ journals: what now?",
+    "The Scientist: AI Helps Flag Potentially Problematic Journals for the First Time",
+    "ScienceDaily: New AI tool identifies 1,000+ questionable scientific journals",
+    "The Register: AI spies questionable science journals",
+    "Digital Journal: AI clamps down on ‘fake science’ journals",
+    "CU Boulder Today: New AI tool identifies 1,000+ questionable scientific journals",
+    "Interview for The New Yorker (2021) “How a Sharp-Eyed Scientist Became Biology’s Image Detective” https://www.newyorker.com/science/elements/how-a-sharp-eyed-scientist-became-biologys-image-detective",
+    "Interview for Nature News (2020) “Pioneering duplication detector trawls thousands of coronavirus preprints” https://www.nature.com/articles/d41586-020-02161-3",
+    "Mention in Nature Machine Learning Editorial (2020) “A match for virtual conferences” https://www.nature.com/articles/s42256-020-0182-5",
+    "Mention in Nature News (2020) “Publishers launch joint effort to tackle altered images in research papers” https://www.nature.com/articles/d41586-020-01410-9",
+    "Nature Feature interview about Elisabeth Bik (2020) “Meet this super-spotter of duplicated images in science papers” https://www.nature.com/articles/d41586-020-01363-z",
+    "Interview for Nature News (2018) \"Researchers have finally created a tool to spot duplicated images across thousands of papers\" https://www.nature.com/articles/d41586-018-02421-3",
+    "Interviews: Nature Podcast, The Chronicle of Higher Education, NPR Science Friday, The Scientists, The Daily Orange, Nature Editorial, Wired, Phys.org, BioTechniques,"
+  ],
+  "mentoring": [
+    {
+      "title": "Postdoctoral advisor",
+      "detail": "Qing Ke, Ph.D. (now at the City University of Hong Kong in Department of Data Science)"
+    },
+    {
+      "title": "Visiting scholar",
+      "detail": "Tong Zeng, School of Information Management, Nanjing University (Fall 2017 - Spring 2021)"
+    },
+    {
+      "title": "Ph.D. advisor",
+      "detail": "Yifan Tian (since Fall 2025), Christopher Ebuka Ojukwu (since Fall 2024), Pawin Taechoyotin (CU Boulder, since 2024), Almene De Meran Meguimtsop (CU Boulder), Carolina Chávez-Ruelas (CU Boulder, since 2024), Meysam Varasteh (CU Boulder, from 2023 to 2024), Han Zhuang (graduated Spring 2023), Lizhen Liang (graduated Spring 2025) from iSchool, Syracuse University"
+    },
+    {
+      "title": "Ph.D. thesis committees",
+      "detail": "Sikana Tanupabrungsun (defended 2016), Ivan Shamshurin (defended 2019), Mahboobeh Harandi (EOC only), Yingya Li (defended 2022), Yisi Sang (defended 2022), Alain Shema (defended 2022), Yuheun Kim (first year advisor), Hunter Wapman (CU Boulder)"
+    },
+    {
+      "title": "Research practica",
+      "detail": "Dipto Das, Research Assistant, iSchool, Fall 2019; Sarah Bratt, Research Practicum, iSchool, Spring 2018; Alex Smith, Graduate Assistant, Teaching and Research Practica, iSchool (Fall 2017-Spring 2018); Mahboobeh Harandi, iSchool, Research Practicum, Spring 2017; Alain Shema, Graduate Assistant, Teaching and Research Practica (Fall 2016 - Spring 2018)"
+    },
+    {
+      "title": "Master’s students",
+      "detail": "Tzu-Yang (Peter) Huang, Faculty Engagement Scholar, iSchool, since Fall 2020; Hanlin Zhang, Computer Science, Fall 2019 - Spring 2021; Jian Jian, iSchool, Spring 2020 - Spring 2021; Rashika Singh, Faculty Engagement Scholar, iSchool, Fall 2019 - Spring 2021; Sourabh Ghosh, Faculty Engagement Scholar, iSchool, Fall 2019 - Fall 2020; Megha Ramesh Jakhotia, Faculty Engagement Scholar, previously with prof. Yang Wang, Fall 2019 - Spring 2020; Ziyue (Alan) Xiang, Computer Science, Fall 2018 - Spring 2020, now a Ph.D. student at Purdue University; Ananth Raj GV, iSchool, Spring 2019 - Spring 2020, a data scientist with Bank of America; Omkar Buchade, Computer Science, since Fall 2018 (in Summer 2019 internship with CBS Interactive); Mengyu (Mike) Liu, Computer Science, Fall 2018 - Summer 2019; Priya Matnani, iSchool (IM with CAS in Data Science), Faculty Engagement Scholar, Fall 2017 - Spring 2019 (Summer 2018 internship at Airbnb, San Francisco), data scientist at Airbnb; Xinxuan Wei, iSchool, Spring 2018 - Spring 2019, data scientist in Shanghai, China; Woojin Park, iSchool (Applied Data Science program), Faculty Engagement Scholar, Fall 2018 - Spring 2019, currently at CMU; Zexin Yao, Computer Science, Spring 2018 - Spring 2019 (Summer 2018 internship at NetEase Games, Guangzhou City, China) - will be a software engineer for Google starting June 2019; Puzhen (Price) Qian, Computer Science, Fall 2018 - Spring 2019; Shloak Gupta, iSchool, Fall 2018; Kartik Nagre, iSchool, Fall 2016 - Spring 2018, Data Scientist at NewtonX; Ziyi Qiu, Computer Engineering, Summer 2017 - Spring 2018, looking for positions in Data Science; Shengjun Zhang, MS (2017), iSchool, Bytedance Inc.; Zhida Zhao, MS (2017), iSchool, looking for positions in Data Science; Manas Sikri, MS (2017), iSchool, Goldman Sachs; Shrutik Katchhi, MS (2017), iSchool, Ernst & Young"
+    }
+  ],
+  "software": [
+    {
+      "name": "ReviewerZero AI",
+      "url": "https://reviewerzero.ai",
+      "description": "Tools for scientific peer review.",
+      "active": true
+    },
+    {
+      "name": "EILEEN",
+      "description": "Recommendation system for scientific articles and grants.",
+      "active": false,
+      "former_url": "https://eileen.io"
+    },
+    {
+      "name": "Dr. Figures",
+      "description": "Figure element reuse detection to support research integrity.",
+      "active": false,
+      "former_url": "https://beta.drfigures.com"
+    }
+  ],
+  "teaching": [
+    {
+      "kind": "campus",
+      "dates": "Fall 2026",
+      "title": "Machine Learning",
+      "institution": "University of Colorado Boulder",
+      "detail": "Instructor.",
+      "source": "Confirmed by Daniel Acuña on September 7, 2026."
+    },
+    {
+      "kind": "online",
+      "dates": "2026–present",
+      "title": "Machine Learning: Theory and Hands-on Practice with Python",
+      "institution": "University of Colorado Boulder · Coursera",
+      "detail": "Instructor, three-course specialization covering supervised learning, unsupervised learning, and deep learning.",
+      "url": "https://www.coursera.org/specializations/machine-learning-specialization",
+      "source": "https://www.colorado.edu/cs/machine-learning-updates-ms-cs-ms-ai-coursera",
+      "courses": [
+        {
+          "title": "Introduction to Machine Learning: Supervised Learning",
+          "url": "https://www.coursera.org/learn/introduction-to-machine-learning-supervised-learning"
+        },
+        {
+          "title": "Introduction to Machine Learning: Unsupervised Learning",
+          "url": "https://www.coursera.org/learn/unsupervised-algorithms-in-machine-learning"
+        },
+        {
+          "title": "Introduction to Deep Learning",
+          "url": "https://www.coursera.org/learn/introduction-to-deep-learning-boulder"
+        }
+      ]
+    }
+  ]
+}

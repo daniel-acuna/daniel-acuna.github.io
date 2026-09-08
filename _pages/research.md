@@ -1,35 +1,14 @@
 ---
-layout: single
+layout: academic
 permalink: /research/
-author_profile: false
-title: "Research"
-header:
-  image: /assets/images/research-header.gif
-toc: true
-toc_label: "Sections"
-toc_icon: "book"
-toc_sticky: true
+title: Research
+description: "Science of science, research integrity, and AI for discovery at Daniel Acuña’s lab at CU Boulder."
 ---
-
-
-## Publications
-
-### Under review
-
-{% include_relative submitted.md %}
-
-### Published
-
-{% include_relative publications.md %}
-
-## Talks
-
-{% include_relative talks.md %}
-
-## Web applications & software
-
-{% include_relative software.md %}
-
-## Media
-
-{% include_relative media.md %}
+<div class="page-heading wrap"><h1>Science, examined<span>.</span></h1><div class="page-intro"><p>I use machine learning and computational social science to study the systems behind discovery—and build tools to improve them.</p><a class="text-link" href="https://scienceofscience.org">Meet the SOS+CD Lab {% include academic/icon.html name='external' %}</a></div></div>
+<div class="article-layout wrap">
+<section class="research-section"><div><h2>Research integrity</h2><p>What makes a scientific result trustworthy? We study figure reuse, misleading graphs, questionable journals, and the integrity of the metadata and AI systems researchers rely on.</p><a class="text-link" href="{{ '/publications/' | relative_url }}?topic=integrity">Browse this research {% include academic/icon.html name='arrow' %}</a></div><div class="research-paper-links"><a href="https://arxiv.org/abs/2605.29468">SciIntBench: Measuring LLM Compliance with Research Integrity Norms Under Adversarial Framing · 2026 preprint</a><a href="https://doi.org/10.1126/sciadv.adt2792">Estimating the predictability of questionable open-access journals · Science Advances, 2025</a><a href="https://doi.org/10.1162/qss.a.400">Widespread reference missingness disparities in open scholarly metadata · Quantitative Science Studies, 2026</a></div></section>
+<section class="research-section"><div><h2>Science of science</h2><p>Science is a collective effort. We examine how careers, collaboration, funding, and credit shape what gets discovered and who takes part.</p><a class="text-link" href="{{ '/publications/' | relative_url }}?topic=ecosystem">Browse this research {% include academic/icon.html name='arrow' %}</a></div><div class="research-paper-links"><a href="https://doi.org/10.1007/s11192-026-05712-z">Dissecting the gender divide: authorship and acknowledgment in scientific publications · Scientometrics, 2026</a><a href="https://doi.org/10.1002/asi.70083">Beyond a number game: Flat team structures improve inclusion and performance in diverse scientific teams · JASIST, 2026</a><a href="https://doi.org/10.3386/w34856">Government Funding and the Direction of Academic Energy Research · NBER working paper, 2026</a></div></section>
+<section class="research-section"><div><h2>AI for discovery</h2><p>How can computational tools help researchers find, connect, and evaluate knowledge? We build systems for peer review, research recommendation, and scientific text and image understanding.</p><a class="text-link" href="{{ '/publications/' | relative_url }}?topic=discovery">Browse this research {% include academic/icon.html name='arrow' %}</a></div><div class="research-paper-links"><a href="https://arxiv.org/abs/2604.00248">REM-CTX: Automated Peer Review via Reinforcement Learning with Auxiliary Context · 2026 preprint</a><a href="https://doi.org/10.1186/s13326-024-00304-3">RecSOI: recommending research directions using statements of ignorance · Journal of Biomedical Semantics, 2024</a><a href="https://aclanthology.org/2024.sdp-1.15/">MISTI: Metadata-Informed Scientific Text and Image Representation through Contrastive Learning · SDP, 2024</a></div></section>
+<section class="research-section"><div><h2>Cognition & methods</h2><p>My earlier work on human learning, decision-making, and motor control continues to inform how I think about intelligent systems and scientific discovery.</p><a class="text-link" href="{{ '/publications/' | relative_url }}?topic=foundations">Browse this research {% include academic/icon.html name='arrow' %}</a></div><div class="research-paper-links"><a href="https://doi.org/10.1371/journal.pcbi.1001003">Structure learning in human sequential decision-making · PLOS Computational Biology, 2010</a><a href="https://www.nature.com/articles/ncomms12176">Chunking as the result of an efficiency–computation trade-off · Nature Communications, 2016</a><a href="https://dl.acm.org/doi/10.1145/3351095.3375623">Artificial mental phenomena: Psychophysics as a framework to detect perception biases in AI models · FAccT, 2020</a></div></section>
+<div class="software-list"><h2>Research into tools.</h2>{% assign active_tools = site.data.cv.software | where: "active", true %}{% for tool in active_tools %}<section class="research-section"><h3><a href="{{ tool.url }}">{{ tool.name }} {% include academic/icon.html name='external' %}</a></h3><p>{{ tool.description }}</p></section>{% endfor %}</div>
+</div>

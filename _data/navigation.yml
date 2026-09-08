@@ -1,12 +1,11 @@
-# main links
 main:
-  - title: "SOS+CD Lab"
-    url: https://scienceofscience.org
-  - title: "Publications"
-    url: https://scienceofscience.org/publications/
-  - title: "CV"
-    url: https://docs.google.com/document/d/1ZQNl2Rrn-21c-ltdpihhs-I9onLcoIo3zL6lIPbbAWU/edit?usp=sharing
-  - title: "Teaching"
+  - title: Research
+    url: /research/
+  - title: Publications
+    url: /publications/
+  - title: CV
+    url: /cv/
+  - title: Teaching
     url: /teaching/
-  - title: "Funding"
+  - title: Funding
     url: /funding/

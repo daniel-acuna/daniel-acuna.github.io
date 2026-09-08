@@ -17,7 +17,7 @@ categories: Funding
 [See in NSF](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1800956){: .btn .btn--primary}
 
 ### Investigators
-- [Daniel E. Acuña](/about/) (PI)
+- [Daniel E. Acuña](/) (PI)
 - [James Evans](https://www.knowledgelab.org/people/detail/james_a_evans/) (Co-PI)
 - [Konrad Körding](http://kordinglab.com/people/konrad_kording/index.html) (Co-PI)
 

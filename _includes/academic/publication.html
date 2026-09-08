@@ -1,0 +1,12 @@
+{% assign pub = include.pub %}
+<article class="publication {% if include.featured %}publication-featured{% endif %}" id="{{ pub.slug }}" data-publication data-year="{{ pub.year }}" data-format="{{ pub.format }}" data-topics="{{ pub.topics | join: ' ' }}">
+  <div class="pub-meta"><span>{{ pub.year }}</span><span>{% if pub.format == 'preprint' %}Preprint / working paper{% elsif pub.status != '' %}{{ pub.status }}{% elsif pub.format == 'article' %}Journal article{% elsif pub.format == 'inproceedings' %}Conference / workshop{% elsif pub.format == 'incollection' %}Book chapter{% elsif pub.format == 'phdthesis' %}Doctoral thesis{% else %}{{ pub.format | capitalize }}{% endif %}</span></div>
+  <div class="pub-main">
+    <h3>{% if pub.source_url != '' %}<a href="{{ pub.source_url | escape }}">{{ pub.title | escape }} {% include academic/icon.html name='external' %}</a>{% else %}{{ pub.title | escape }}{% endif %}</h3>
+    <p class="pub-authors">{{ pub.authors_short | escape }}</p>
+    {% if pub.authors.size > 10 %}<details class="all-authors"><summary>All {{ pub.authors.size }} authors</summary><p>{{ pub.authors_text | escape }}</p></details>{% endif %}
+    <p class="pub-venue">{{ pub.citation_venue | escape }}</p>
+    {% if include.featured and pub.summary %}<p class="pub-summary">{{ pub.summary | escape }}</p>{% endif %}
+    <div class="pub-links">{% for topic in pub.topics %}<a class="topic-link" href="{{ '/publications/' | relative_url }}?topic={{ topic }}">{{ site.data.research_topics[topic].label }}</a>{% endfor %}<details class="citation"><summary>BibTeX</summary><div><pre>{{ pub.bibtex | escape }}</pre><button type="button" data-copy-citation>Copy citation</button><span class="copy-status" role="status"></span></div></details></div>
+  </div>
+</article>
