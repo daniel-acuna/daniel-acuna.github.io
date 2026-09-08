@@ -1,0 +1,13 @@
+{% assign metadata_paper = site.data.publications | where: 'id', page.paper_id | first %}
+{% if metadata_paper %}
+<meta name="citation_title" content="{{ metadata_paper.title | escape }}">
+{% for author in metadata_paper.authors %}<meta name="citation_author" content="{{ author.name | escape }}">
+{% endfor %}
+<meta name="citation_publication_date" content="{{ metadata_paper.publication_date | default: metadata_paper.year | replace: '-', '/' }}">
+{% if metadata_paper.doi and metadata_paper.doi != '' %}<meta name="citation_doi" content="{{ metadata_paper.doi | escape }}">{% endif %}
+{% if metadata_paper.format == 'article' %}<meta name="citation_journal_title" content="{{ metadata_paper.venue | escape }}">{% elsif metadata_paper.format == 'inproceedings' %}<meta name="citation_conference_title" content="{{ metadata_paper.venue | escape }}">{% endif %}
+{% if metadata_paper.volume and metadata_paper.volume != '' %}<meta name="citation_volume" content="{{ metadata_paper.volume | escape }}">{% endif %}
+{% if metadata_paper.number and metadata_paper.number != '' %}<meta name="citation_issue" content="{{ metadata_paper.number | escape }}">{% endif %}
+{% if metadata_paper.pages and metadata_paper.pages != '' %}{% assign citation_pages = metadata_paper.pages | replace: '--', '-' | split: '-' %}<meta name="citation_firstpage" content="{{ citation_pages | first | escape }}">{% if citation_pages.size > 1 %}<meta name="citation_lastpage" content="{{ citation_pages | last | escape }}">{% endif %}{% endif %}
+<link rel="alternate" type="application/x-bibtex" href="{{ '/assets/citations/' | append: metadata_paper.slug | append: '.bib' | absolute_url }}" title="BibTeX citation">
+{% endif %}

@@ -38,8 +38,8 @@
       "careers"
     ],
     "summary": "This study compares authorship and acknowledgment to examine how scientific contributions receive credit. Using PLOS articles and linked researcher records, it investigates differences associated with gender, contribution type, and citation standing.",
-    "abstract": null,
-    "abstract_license": null,
+    "abstract": "The issue of gender disparity in scientific publications has been a topic of ongoing debate. One aspect of this debate concerns whether women receive equal credit for their contributions compared to men. While prior qualitative and quantitative studies have suggested that women are more likely to be acknowledged than listed as co-authors, large-scale empirical evidence across multiple disciplines remains limited. In this study, we analyze data from over 20,000 authors and 60,000 acknowledged individuals across nine disciplines in open-access journals. Our results confirm persistent gender disparities: women are more frequently acknowledged than credited as co-authors, especially in roles involving investigation and analysis. To account for status and disciplinary effects, we examined collaboration pairs composed of highly cited and less cited scholars. In collaborations, highly cited scholars are more likely to be listed as an author regardless of gender. Notably, highly cited women in such pairs are even more likely to be co-authors than their men counterparts. Our findings suggest that power dynamics and perceived success heavily influence the distribution of credit in scientific publishing. These results underscore the role of status dynamics in shaping authorship and call for a more nuanced understanding of how gender, power, and recognition interact in scientific publishing. Our findings offer valuable insights for scholars, editors, and funding bodies committed to advancing equity in science.",
+    "abstract_license": "https://creativecommons.org/licenses/by/4.0/",
     "resources": [
       {
         "type": "preprint",
@@ -60,7 +60,8 @@
     "verified_sources": [
       "https://doi.org/10.1007/s11192-026-05712-z"
     ],
-    "selected": true
+    "selected": true,
+    "abstract_source": "https://doi.org/10.1007/s11192-026-05712-z"
   },
   {
     "id": "meguimtsop2026sciintbench",
@@ -907,7 +908,7 @@
     "resources": [
       {
         "type": "pdf",
-        "url": "https://www.science.org/doi/pdf/10.1126/sciadv.adt2792"
+        "url": "https://europepmc.org/articles/PMC12383260?pdf=render"
       }
     ],
     "slug": "zhuang2025estimating",
@@ -1548,7 +1549,9 @@
       },
       {
         "type": "demo",
-        "url": "https://rev0.ai"
+        "url": "https://rev0.ai",
+        "active": false,
+        "availability_note": "HTTP 404 verified 2026-09-08; retained as historical metadata."
       }
     ],
     "slug": "taechoyotin2024mamorx",

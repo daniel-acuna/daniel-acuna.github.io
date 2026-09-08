@@ -66,6 +66,28 @@ typography:
     fontSize: "12px"
     fontWeight: 400
     lineHeight: 1.55
+  study-title:
+    fontFamily: "Archivo, Arial, sans-serif"
+    fontSize: "clamp(26px, 2.8vw, 36px)"
+    fontWeight: 600
+    lineHeight: 1.16
+    letterSpacing: "-0.018em"
+  paper-title:
+    fontFamily: "Archivo, Arial, sans-serif"
+    fontSize: "clamp(30px, 3.8vw, 52px)"
+    fontWeight: 600
+    lineHeight: 1.13
+    letterSpacing: "-0.035em"
+  figure-caption:
+    fontFamily: "Archivo, Arial, sans-serif"
+    fontSize: "12px"
+    fontWeight: 400
+    lineHeight: 1.6
+  resource:
+    fontFamily: "Archivo, Arial, sans-serif"
+    fontSize: "14px"
+    fontWeight: 550
+    lineHeight: 1.65
 rounded:
   square: "0"
 spacing:
@@ -148,6 +170,29 @@ components:
     textColor: "{colors.lime}"
     rounded: "{rounded.square}"
     padding: "10px 0"
+  selected-study:
+    textColor: "{colors.ink}"
+    padding: "40px 0 48px"
+  research-figure:
+    backgroundColor: "{colors.white}"
+    padding: "16px"
+  research-figure-caption:
+    textColor: "{colors.muted}"
+    typography: "{typography.figure-caption}"
+  paper-resource:
+    textColor: "{colors.ink}"
+    typography: "{typography.resource}"
+    padding: "5px 0"
+  paper-bibtex:
+    backgroundColor: "{colors.inset-sage}"
+    textColor: "{colors.ink}"
+    typography: "{typography.citation}"
+    padding: "16px"
+  citation-copy:
+    backgroundColor: "transparent"
+    textColor: "{colors.green}"
+    rounded: "{rounded.square}"
+    padding: "6px 10px"
 ---
 
 # Design System: Daniel Acuña’s academic website
@@ -156,7 +201,7 @@ components:
 
 **Creative North Star: "Scientific symposium"**
 
-A large typographic introduction gives way to a readable academic record. Deep green fields, pale lime, lavender punctuation, and Archivo connect the expressive identity to compact publication, teaching, and CV rows. The system changes density with the reading task while retaining the same typography, edges, and link behavior.
+A large typographic introduction gives way to a readable academic record. Deep green fields, pale lime, lavender punctuation, and Archivo connect the expressive identity to selected studies, original scientific figures, compact publication rows, teaching, and the CV. The system changes density with the reading task while retaining the same typography, edges, and link behavior.
 
 This is a scan of the implemented system, not a record of a user-approved overall visual direction. “Scientific symposium” and the descriptive color names are provisional implementation language. The initial redesign authorization supplied no binding palette, typeface, approved comp, or standing workflow preference. Subsequent user corrections confirm objective academic language, matching PDF and website typography, and an ASCII/dither interpretation of the actual portrait with a dramatic assembly and pointer response. Research collaborators, prospective students, and scientific readers remain an inferred audience. Preserving the portrait's recognizable identity and accurately representing the academic record are durable constraints.
 
@@ -167,8 +212,11 @@ This is a scan of the implemented system, not a record of a user-approved overal
 - Square actions, restrained icon movement, and visible keyboard focus carry interaction.
 - Mobile layouts preserve the content order and shift supporting metadata above the record.
 - Expressive portrait motion settles into a still, readable identity image.
+- Original figure panels retain their scientific colors and labels, with source attribution and full-size access.
 
-The normative tokens above describe the current implementation. [PRODUCT.md](PRODUCT.md) owns product facts; the [surface brief](.impeccable/surfaces/academic-site.md) owns the homepage composition, candidate 4 / seed 17925912, and the unapproved decision reference. The implementation contract remains in [_layouts/academic.html](_layouts/academic.html). Primary extraction sources are [academic.css](assets/css/academic.css), [academic includes](_includes/academic/), [academic.js](assets/js/academic.js), [portrait.js](assets/js/portrait.js), and [cv-reader.js](assets/js/cv-reader.js). Desktop and mobile finish screenshots are in [.impeccable/review/](.impeccable/review/). The final fresh review disposition was **ship** after all three requested label-hierarchy corrections were resolved and recaptured. The final handoff reported 57 site checks, 11 portrait checks, 384 checked local links, and a 14-page CV with embedded Archivo.
+The normative tokens above describe the current implementation. [PRODUCT.md](PRODUCT.md) owns product facts; the [surface brief](.impeccable/surfaces/academic-site.md) owns the homepage composition, candidate 4 / seed 17925912, and the unapproved decision reference. The implementation contract remains in [_layouts/academic.html](_layouts/academic.html). Primary extraction sources are [academic.css](assets/css/academic.css), [academic includes](_includes/academic/), [the paper layout](_layouts/paper.html), [academic.js](assets/js/academic.js), [portrait.js](assets/js/portrait.js), and [cv-reader.js](assets/js/cv-reader.js).
+
+The [research-extension finish review](.impeccable/review/research/finish-review.md) returned **ship**, with no material fixes. It validated ten captures across desktop, mobile, and the 768px user viewport, supported by 321 passing checks. The detector ran once in degraded regex mode because parser dependencies were missing and supplied typography advisories rather than computed contrast evidence; the independent reviewer manually checked contrast and the craft floor. This extends the established identity without a new approved comp. Earlier portrait behavior and the 14-page Archivo CV retain their prior verification; this review does not reapprove that identity or independently reverify every source record.
 
 ## Colors
 
@@ -193,6 +241,7 @@ The sidecar's tonal ramps are generated swatch previews, not additional implemen
 - **Reading paper** (`paper`) is the main background; **green ink** (`ink`) is the default text; `muted` supports dates, authors, helper text, and counts.
 - `line` divides the academic record on paper; `light-line` divides dark fields. `topic-line`, `topic-muted`, and `evidence-muted` support controls and evidence on lime.
 - **Inset sage** (`inset-sage`) distinguishes citations and code. `reader-stage` sits behind white PDF paper, with `reader-control-line` defining reader controls. `course-line` divides the numbered course sequence on lime.
+- **White** (`white`) also provides scientific figure paper. Preserve each source figure's own data colors; they are evidence, not additions to the interface palette.
 
 **The Surface Contrast Rule.** Use the implemented light-surface and dark-surface text/focus pairings; lavender display punctuation is not a substitute for readable body text.
 
@@ -204,6 +253,8 @@ The downloadable CV embeds static Archivo regular (400), bold (700), and italic 
 
 The frontmatter hierarchy records the default desktop roles: display for the home identity, headline for interior page titles, section for publication section headings, title for publication names, body for prose, label for filter labels, action for buttons, and citation for BibTeX. This is an observed hierarchy, not a uniform mathematical scale. Introductory prose, articles, and compact academic records use their own reading sizes in the stylesheet.
 
+Selected studies use `study-title`, with a 27ch heading measure; local paper titles use `paper-title`, capped at 34ch. `figure-caption` keeps sources and attribution compact, and `resource` identifies the direct paper actions. Original chart typography remains embedded in the source figure and is not restyled as Archivo. Dense labels may require the linked full-size panel on mobile; the corresponding finding remains readable semantic text.
+
 Display type retains its tight tracking and line height at each breakpoint. Interior headings and mobile records become smaller without inheriting the home display treatment. Dates and years use tabular numerals. Metadata remains sentence case, and links are identifiable by placement, underlining, or a directional icon.
 
 **The Reading Scale Rule.** Reserve poster-scale type for identity; maintain the smaller title, prose, and metadata roles when extending the academic record.
@@ -213,6 +264,8 @@ Display type retains its tight tracking and line height at each breakpoint. Inte
 The shared content wrapper centers at a maximum width of 1248px with the fluid gutter token on both sides. The header allows 1440px. General reading content narrows to 790px. Wide introductory and research sections use paired columns, while publication and CV pages pair a narrow supporting rail with a flexible record column. Publication rails start at 235px with a 65px gap; CV rails start at 210px with a 75px gap. Supporting rails are sticky on wide screens.
 
 The stylesheet has responsive transitions at 1050px, 800px, and 560px, plus a large-display adjustment at 1600px. At 1050px, rails and column gaps contract. At 800px, the navigation becomes a disclosure, publication filters move above results, and the CV contents become a horizontally scrollable row. At 560px, paired content, publication records, and CV records stack; publication dates and types form a short horizontal line above their titles. Filters retain a two-column arrangement with a full-width search field. The PDF toolbar wraps and puts zoom on its own line.
+
+Selected study rows pair equal prose and figure columns with a fluid 32–72px gap. They stack at 800px and below, placing the evidence after its corresponding prose. Paper pages pair a reading column of up to 760px with a bibliographic rail of at least 180px; at the same breakpoint, the rail follows the reading content behind a top rule. Paper headers have a 1020px maximum width. Figure paper uses the frontmatter padding, reduced to 8px at 560px; the source panel is always contained in full. Long citations wrap inside their inset, and resource actions wrap onto additional lines.
 
 Section spacing varies with density: the home reading areas have broad vertical space, while publication rows, CV records, and utility controls use the smaller extracted rhythm. Reuse the relevant existing pattern rather than applying one section gap everywhere. Page text, long links, and citations wrap within their content column; wide article tables and the PDF stage have local overflow handling.
 
@@ -229,6 +282,8 @@ The implemented interface has no box shadows. Broad background changes, thin bor
 Actions have square corners. The homepage portrait translates the supplied photograph into a dense raster field of ASCII glyphs and dither marks, preserving Daniel's recognizable face and pose. Its nearly 4:5 silhouette resolves into sparse marks at the shoulders, with the dark image ground composited into the green field using lighten blending. The artwork is contained proportionally, not cropped into a card. Fine rules divide content instead of rounded containers. Native select and input affordances remain intact. SVG icons use a consistent open stroke and directional geometry, rather than an icon font.
 
 The portrait is [daniel-acuna-ascii.png](assets/images/daniel-acuna-ascii.png), derived from [the supplied photograph](assets/images/profile_pic.png). Its [adjacent provenance record](assets/images/daniel-acuna-ascii.png.json) records the exact prompt, source, dimensions, and rendering limitations. It is a raster interpretation, not editable ASCII text or scientific data.
+
+Scientific figures are separate evidence assets. Selected panels are extracted from original works, then displayed proportionally on white without further cropping or recoloring. Preserve complete axes, labels, legends, and error bars. The [research asset manifest](.impeccable/research-assets-manifest.json) and adjacent image sidecars record extraction, source, license, and correction provenance.
 
 ## Components
 
@@ -248,7 +303,19 @@ The main navigation uses lime text on green, with an underline for hover and the
 
 ### Publication and CV records
 
-Publication rows are open, ruled records: year and format at the side, followed by linked title, authors, venue, optional summary, and textual topic/citation links. These links are not pill chips. Featured entries increase the title size and allow a short summary. BibTeX uses a native disclosure, a selectable code block, and copy status feedback. CV records pair a date with a title and supporting lines. Neither pattern has card chrome.
+Publication rows are open, ruled records: year and format at the side, followed by a title linking to its local paper page, authors, venue, direct resources, and textual topic/citation links. These links are not pill chips. The archive retains its native BibTeX disclosure, selectable code block, and copy status feedback, while the paper page makes the complete citation continuously visible. CV records pair a date with a title and supporting lines. Neither pattern has card chrome.
+
+### Selected studies and original figures
+
+Three homepage studies follow the hero. Each combines a linked title, venue/status, a research question, a bounded finding, direct study/PDF/citation actions, and a corresponding original figure panel. The figure links to its full-size asset; its caption credits the work and links the source, applicable Creative Commons license, and published correction where present. Keep uncertainty and limitations beside the finding. Source panels may be extracted from a larger figure, but their plotted content stays intact in the layout. These rows are evidence for reading, not promotional cards.
+
+### Paper reading and citations
+
+All 72 publication records have a local reading page with title, authors, venue/status, available resources, bibliography, and related-research links. Fourteen pages reproduce an original abstract with source/license attribution. Other records use the heading About this work for an available summary and link to the original publication/abstract; records without a linked online text explain that limitation. Never relabel a summary as an abstract.
+
+Paper-page BibTeX is visible in an inset sage block, with square Copy BibTeX and Download BibTeX actions. The text remains selectable and the download remains a native link without JavaScript. Copy reports success only after the clipboard write succeeds; failure tells the reader to select the text manually. Resource labels describe actual destinations such as PDF, code, data, preprint, or publication record, and inactive resources do not render. These actions preserve native navigation.
+
+Production analytics records successful citation copies and resource clicks using catalog paper identifiers and resource types. It does not collect search text or clipboard contents. This measurement adds no visible interface state or navigation delay; implementation details belong to the measurement documentation.
 
 ### Research topic browser
 
@@ -277,6 +344,8 @@ The lime toolbar groups page controls and zoom above a locally scrollable docume
 - **Do** preserve visible focus, real destination links, reduced motion, and readable fallback content.
 - **Do** keep the supplied portrait authentic and distinguish factual records from visual decoration.
 - **Do** use factual academic labels and describe the research methods and subjects directly.
+- **Do** retain original figure colors, complete plotted panels, uncertainty, attribution, and full-size links.
+- **Do** distinguish source-attributed abstracts from summaries and keep paper citations visible and usable without JavaScript.
 
 ### Don't:
 
@@ -285,3 +354,4 @@ The lime toolbar groups page controls and zoom above a locally scrollable docume
 - **Don't** apply the homepage display scale to publication titles or CV records.
 - **Don't** describe the provisional visual language, inferred audience, or decision mock as user-approved preferences.
 - **Don't** replace objective research descriptions with corporate slogans or promotional claims.
+- **Don't** recolor scientific data to match the interface or crop away axes, legends, or error bars.

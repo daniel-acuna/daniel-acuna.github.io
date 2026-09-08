@@ -1,0 +1,101 @@
+{
+  "checked_on": "2026-09-08",
+  "property": "acuna.io - GA4",
+  "property_id": "391666390",
+  "measurement_id": "G-2SWWB5NCBV",
+  "enhanced_measurement_enabled": [
+    "page_view",
+    "outbound click",
+    "file_download"
+  ],
+  "custom_dimensions": [
+    {
+      "name": "Paper ID",
+      "scope": "Event",
+      "parameter": "paper_id"
+    },
+    {
+      "name": "Resource type",
+      "scope": "Event",
+      "parameter": "resource_type"
+    }
+  ],
+  "ga4_window": [
+    "2026-08-11",
+    "2026-09-07"
+  ],
+  "unfiltered": {
+    "views": 309,
+    "active_users": 234,
+    "events": 958
+  },
+  "suspicious_source": {
+    "session_source_medium": "trafficheap.cc / referral",
+    "views": 108,
+    "active_users": 99,
+    "events": 351,
+    "title_breakdown": {
+      "trafficheap.cc": 99,
+      "About | Daniel Acuña": 9
+    },
+    "reported_hostname_for_suspicious_title": "acuna.io"
+  },
+  "report_exclusion": {
+    "dimension": "Session source / medium",
+    "match": "does not exactly match",
+    "value": "trafficheap.cc / referral",
+    "filtered_views": 201,
+    "filtered_active_users": 135,
+    "filtered_events": 607
+  },
+  "search_console": {
+    "property": "sc-domain:acuna.io",
+    "window": [
+      "2026-06-07",
+      "2026-09-06"
+    ],
+    "clicks": 33,
+    "impressions_display": "3.34K",
+    "ctr_display": "1%",
+    "average_position": 12.2,
+    "query_examples": [
+      {
+        "query": "daniel acuña",
+        "clicks": 2,
+        "impressions": 64
+      },
+      {
+        "query": "daniel acuna",
+        "clicks": 1,
+        "impressions": 81
+      },
+      {
+        "query": "daniel acuna cu boulder",
+        "clicks": 0,
+        "impressions": 53
+      },
+      {
+        "query": "claim extraction in biomedical publications using deep discourse model and transfer learning",
+        "clicks": 0,
+        "impressions": 28
+      }
+    ],
+    "pages": [
+      {
+        "url": "https://acuna.io/",
+        "clicks": 28,
+        "impressions": 1703
+      },
+      {
+        "url": "https://acuna.io/teaching/",
+        "clicks": 2,
+        "impressions": 177
+      },
+      {
+        "url": "https://acuna.io/assets/pdf/daniel_acuna_CV.pdf",
+        "clicks": 0,
+        "impressions": 857
+      }
+    ]
+  }
+}

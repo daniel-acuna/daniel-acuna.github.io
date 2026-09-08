@@ -1,0 +1,5 @@
+{% assign resource_paper = include.pub %}
+{% for resource in resource_paper.resources %}{% unless resource.active == false %}
+  {% case resource.type %}{% when 'pdf' %}{% assign resource_label = 'Read PDF' %}{% when 'code' %}{% assign resource_label = 'Code' %}{% when 'dataset' %}{% assign resource_label = 'Data' %}{% when 'demo' %}{% assign resource_label = 'Demo' %}{% when 'preprint' %}{% assign resource_label = 'Preprint' %}{% else %}{% assign resource_label = resource.type | capitalize %}{% endcase %}
+  <a href="{{ resource.url | escape }}" data-research-resource="{{ resource.type | escape }}" data-paper-id="{{ resource_paper.id | escape }}">{{ resource_label }} {% include academic/icon.html name='external' %}</a>
+{% endunless %}{% endfor %}

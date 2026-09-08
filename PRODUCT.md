@@ -12,7 +12,7 @@ Inferred from the existing site and the requested CV/publication update: researc
 
 ## Product Purpose
 
-Daniel Acuña’s personal academic home. Explain his research, make his publications discoverable, and offer a complete locally maintained CV as an accessible page and a downloadable PDF.
+Daniel Acuña’s personal academic home. Explain his research, make publications and their resources discoverable, provide local study pages with usable citations, and offer a complete locally maintained CV as an accessible page and a downloadable PDF.
 
 ## Positioning
 
@@ -20,11 +20,15 @@ Daniel is an Associate Professor of Computer Science at CU Boulder and leads the
 
 ## Operating Context
 
-Visitors read research descriptions and publication records, follow primary sources, find teaching and funding information, download a CV, or contact Daniel and his lab.
+Visitors read research descriptions and publication records, inspect original figures and source-attributed abstracts, follow paper resources, copy or download citations, find teaching and funding information, download a CV, or contact Daniel and his lab.
 
 ## Capabilities and Constraints
 
-Existing Jekyll/GitHub Pages site at acuna.io. Preserve public routes and useful archival content. Run locally. Keep CV source, publication metadata, and PDF in the repository. The user explicitly requests a complete visual replacement. No deployment has been requested explicitly; the working site must be reviewable locally. Preserve the user’s existing Gemfile change adding webrick.
+Existing Jekyll/GitHub Pages site at acuna.io. Preserve public routes and useful archival content. Run locally. Keep CV source, publication metadata, and PDF in the repository. The user authorized the complete visual replacement and subsequently explicitly authorized pushing the repository to GitHub and rebuilding the site; that deployment authorization persists for the current work. Keep the working site reviewable locally. Preserve the user’s existing Gemfile change adding webrick.
+
+The shipped research extension includes 72 local paper pages, direct links to available paper resources, copyable/downloadable per-paper BibTeX, 14 original abstracts with source/license attribution, and three selected studies with original figure panels. Elsewhere, distinguish summaries from abstracts and link the source or explain the unavailable online text. Production-only analytics records successful citation copies and resource clicks using paper/resource identifiers, excluding search and clipboard contents.
+
+The user rejected new repository examples, a website-level CITATION.cff, and research-notes, promotion, or RSS additions for this work. Existing paper-resource links and useful archival content remain within scope.
 
 ## Brand Commitments
 
@@ -40,4 +44,6 @@ Existing _pages, _posts, assets/images/profile_pic.png, Google Docs CV dated Feb
 - Maintain one local publication dataset for the archive and both CV formats.
 - Make reading and navigation work without JavaScript.
 - Distinguish journal articles, proceedings, and preprints explicitly.
+- Preserve original scientific figures and their source/license/correction attribution; keep uncertainty attached to findings.
+- Distinguish reproduced original abstracts from local summaries, and keep citations accessible without JavaScript.
 - Carry one visual language across the entire site.

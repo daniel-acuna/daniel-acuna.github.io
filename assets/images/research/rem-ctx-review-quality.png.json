@@ -1,0 +1,39 @@
+{
+  "prompt": "SOURCED SCIENTIFIC FIGURE. No generation prompt: this is an original figure, not AI-created artwork.\nTaechoyotin and Acuna (2026), Figure 3B. CC BY 4.0. Cropped from the original figure.\nSource: https://arxiv.org/abs/2604.00248v1\nPDF: https://arxiv.org/pdf/2604.00248\nPage: 6; Figure: 3B\nLicense: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/\nProcessing: Direct rendering of PDF page 6 crop [346, 77, 532, 294] points using PyMuPDF. Includes original B panel letter, complete axes, labels, bars, and error bars. No redrawing or recoloring.\nSource PDF SHA-256: 469198100ff0a4cd025a594c369965221a784680fe1fe27a567905c05dce16e7",
+  "source": {
+    "publication_id": "taechoyotin2026remctx",
+    "path": "assets/images/research/rem-ctx-review-quality.png",
+    "alt": "Original REM-CTX bar chart: REM-CTX has the highest total aspect-coverage score among the displayed review-generation systems.",
+    "caption": "Total aspect coverage, the paper’s composite review-quality metric. Original Figure 3B; TRC includes the model’s thinking traces in the evaluation.",
+    "credit": "Taechoyotin and Acuna (2026), Figure 3B. CC BY 4.0. Cropped from the original figure.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_verified_at": "https://arxiv.org/html/2604.00248v1",
+    "source_url": "https://arxiv.org/abs/2604.00248v1",
+    "source_pdf_url": "https://arxiv.org/pdf/2604.00248",
+    "source_local": "tmp/research-assets/rem-ctx.pdf",
+    "source_page": 6,
+    "figure": "3B",
+    "extraction": "Direct rendering of PDF page 6 crop [346, 77, 532, 294] points using PyMuPDF. Includes original B panel letter, complete axes, labels, bars, and error bars. No redrawing or recoloring.",
+    "findings": [
+      {
+        "text": "REM-CTX achieved the highest composite review-quality score among six baselines on 234 manuscripts across three scientific domains.",
+        "source_url": "https://arxiv.org/html/2604.00248v1",
+        "source_location": "Sections 4 and 5.1; Figure 3B"
+      },
+      {
+        "text": "The evaluation measures aspect coverage and contextual correspondence, with trade-offs between criticism and correspondence during training.",
+        "source_url": "https://arxiv.org/html/2604.00248v1",
+        "source_location": "Section 3.1 and Results: trade-off between aspect coverage and correspondence scores"
+      }
+    ],
+    "reading_note": "The 3B crop is legible at 340px. Caption must define total aspect coverage and TRC; the figure is not evidence that automated reviews outperform human reviewers.",
+    "width": 1201,
+    "height": 1401,
+    "bytes": 165352,
+    "source_sha256": "469198100ff0a4cd025a594c369965221a784680fe1fe27a567905c05dce16e7",
+    "visually_inspected": true,
+    "media": "Original scientific figure extracted from source PDF; not AI generated"
+  },
+  "generated": false
+}

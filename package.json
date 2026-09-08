@@ -2,7 +2,7 @@
   "name": "daniel-acuna-website",
   "private": true,
   "version": "4.24.0",
-  "description": "Daniel Acuña’s academic website and locally maintained CV",
+  "description": "Daniel Acu\u00f1a\u2019s academic website and locally maintained CV",
   "repository": {
     "type": "git",
     "url": "https://github.com/daniel-acuna/daniel-acuna.github.io.git"
@@ -12,7 +12,7 @@
     "academic",
     "science-of-science"
   ],
-  "author": "Daniel Acuña",
+  "author": "Daniel Acu\u00f1a",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/daniel-acuna/daniel-acuna.github.io/issues"
@@ -26,8 +26,10 @@
   },
   "scripts": {
     "dev": "bash scripts/dev.sh",
-    "build": "npm run build:cv && JEKYLL_ENV=production BUNDLE_PATH=vendor/bundle bundle exec jekyll build",
+    "build": "npm run build:papers && npm run build:cv && JEKYLL_ENV=production BUNDLE_PATH=vendor/bundle bundle exec jekyll build",
+    "build:papers": ".venv/bin/python scripts/build_paper_pages.py",
     "build:cv": ".venv/bin/python scripts/build_bibliography.py && .venv/bin/python scripts/build_cv.py",
-    "check:site": ".venv/bin/python scripts/check_site.py"
+    "check:site": ".venv/bin/python scripts/check_site.py",
+    "check:papers": ".venv/bin/python scripts/check_papers.py"
   }
 }

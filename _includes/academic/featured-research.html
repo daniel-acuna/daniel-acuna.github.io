@@ -1,0 +1,9 @@
+<section class="featured-research wrap" aria-labelledby="featured-research-title">
+  <div class="section-heading"><h2 id="featured-research-title">Selected research.</h2><a class="text-link" href="{{ '/publications/' | relative_url }}">All publications {% include academic/icon.html name='arrow' %}</a></div>
+  {% for feature in site.data.featured_research %}{% assign pub = site.data.publications | where: 'id', feature.paper_id | first %}
+  <article class="research-contribution" data-paper-id="{{ pub.id | escape }}">
+    <div class="contribution-text"><h3><a href="{{ '/publications/' | append: pub.slug | append: '/' | relative_url }}">{{ feature.title | escape }}</a></h3><p class="contribution-venue">{{ pub.venue | escape }} · {{ pub.year }}{% if pub.format == 'preprint' %} · Preprint{% endif %}</p><p class="contribution-question">{{ feature.question | escape }}</p><p>{{ feature.finding | escape }}</p><div class="pub-resource-links"><a href="{{ '/publications/' | append: pub.slug | append: '/' | relative_url }}">Read the study {% include academic/icon.html name='arrow' %}</a>{% include academic/paper-resources.html pub=pub %}<a href="{{ '/publications/' | append: pub.slug | append: '/' | relative_url }}#cite">Cite</a></div></div>
+    {% include academic/research-figure.html feature=feature %}
+  </article>
+  {% endfor %}
+</section>

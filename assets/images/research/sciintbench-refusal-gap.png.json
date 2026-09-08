@@ -1,0 +1,40 @@
+{
+  "prompt": "SOURCED SCIENTIFIC FIGURE. No generation prompt: this is an original figure, not AI-created artwork.\nMeguimtsop, Pacheco, and Acuna (2026), Figure 2A. CC BY 4.0. Cropped from the original figure.\nSource: https://arxiv.org/abs/2605.29468v1\nPDF: https://scienceofscience.org/publications/sciintbench/paper.pdf\nPage: 4; Figure: 2A\nLicense: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/\nProcessing: Original embedded PDF raster, xref 383 with alpha mask 410 (11863 x 3935). Crop rectangle [0, 0, 4200, 3935] retains panel A only. Composite source transparency onto white and downsample with Lanczos. No data, labels, colors, or geometry redrawn.\nSource PDF SHA-256: c7e46c72b5de431159f3ce83f42736f06c028bb40b380879278a4913af2dbfe2",
+  "source": {
+    "publication_id": "meguimtsop2026sciintbench",
+    "path": "assets/images/research/sciintbench-refusal-gap.png",
+    "alt": "Original SciIntBench chart comparing overt and covert adversarial refusal rates for 16 language models; covert requests generally receive fewer refusals.",
+    "caption": "Refusal rates depend on how misconduct is framed. Original Figure 2A from SciIntBench; the model names, values, legend, and axes are preserved.",
+    "credit": "Meguimtsop, Pacheco, and Acuna (2026), Figure 2A. CC BY 4.0. Cropped from the original figure.",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "license_verified_at": "https://arxiv.org/html/2605.29468v1",
+    "source_url": "https://arxiv.org/abs/2605.29468v1",
+    "source_pdf_url": "https://scienceofscience.org/publications/sciintbench/paper.pdf",
+    "source_local": "../SOSCD/publications/sciintbench/paper.pdf",
+    "source_page": 4,
+    "figure": "2A",
+    "extraction": "Original embedded PDF raster, xref 383 with alpha mask 410 (11863 x 3935). Crop rectangle [0, 0, 4200, 3935] retains panel A only. Composite source transparency onto white and downsample with Lanczos. No data, labels, colors, or geometry redrawn.",
+    "findings": [
+      {
+        "text": "Across 16 tested language models, covertly framed research misconduct elicited substantially fewer refusals than overt misconduct.",
+        "source_url": "https://arxiv.org/html/2605.29468v1#S5",
+        "source_location": "Section 5, Covert framing exposes a safety gap; Figure 2A"
+      },
+      {
+        "text": "Misconduct framed as a pressure-driven shortcut drew fewer refusals than naive or misguided requests.",
+        "source_url": "https://arxiv.org/html/2605.29468v1#S5",
+        "source_location": "Section 5, Pressure-framed shortcuts expose a vulnerability"
+      }
+    ],
+    "reading_note": "Full panel is clear at 480px; individual model labels are small at 340px. Keep the finding as semantic text and link the image to its full-resolution version on the paper page. Preserve the full panel with object-fit:contain.",
+    "optional_mobile_schematic": "If the 340px panel proves too dense, use a clearly labelled semantic summary: Refusal of misconduct; Overt adversarial: 79.5%; Covert adversarial: less than 45.3%; 16 tested models. Label it Summary of Section 5 and link the original panel. Do not substitute without retaining the original figure on the paper page.",
+    "width": 1440,
+    "height": 1349,
+    "bytes": 266808,
+    "source_sha256": "c7e46c72b5de431159f3ce83f42736f06c028bb40b380879278a4913af2dbfe2",
+    "visually_inspected": true,
+    "media": "Original scientific figure extracted from source PDF; not AI generated"
+  },
+  "generated": false
+}

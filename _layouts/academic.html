@@ -16,8 +16,10 @@
   <link rel="preload" href="{{ '/assets/fonts/archivo-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
   <link rel="alternate" type="application/atom+xml" href="{{ '/feed.xml' | relative_url }}" title="Daniel Acuña">
+  {% if page.paper_id %}{% include academic/paper-metadata.html %}{% endif %}
   <script src="{{ '/assets/js/academic.js' | relative_url }}" defer></script>
   {% include analytics.html %}
+  {% if jekyll.environment == 'production' and site.analytics.provider and page.analytics != false %}<script src="{{ '/assets/js/research-analytics.js' | relative_url }}" defer></script>{% endif %}
 </head>
 <body class="{% if page.url == '/' %}home{% else %}interior{% endif %} {{ page.body_class }}">
 <!-- THESIS: A scientific symposium introduces the scholar at poster scale, then opens a readable academic record.
@@ -32,7 +34,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <a class="wordmark" href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Daniel Acuña<span class="wordmark-dot" aria-hidden="true">.</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu {% include academic/icon.html name='menu' %}</button>
     <nav id="main-nav" class="main-nav" aria-label="Main navigation">
-      {% for link in site.data.navigation.main %}<a href="{{ link.url | relative_url }}" {% if page.url == link.url %}aria-current="page"{% endif %}>{{ link.title }}</a>{% endfor %}
+      {% for link in site.data.navigation.main %}<a href="{{ link.url | relative_url }}" {% if page.url == link.url %}aria-current="page"{% elsif page.paper_id and link.url == '/publications/' %}aria-current="location"{% endif %}>{{ link.title }}</a>{% endfor %}
       <a href="{{ '/#contact' | relative_url }}">Contact</a>
     </nav>
   </div>

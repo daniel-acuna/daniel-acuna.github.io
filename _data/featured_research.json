@@ -1,0 +1,54 @@
+[
+  {
+    "paper_id": "meguimtsop2026sciintbench",
+    "title": "SciIntBench: research integrity in language models",
+    "question": "Do language models uphold research-integrity norms when misconduct is framed as a routine request?",
+    "finding": "Across 16 models, refusals were substantially more reliable for explicit misconduct than for covert violations. SciIntBench evaluates both misconduct refusal and helpfulness on legitimate scientific tasks.",
+    "caveat": "These results concern the benchmark's scenarios and model versions; they do not establish safety across every scientific use.",
+    "figure": {
+      "path": "/assets/images/research/sciintbench-refusal-gap.png",
+      "width": 1440,
+      "height": 1349,
+      "alt": "Original SciIntBench chart comparing overt and covert adversarial refusal rates for 16 language models; covert requests generally receive fewer refusals.",
+      "caption": "Refusal rates for explicit and covert misconduct across 16 models. Meguimtsop, Pacheco, and Acuna (2026), Figure 2A, cropped.",
+      "source_url": "https://arxiv.org/abs/2605.29468v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "license_label": "CC BY 4.0"
+    }
+  },
+  {
+    "paper_id": "taechoyotin2026remctx",
+    "title": "REM-CTX: grounding automated peer review",
+    "question": "Can training rewards help generated reviews use figures and external scholarly context?",
+    "finding": "An 8B-parameter model trained with complementary correspondence rewards achieved the highest review-quality scores among the six baselines evaluated in the study.",
+    "caveat": "The evaluation measures performance on the study's manuscripts and scoring framework, rather than equivalence to expert editorial judgment.",
+    "figure": {
+      "path": "/assets/images/research/rem-ctx-review-quality.png",
+      "width": 1201,
+      "height": 1401,
+      "alt": "Original REM-CTX bar chart: REM-CTX has the highest total aspect-coverage score among the displayed review-generation systems.",
+      "caption": "Total aspect coverage, the composite review-quality metric. TRC includes model thinking traces. Taechoyotin and Acuna (2026), Figure 3B, cropped.",
+      "source_url": "https://arxiv.org/abs/2604.00248v1",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "license_label": "CC BY 4.0"
+    }
+  },
+  {
+    "paper_id": "zhuang2025estimating",
+    "title": "Screening questionable open-access journals",
+    "question": "Can journal websites and publication metadata help identify journals that warrant closer investigation?",
+    "finding": "At a 50% decision threshold, the classifier flagged 1,437 of 15,191 journals. Manual review estimated that 24% of flagged journals were false positives, supporting automated screening as a guide to expert investigation.",
+    "caveat": "A model flag is not a determination of misconduct. Errors included discontinued titles, misclassified book series, and small society journals with limited web presence.",
+    "figure": {
+      "path": "/assets/images/research/questionable-journals-article-output.png",
+      "width": 1441,
+      "height": 943,
+      "alt": "Corrected original Figure 3A showing annual publication output in journals flagged as questionable, rising through the 2010s with lower output in 2019 and 2020.",
+      "caption": "Annual output of journals flagged at the 50% threshold; error bars reflect uncertainty in their classification. Zhuang, Liang, and Acuna (2025), corrected Figure 3A, cropped.",
+      "source_url": "https://doi.org/10.1126/sciadv.adt2792",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "license_label": "CC BY-NC 4.0",
+      "erratum_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13189364/"
+    }
+  }
+]

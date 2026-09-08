@@ -1,0 +1,125 @@
+{
+  "date": "2026-09-08",
+  "purpose": "Original scientific figures for selected research and paper detail pages",
+  "assets": [
+    {
+      "publication_id": "meguimtsop2026sciintbench",
+      "path": "assets/images/research/sciintbench-refusal-gap.png",
+      "alt": "Original SciIntBench chart comparing overt and covert adversarial refusal rates for 16 language models; covert requests generally receive fewer refusals.",
+      "caption": "Refusal rates depend on how misconduct is framed. Original Figure 2A from SciIntBench; the model names, values, legend, and axes are preserved.",
+      "credit": "Meguimtsop, Pacheco, and Acuna (2026), Figure 2A. CC BY 4.0. Cropped from the original figure.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_verified_at": "https://arxiv.org/html/2605.29468v1",
+      "source_url": "https://arxiv.org/abs/2605.29468v1",
+      "source_pdf_url": "https://scienceofscience.org/publications/sciintbench/paper.pdf",
+      "source_local": "../SOSCD/publications/sciintbench/paper.pdf",
+      "source_page": 4,
+      "figure": "2A",
+      "extraction": "Original embedded PDF raster, xref 383 with alpha mask 410 (11863 x 3935). Crop rectangle [0, 0, 4200, 3935] retains panel A only. Composite source transparency onto white and downsample with Lanczos. No data, labels, colors, or geometry redrawn.",
+      "findings": [
+        {
+          "text": "Across 16 tested language models, covertly framed research misconduct elicited substantially fewer refusals than overt misconduct.",
+          "source_url": "https://arxiv.org/html/2605.29468v1#S5",
+          "source_location": "Section 5, Covert framing exposes a safety gap; Figure 2A"
+        },
+        {
+          "text": "Misconduct framed as a pressure-driven shortcut drew fewer refusals than naive or misguided requests.",
+          "source_url": "https://arxiv.org/html/2605.29468v1#S5",
+          "source_location": "Section 5, Pressure-framed shortcuts expose a vulnerability"
+        }
+      ],
+      "reading_note": "Full panel is clear at 480px; individual model labels are small at 340px. Keep the finding as semantic text and link the image to its full-resolution version on the paper page. Preserve the full panel with object-fit:contain.",
+      "optional_mobile_schematic": "If the 340px panel proves too dense, use a clearly labelled semantic summary: Refusal of misconduct; Overt adversarial: 79.5%; Covert adversarial: less than 45.3%; 16 tested models. Label it Summary of Section 5 and link the original panel. Do not substitute without retaining the original figure on the paper page.",
+      "width": 1440,
+      "height": 1349,
+      "bytes": 266808,
+      "source_sha256": "c7e46c72b5de431159f3ce83f42736f06c028bb40b380879278a4913af2dbfe2",
+      "visually_inspected": true,
+      "media": "Original scientific figure extracted from source PDF; not AI generated",
+      "provenance_embedded_and_verified": true,
+      "sidecar": "assets/images/research/sciintbench-refusal-gap.png.json"
+    },
+    {
+      "publication_id": "taechoyotin2026remctx",
+      "path": "assets/images/research/rem-ctx-review-quality.png",
+      "alt": "Original REM-CTX bar chart: REM-CTX has the highest total aspect-coverage score among the displayed review-generation systems.",
+      "caption": "Total aspect coverage, the paper’s composite review-quality metric. Original Figure 3B; TRC includes the model’s thinking traces in the evaluation.",
+      "credit": "Taechoyotin and Acuna (2026), Figure 3B. CC BY 4.0. Cropped from the original figure.",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_verified_at": "https://arxiv.org/html/2604.00248v1",
+      "source_url": "https://arxiv.org/abs/2604.00248v1",
+      "source_pdf_url": "https://arxiv.org/pdf/2604.00248",
+      "source_local": "tmp/research-assets/rem-ctx.pdf",
+      "source_page": 6,
+      "figure": "3B",
+      "extraction": "Direct rendering of PDF page 6 crop [346, 77, 532, 294] points using PyMuPDF. Includes original B panel letter, complete axes, labels, bars, and error bars. No redrawing or recoloring.",
+      "findings": [
+        {
+          "text": "REM-CTX achieved the highest composite review-quality score among six baselines on 234 manuscripts across three scientific domains.",
+          "source_url": "https://arxiv.org/html/2604.00248v1",
+          "source_location": "Sections 4 and 5.1; Figure 3B"
+        },
+        {
+          "text": "The evaluation measures aspect coverage and contextual correspondence, with trade-offs between criticism and correspondence during training.",
+          "source_url": "https://arxiv.org/html/2604.00248v1",
+          "source_location": "Section 3.1 and Results: trade-off between aspect coverage and correspondence scores"
+        }
+      ],
+      "reading_note": "The 3B crop is legible at 340px. Caption must define total aspect coverage and TRC; the figure is not evidence that automated reviews outperform human reviewers.",
+      "width": 1201,
+      "height": 1401,
+      "bytes": 165352,
+      "source_sha256": "469198100ff0a4cd025a594c369965221a784680fe1fe27a567905c05dce16e7",
+      "visually_inspected": true,
+      "media": "Original scientific figure extracted from source PDF; not AI generated",
+      "provenance_embedded_and_verified": true,
+      "sidecar": "assets/images/research/rem-ctx-review-quality.png.json"
+    },
+    {
+      "publication_id": "zhuang2025estimating",
+      "path": "assets/images/research/questionable-journals-article-output.png",
+      "alt": "Corrected original Figure 3A showing annual publication output in journals flagged as questionable, rising through the 2010s with lower output in 2019 and 2020.",
+      "caption": "Annual output of journals flagged at the 50% threshold. Error bars reflect uncertainty in how many flagged journals are truly questionable. Corrected Figure 3A.",
+      "credit": "Zhuang, Liang, and Acuna (2025), corrected Figure 3A, Science Advances. CC BY-NC 4.0. Cropped from the original figure.",
+      "license": "CC BY-NC 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "license_verified_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12383260/fullTextXML",
+      "source_url": "https://doi.org/10.1126/sciadv.adt2792",
+      "source_pdf_url": "https://europepmc.org/articles/PMC12383260?pdf=render",
+      "source_local": "tmp/research-assets/questionable-journals.pdf",
+      "source_page": 8,
+      "figure": "3A (corrected)",
+      "extraction": "Direct rendering of original PDF vector panel, page 8 crop [156, 397, 347, 522] points. Source includes the published erratum on its final page. Axes, bars, error bars, colors, and original spelling retained; no chart reconstructed.",
+      "erratum": {
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13189364/",
+        "source_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13189364/fullTextXML",
+        "note": "Original Figure 3 A/B graph contents were swapped. Corrected PDF and online figure restore publication output to A and citation counts to B; conclusions unchanged."
+      },
+      "findings": [
+        {
+          "text": "At a 50% threshold, the classifier flagged 1,437 of 15,191 journals; manual review estimated that 24% of flagged journals were false positives.",
+          "source_url": "https://doi.org/10.1126/sciadv.adt2792",
+          "source_location": "Page 8: Prediction error analysis and Manual review of sample predictions"
+        },
+        {
+          "text": "Automated screening can narrow expert review, but a flag is not a definitive judgment that a journal is questionable.",
+          "source_url": "https://doi.org/10.1126/sciadv.adt2792",
+          "source_location": "Abstract and Discussion: AI triage paired with expert review"
+        }
+      ],
+      "reading_note": "Legible at 340px. Keep uncertainty and the term flagged in accompanying copy; retain original colors and do not crop out axes or error bars.",
+      "width": 1441,
+      "height": 943,
+      "bytes": 62080,
+      "source_sha256": "f3450c0f4b85db53f69220d27fee6b89da0326b7b2346071e941d4d966734659",
+      "visually_inspected": true,
+      "media": "Original scientific figure extracted from source PDF; not AI generated",
+      "provenance_embedded_and_verified": true,
+      "sidecar": "assets/images/research/questionable-journals-article-output.png.json"
+    }
+  ],
+  "integration": "Use the PNGs uncropped on white backgrounds, with captions and linked attribution/CC license. Homepage copy remains semantic. Do not recolor scientific data to match the site palette.",
+  "scope": "Only shipping figure assets, provenance sidecars, temporary source/extraction files, and this manifest were written. Parent SOSCD repository remained read-only; no site code or publication data edited."
+}

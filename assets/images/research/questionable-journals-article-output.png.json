@@ -1,0 +1,44 @@
+{
+  "prompt": "SOURCED SCIENTIFIC FIGURE. No generation prompt: this is an original figure, not AI-created artwork.\nZhuang, Liang, and Acuna (2025), corrected Figure 3A, Science Advances. CC BY-NC 4.0. Cropped from the original figure.\nSource: https://doi.org/10.1126/sciadv.adt2792\nPDF: https://europepmc.org/articles/PMC12383260?pdf=render\nPage: 8; Figure: 3A (corrected)\nLicense: CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/\nProcessing: Direct rendering of original PDF vector panel, page 8 crop [156, 397, 347, 522] points. Source includes the published erratum on its final page. Axes, bars, error bars, colors, and original spelling retained; no chart reconstructed.\nSource PDF SHA-256: f3450c0f4b85db53f69220d27fee6b89da0326b7b2346071e941d4d966734659",
+  "source": {
+    "publication_id": "zhuang2025estimating",
+    "path": "assets/images/research/questionable-journals-article-output.png",
+    "alt": "Corrected original Figure 3A showing annual publication output in journals flagged as questionable, rising through the 2010s with lower output in 2019 and 2020.",
+    "caption": "Annual output of journals flagged at the 50% threshold. Error bars reflect uncertainty in how many flagged journals are truly questionable. Corrected Figure 3A.",
+    "credit": "Zhuang, Liang, and Acuna (2025), corrected Figure 3A, Science Advances. CC BY-NC 4.0. Cropped from the original figure.",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "license_verified_at": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12383260/fullTextXML",
+    "source_url": "https://doi.org/10.1126/sciadv.adt2792",
+    "source_pdf_url": "https://europepmc.org/articles/PMC12383260?pdf=render",
+    "source_local": "tmp/research-assets/questionable-journals.pdf",
+    "source_page": 8,
+    "figure": "3A (corrected)",
+    "extraction": "Direct rendering of original PDF vector panel, page 8 crop [156, 397, 347, 522] points. Source includes the published erratum on its final page. Axes, bars, error bars, colors, and original spelling retained; no chart reconstructed.",
+    "erratum": {
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13189364/",
+      "source_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13189364/fullTextXML",
+      "note": "Original Figure 3 A/B graph contents were swapped. Corrected PDF and online figure restore publication output to A and citation counts to B; conclusions unchanged."
+    },
+    "findings": [
+      {
+        "text": "At a 50% threshold, the classifier flagged 1,437 of 15,191 journals; manual review estimated that 24% of flagged journals were false positives.",
+        "source_url": "https://doi.org/10.1126/sciadv.adt2792",
+        "source_location": "Page 8: Prediction error analysis and Manual review of sample predictions"
+      },
+      {
+        "text": "Automated screening can narrow expert review, but a flag is not a definitive judgment that a journal is questionable.",
+        "source_url": "https://doi.org/10.1126/sciadv.adt2792",
+        "source_location": "Abstract and Discussion: AI triage paired with expert review"
+      }
+    ],
+    "reading_note": "Legible at 340px. Keep uncertainty and the term flagged in accompanying copy; retain original colors and do not crop out axes or error bars.",
+    "width": 1441,
+    "height": 943,
+    "bytes": 62080,
+    "source_sha256": "f3450c0f4b85db53f69220d27fee6b89da0326b7b2346071e941d4d966734659",
+    "visually_inspected": true,
+    "media": "Original scientific figure extracted from source PDF; not AI generated"
+  },
+  "generated": false
+}

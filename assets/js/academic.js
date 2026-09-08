@@ -49,7 +49,11 @@
   }
   document.querySelectorAll('[data-copy-citation]').forEach(button => button.addEventListener('click', async () => {
     const citation = button.closest('.citation'); const status = citation.querySelector('.copy-status');
-    try { await navigator.clipboard.writeText(citation.querySelector('pre').textContent); status.textContent = 'Citation copied.'; }
+    try {
+      await navigator.clipboard.writeText(citation.querySelector('pre').textContent);
+      status.textContent = 'Citation copied.';
+      document.dispatchEvent(new CustomEvent('citation-copied', { detail: { paperId: button.dataset.paperId } }));
+    }
     catch { status.textContent = 'Copy unavailable. Select the citation text to copy it.'; }
   }));
   const siteSearch = document.querySelector('[data-site-search]');
