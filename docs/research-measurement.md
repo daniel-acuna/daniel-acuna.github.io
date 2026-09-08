@@ -15,7 +15,7 @@ The production site additionally sends:
 | `citation_copy` | Clipboard write succeeds | `paper_id` |
 | `paper_resource_click` | A catalog resource link is clicked | `paper_id`, `resource_type` |
 
-Both parameters are registered as **event-scoped custom dimensions**, named **Paper ID** and **Resource type**. Paper IDs are stable catalog IDs, independent of titles or URLs. Resource types include `pdf`, `code`, `dataset`, `demo`, `preprint`, `publication`, `lab`, and `bibtex`.
+Both parameters are registered as **event-scoped custom dimensions**, named **Paper ID** and **Resource type**. Paper IDs are stable catalog IDs, independent of titles or URLs. Resource types include `pdf`, `code`, `dataset`, `demo`, `preprint`, `publication`, `lab`, `bibtex`, and `media`. HTML news links attached to a paper use `media`; general interviews without a paper association use the existing outbound-click measurement.
 
 Downloads and outbound events measure intent to retrieve a resource. They do not establish that a file finished downloading or that the visitor later cited the work. A citation copy is also an engagement proxy, not a scholarly citation. Automatic `file_download` and custom `paper_resource_click` can describe the same click; do not sum them as separate people or downloads.
 

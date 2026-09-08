@@ -7,6 +7,7 @@
     {% if pub.authors.size > 10 %}<details class="all-authors"><summary>All {{ pub.authors.size }} authors</summary><p>{{ pub.authors_text | escape }}</p></details>{% endif %}
     <p class="pub-venue">{{ pub.citation_venue | escape }}</p>
     {% if include.featured and pub.summary %}<p class="pub-summary">{{ pub.summary | escape }}</p>{% endif %}
+    {% include academic/media-links.html pub=pub %}
     <div class="pub-resource-links">{% include academic/paper-resources.html pub=pub %}<a href="{{ '/publications/' | append: pub.slug | append: '/' | relative_url }}#cite">Cite</a></div>
     <div class="pub-links">{% for topic in pub.topics %}<a class="topic-link" href="{{ '/publications/' | relative_url }}?topic={{ topic }}">{{ site.data.research_topics[topic].label }}</a>{% endfor %}<details class="citation"><summary>BibTeX</summary><div><pre>{{ pub.bibtex | escape }}</pre><button type="button" data-copy-citation data-paper-id="{{ pub.id | escape }}">Copy citation</button><span class="copy-status" role="status"></span></div></details></div>
   </div>

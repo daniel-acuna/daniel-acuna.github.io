@@ -3,9 +3,12 @@
 from pathlib import Path
 import json
 import os
+import re
+import subprocess
 from playwright.sync_api import sync_playwright
 ROOT=Path(__file__).resolve().parents[1]
 BASE=os.environ.get('SITE_CHECK_URL','http://127.0.0.1:4000')
+PDF_PAGES=int(re.search(r'^Pages:\s+(\d+)',subprocess.check_output(['pdfinfo',str(ROOT/'assets/pdf/daniel_acuna_CV.pdf')],text=True),re.M).group(1))
 SHOTS=ROOT/'.impeccable/review/continuous-cv'
 SHOTS.mkdir(parents=True,exist_ok=True)
 report={'checks':[], 'errors':[]}
@@ -23,7 +26,7 @@ with sync_playwright() as p:
     page.goto(BASE+'/cv/pdf/',wait_until='networkidle')
     page.wait_for_selector('[data-page-number="1"][data-rendered="true"]')
     count=int(page.locator('[data-page-total]').inner_text())
-    check(count==14,'The complete 14-page CV is loaded')
+    check(count==PDF_PAGES,f'The complete {PDF_PAGES}-page CV is loaded')
     check(page.locator('.pdf-page').count()==count,'Every page has a continuous position in the document')
     check(page.locator('[data-pdf-next],[data-pdf-previous],#pdf-page').count()==0,'No required pagination controls')
     check(page.locator('.pdf-paper[data-rendered="true"]').count()<count,'Offscreen canvases do not delay initial reading')

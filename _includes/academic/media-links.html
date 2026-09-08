@@ -1,0 +1,4 @@
+{%- assign media_coverage = site.data.media | where: 'paper_id', include.pub.id -%}
+{%- if media_coverage.size > 0 -%}
+<span class="media-links">Media: {% for entry in media_coverage %}{% assign same_outlet = media_coverage | where: 'outlet', entry.outlet %}<a href="{{ entry.url | escape }}" aria-label="{{ entry.outlet | escape }}: {{ entry.title | escape }}" data-research-resource="media" data-paper-id="{{ include.pub.id | escape }}">{{ entry.outlet | escape }}{% if same_outlet.size > 1 %} ({{ entry.year }}){% endif %}</a>{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}{% endfor %}</span>
+{%- endif -%}

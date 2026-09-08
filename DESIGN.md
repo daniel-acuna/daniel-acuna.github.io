@@ -335,6 +335,12 @@ The WebGL canvas is a decorative enhancement over the semantic image. The origin
 
 The lime toolbar shows the page count and zoom above continuously stacked PDF pages. Readers scroll the document without next/previous controls or a separate vertical scrolling panel. Nearby pages render on demand; page dimensions reserve space before rendering. The status line communicates loading and errors, and each page has a visible number. Fit-width zoom responds to resize and preserves the reading position. Rendered pages have selectable text layers. Existing page-number fragment links still open at the requested page. An iframe and direct file link preserve access when the enhanced reader cannot load; the text CV remains a separate route.
 
+The reader overlays the PDF's URI annotations with native, keyboard-focusable links. Link regions follow the page viewport at every zoom level, inherit the site's focus ring, and show a quiet green hover tint.
+
+### Media coverage
+
+Paper citations and selected homepage studies show compact, directly linked outlet names beneath the bibliographic details. Paper pages provide a header link to their media section, where full article titles appear below outlet/year metadata in a simple ruled list. The CV uses the same full list and compact links beside the relevant publications. University news, syndication, editorials, and non-English coverage are labeled in the full list. Papers without verified coverage show no empty section. The shared source is `_data/media.json`.
+
 ## Do's and Don'ts
 
 ### Do:

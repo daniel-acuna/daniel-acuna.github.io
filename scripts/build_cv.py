@@ -23,6 +23,7 @@ CV = json.loads((ROOT / '_data/cv.json').read_text())
 updated = datetime.fromisoformat(CV['updated'])
 UPDATE_DATE = f"{updated:%B} {updated.day}, {updated.year}"
 PUBS = json.loads((ROOT / '_data/publications.json').read_text())
+MEDIA = json.loads((ROOT / '_data/media.json').read_text())
 OUT = ROOT / 'assets/pdf/daniel_acuna_CV.pdf'
 GREEN = colors.HexColor('#064f46')
 MUTED = colors.HexColor('#51675c')
@@ -97,6 +98,15 @@ for pub in PUBS:
     body=f'{esc(authors)} ({pub["year"]}). <b>{title}</b>. <i>{esc(pub["citation_venue"])}</i>.'
     if pub.get('status'):body+=' <font color="#51675c">['+esc(pub['status'])+']</font>'
     if pub.get('doi'):body+='<br/><font size="7.3" color="#51675c">DOI: '+link('https://doi.org/'+pub['doi'],pub['doi'])+'</font>'
+    coverage = [entry for entry in MEDIA if entry.get('paper_id') == pub['id']]
+    if coverage:
+        outlets = [entry['outlet'] for entry in coverage]
+        links = []
+        for entry in coverage:
+            label = entry['outlet']
+            if outlets.count(label) > 1: label += f' ({entry["year"]})'
+            links.append('<u>'+link(entry['url'],label)+'</u>')
+        body += '<br/><font size="8">Media: '+' · '.join(links)+'</font>'
     parts=([paragraph(str(year),'subhead')] if new_year else []) + [paragraph(body,'citation')]
     story.append(KeepTogether(parts))
 heading('Keynotes and invited talks');items('talks')
@@ -110,7 +120,13 @@ for group in CV['mentoring']:
     # Short paragraphs make the long advising lists readable and allow clean pagination.
     details=re.split(r';\s*',group['detail'])
     for detail in details:story.append(paragraph(esc(detail),'body'))
-heading('Media');items('media')
+heading('Media')
+for entry in MEDIA:
+    body = f'<b>{esc(entry["outlet"])}</b> ({entry["year"]})'
+    if entry['kind'] != 'Reporting': body += ' · '+esc(entry['kind'])
+    if entry.get('language'): body += ' · '+esc(entry['language'])
+    body += '<br/><u>'+link(entry['url'],entry['title'])+'</u>'
+    story.append(paragraph(body,'entry'))
 heading('Software tools')
 for tool in CV['software']:
     title=link(tool['url'],tool['name']) if tool.get('url') else esc(tool['name'])

@@ -70,7 +70,7 @@ with sync_playwright() as p:
     check(events[-1] == ['event', 'paper_resource_click', {'paper_id': paper['id'], 'resource_type': 'bibtex'}], 'Resource click retains normal download behavior and identifies the paper')
     page.goto(BASE + '/publications/', wait_until='networkidle')
     check(page.locator('[data-publication]').count() == len(papers), 'All publications listed')
-    check(page.locator('a[data-research-resource]').count() == sum(r.get('active', True) for pub in papers for r in pub.get('resources', [])), 'Every active resource linked from the archive')
+    check(page.locator('.pub-resource-links a[data-research-resource]').count() == sum(r.get('active', True) for pub in papers for r in pub.get('resources', [])), 'Every active research resource linked from the archive')
     page.locator('#pub-search').fill('SciIntBench')
     check(page.locator('[data-publication]:visible').count() == 1, 'Archive search retained')
     results = context.request.get(BASE + '/search.json').json()

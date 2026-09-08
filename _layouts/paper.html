@@ -3,6 +3,7 @@ layout: academic
 ---
 {% assign pub = site.data.publications | where: 'id', page.paper_id | first %}
 {% assign feature = site.data.featured_research | where: 'paper_id', page.paper_id | first %}
+{% assign paper_media = site.data.media | where: 'paper_id', page.paper_id %}
 <article class="paper-page wrap" data-paper-id="{{ pub.id | escape }}">
   <header class="paper-header">
     <h1>{{ pub.title | escape }}</h1>
@@ -12,6 +13,7 @@ layout: academic
       {% include academic/paper-resources.html pub=pub %}
       {% if pub.source_url and pub.source_url != '' %}<a href="{{ pub.source_url | escape }}" data-research-resource="publication" data-paper-id="{{ pub.id | escape }}">{% if pub.format == 'preprint' %}Preprint record{% else %}Publication record{% endif %} {% include academic/icon.html name='external' %}</a>{% endif %}
       <a href="#cite">Cite this work {% include academic/icon.html name='arrow' %}</a>
+      {% if paper_media.size > 0 %}<a href="#media">Media coverage {% include academic/icon.html name='arrow' %}</a>{% endif %}
     </div>
   </header>
   <div class="paper-body">
@@ -22,6 +24,7 @@ layout: academic
       <section class="paper-abstract" aria-labelledby="overview"><h2 id="overview">About this work</h2>{% if pub.summary %}<p>{{ pub.summary | escape }}</p>{% endif %}{% if pub.source_url and pub.source_url != '' %}<p><a href="{{ pub.source_url | escape }}" data-research-resource="publication" data-paper-id="{{ pub.id | escape }}">Read the original publication and abstract {% include academic/icon.html name='external' %}</a></p>{% else %}<p>This {{ pub.status | default: 'publication' | downcase | escape }} is recorded in the <a href="{{ '/cv/' | relative_url }}">curriculum vitae</a>. An online text is not currently linked.</p>{% endif %}</section>
       {% endif %}
       {% if feature %}<section class="paper-finding"><h2>Research question</h2><p>{{ feature.question | escape }}</p><h2>Finding</h2><p>{{ feature.finding | escape }}</p>{% if feature.caveat %}<p>{{ feature.caveat | escape }}</p>{% endif %}{% include academic/research-figure.html feature=feature %}</section>{% endif %}
+      {% if paper_media.size > 0 %}<section class="paper-media" aria-labelledby="media"><h2 id="media">Media coverage</h2>{% include academic/media-list.html entries=paper_media %}</section>{% endif %}
       <section class="paper-citation" aria-labelledby="cite"><h2 id="cite">Cite this work</h2><p>{{ pub.authors_text | escape }} ({{ pub.year }}). {{ pub.title | escape }}. <em>{{ pub.citation_venue | escape }}</em>.{% if pub.doi and pub.doi != '' %} <a href="https://doi.org/{{ pub.doi | escape }}">{{ pub.doi | escape }}</a>.{% endif %}</p><div class="citation paper-bibtex"><div><pre>{{ pub.bibtex | escape }}</pre><div class="citation-actions"><button type="button" data-copy-citation data-paper-id="{{ pub.id | escape }}">Copy BibTeX</button><a href="{{ '/assets/citations/' | append: pub.slug | append: '.bib' | relative_url }}" download data-research-resource="bibtex" data-paper-id="{{ pub.id | escape }}">Download BibTeX</a></div><span class="copy-status" role="status"></span></div></div></section>
       <nav class="paper-related" aria-label="Related research"><h2>Explore related research</h2>{% for topic in pub.topics %}<a href="{{ '/publications/' | relative_url }}?topic={{ topic }}">{{ site.data.research_topics[topic].label }} {% include academic/icon.html name='arrow' %}</a>{% endfor %}<a href="{{ '/publications/' | relative_url }}">All publications {% include academic/icon.html name='arrow' %}</a></nav>
     </div>

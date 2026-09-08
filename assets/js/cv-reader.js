@@ -38,6 +38,33 @@
       record.layer = new pdfjs.TextLayer({ textContentSource: content, container: text, viewport });
       await record.layer.render();
       if (revision !== record.revision) return;
+      // Preserve the PDF's clickable links in the canvas-based preview too.
+      const annotations = await record.page.getAnnotations({ intent: 'display' });
+      if (revision !== record.revision) return;
+      const links = document.createElement('div');
+      links.className = 'pdf-link-layer';
+      for (const annotation of annotations) {
+        if (annotation.subtype !== 'Link' || !annotation.url) continue;
+        const target = new URL(annotation.url, location.href);
+        if (!['https:', 'http:', 'mailto:'].includes(target.protocol)) continue;
+        const rect = annotation.rect;
+        const [x1, y1] = viewport.convertToViewportPoint(rect[0], rect[1]);
+        const [x2, y2] = viewport.convertToViewportPoint(rect[2], rect[3]);
+        const link = document.createElement('a');
+        link.href = target.href;
+        const label = content.items.filter(item => item.str &&
+          item.transform[4] < rect[2] && item.transform[4] + item.width > rect[0] &&
+          item.transform[5] >= rect[1] - 2 && item.transform[5] <= rect[3] + 2
+        ).map(item => item.str).join(' ').trim();
+        link.setAttribute('aria-label', label || annotation.url);
+        link.title = label || annotation.url;
+        Object.assign(link.style, {
+          left: `${Math.min(x1, x2)}px`, top: `${Math.min(y1, y2)}px`,
+          width: `${Math.abs(x2 - x1)}px`, height: `${Math.abs(y2 - y1)}px`
+        });
+        links.append(link);
+      }
+      record.paper.append(links);
       record.rendered = true;
       record.paper.dataset.rendered = 'true';
     } catch (error) {

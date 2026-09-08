@@ -1,0 +1,8 @@
+<ul class="media-list">
+  {% for entry in include.entries %}
+  <li>
+    <p class="media-meta"><strong>{{ entry.outlet | escape }}</strong> · <time datetime="{{ entry.year }}">{{ entry.year }}</time>{% unless entry.kind == 'Reporting' %} · {{ entry.kind | escape }}{% endunless %}{% if entry.language %} · {{ entry.language | escape }}{% endif %}</p>
+    <a href="{{ entry.url | escape }}"{% if entry.paper_id %} data-research-resource="media" data-paper-id="{{ entry.paper_id | escape }}"{% endif %}>{{ entry.title | escape }} {% include academic/icon.html name='external' %}</a>
+  </li>
+  {% endfor %}
+</ul>

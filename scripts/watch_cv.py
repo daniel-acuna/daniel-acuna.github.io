@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCES = [
     ROOT / '_data/cv.json',
     ROOT / '_data/publications.json',
+    ROOT / '_data/media.json',
     ROOT / 'scripts/build_cv.py',
     ROOT / 'scripts/build_bibliography.py',
     ROOT / 'scripts/build_paper_pages.py',

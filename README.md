@@ -18,7 +18,8 @@ Open <http://127.0.0.1:4000>. Jekyll watches site files. A companion watcher reb
 
 ## Edit the content
 
-- `_data/cv.json`: appointments, education, teaching, honors, funding, invited talks, patent applications, service, mentoring, media, and software. Teaching feeds the homepage, Teaching page, and both CV formats. Inactive software remains a historical CV record without an active link.
+- `_data/cv.json`: appointments, education, teaching, honors, funding, invited talks, patent applications, service, mentoring, and software. Teaching feeds the homepage, Teaching page, and both CV formats. Inactive software remains a historical CV record without an active link.
+- `_data/media.json`: verified media article titles, outlets, years, URLs, and optional publication IDs. One shared list feeds the paper pages, publication listings, homepage studies, and both CV formats. See `docs/media-coverage.md` for source notes.
 - `_data/publications.json`: the shared publication catalog. Every entry contains title, author list, year, publication type/status, venue, source links, research topics, and BibTeX. Resource links appear in the archive and on each paper page. Original abstracts include source/license fields; absent abstracts are not invented.
 - `_data/featured_research.json`: the three homepage contributions, their research questions, findings, limitations, and original figure credits.
 - `_data/research_topics.json`: research topic labels.
@@ -44,6 +45,7 @@ For browser verification with the dev server running:
 npm run check:site
 .venv/bin/python scripts/check_papers.py
 .venv/bin/python scripts/check_cv_reader.py
+.venv/bin/python scripts/check_media.py
 .venv/bin/python scripts/check_portrait.py
 ```
 
