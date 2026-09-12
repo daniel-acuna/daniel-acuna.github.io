@@ -16,7 +16,7 @@ categories: Funding
 [See in ORI](#){: .btn .btn--primary}
 
 ### Investigators
-- [Daniel E. Acuña](/) (PI)
+- [Daniel Acuna](/) (PI)
 
 ### Abstract
 

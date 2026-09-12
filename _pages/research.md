@@ -2,7 +2,7 @@
 layout: academic
 permalink: /research/
 title: Research
-description: "Science of science, research integrity, and AI for discovery at Daniel Acuña’s lab at CU Boulder."
+description: "Science of science, research integrity, and AI for discovery at Daniel Acuna’s lab at CU Boulder."
 ---
 <div class="page-heading wrap"><h1>Science, examined<span>.</span></h1><div class="page-intro"><p>I use machine learning and computational social science to study the systems behind discovery—and build tools to improve them.</p><a class="text-link" href="https://scienceofscience.org">Meet the SOS+CD Lab {% include academic/icon.html name='external' %}</a></div></div>
 <div class="article-layout wrap">

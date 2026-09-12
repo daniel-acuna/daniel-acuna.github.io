@@ -5,7 +5,7 @@ title: "Bioscience-scale automated detection of figure element reuse"
 categories: Research
 ---
 
-[Daniel E Acuna](http://acuna.io), School of Information Studies, Syracuse University  
+[Daniel Acuna](http://acuna.io), School of Information Studies, Syracuse University<br>
 [Paul S Brookes](https://www.urmc.rochester.edu/people/23781238-paul-spencer-brookes), University of Rochester Medical Center  
 [Konrad P Kording](http://kordinglab.com/), University of Pennsylvania
 

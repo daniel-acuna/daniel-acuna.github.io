@@ -2,7 +2,7 @@
 layout: academic
 permalink: /publications/
 title: Publications
-description: "Publications, proceedings, and preprints by Daniel E. Acuna, from 2008 to 2026. Search by title, author, year, or research topic."
+description: "Publications, proceedings, and preprints by Daniel Acuna, from 2008 to 2026. Search by title, author, year, or research topic."
 ---
 <div class="page-heading wrap"><h1>Publications<span>.</span></h1><div class="page-intro"><p>Research on how science works,<br>and how it can work better.</p><div class="page-actions"><a href="{{ '/assets/publications.bib' | relative_url }}" download>Download BibTeX {% include academic/icon.html name='download' %}</a><a href="{{ site.data.cv.scholar_url }}">Google Scholar {% include academic/icon.html name='external' %}</a></div></div></div>
 <div class="publications-layout wrap" data-publications-browser>

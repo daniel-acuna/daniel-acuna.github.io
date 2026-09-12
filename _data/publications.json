@@ -2011,9 +2011,9 @@
         "family": "Liu"
       },
       {
-        "name": "Daniel Acuña",
+        "name": "Daniel Acuna",
         "given": "Daniel",
-        "family": "Acuña"
+        "family": "Acuna"
       },
       {
         "name": "Ying Ding",
@@ -2042,8 +2042,8 @@
     "abstract_license": null,
     "resources": [],
     "slug": "liu2022team",
-    "authors_text": "Meijun Liu; Ajay Jaiswal; Yi Bu; Chao Min; Sijie Yang; Zhibo Liu; Daniel Acuña; Ying Ding",
-    "authors_short": "Meijun Liu; Ajay Jaiswal; Yi Bu; Chao Min; Sijie Yang; Zhibo Liu; Daniel Acuña; Ying Ding",
+    "authors_text": "Meijun Liu; Ajay Jaiswal; Yi Bu; Chao Min; Sijie Yang; Zhibo Liu; Daniel Acuna; Ying Ding",
+    "authors_short": "Meijun Liu; Ajay Jaiswal; Yi Bu; Chao Min; Sijie Yang; Zhibo Liu; Daniel Acuna; Ying Ding",
     "topic_labels": [
       "Science of science"
     ],
@@ -2051,7 +2051,7 @@
     "number": "4",
     "pages": "101337",
     "citation_venue": "Journal of Informetrics, 16(4), 101337",
-    "bibtex": "@article{liu2022team,\n  title = {Team formation and team impact: The balance between team freshness and repeat collaboration},\n  author = {Liu, Meijun and Jaiswal, Ajay and Bu, Yi and Min, Chao and Yang, Sijie and Liu, Zhibo and Acuña, Daniel and Ding, Ying},\n  year = {2022},\n  journal = {Journal of Informetrics},\n  volume = {16},\n  number = {4},\n  pages = {101337},\n  doi = {10.1016/j.joi.2022.101337},\n  url = {https://doi.org/10.1016/j.joi.2022.101337}\n}\n",
+    "bibtex": "@article{liu2022team,\n  title = {Team formation and team impact: The balance between team freshness and repeat collaboration},\n  author = {Liu, Meijun and Jaiswal, Ajay and Bu, Yi and Min, Chao and Yang, Sijie and Liu, Zhibo and Acuna, Daniel and Ding, Ying},\n  year = {2022},\n  journal = {Journal of Informetrics},\n  volume = {16},\n  number = {4},\n  pages = {101337},\n  doi = {10.1016/j.joi.2022.101337},\n  url = {https://doi.org/10.1016/j.joi.2022.101337}\n}\n",
     "verified_sources": [
       "https://doi.org/10.1016/j.joi.2022.101337"
     ],
@@ -2150,9 +2150,9 @@
         "family": "Xia"
       },
       {
-        "name": "Daniel E. Acuña",
+        "name": "Daniel E. Acuna",
         "given": "Daniel E.",
-        "family": "Acuña"
+        "family": "Acuna"
       },
       {
         "name": "Yi Zhang",
@@ -2181,8 +2181,8 @@
     "abstract_license": null,
     "resources": [],
     "slug": "bu2022workshop",
-    "authors_text": "Yi Bu; Meijun Liu; Yujia Zhai; Ying Ding; Feng Xia; Daniel E. Acuña; Yi Zhang",
-    "authors_short": "Yi Bu; Meijun Liu; Yujia Zhai; Ying Ding; Feng Xia; Daniel E. Acuña; Yi Zhang",
+    "authors_text": "Yi Bu; Meijun Liu; Yujia Zhai; Ying Ding; Feng Xia; Daniel E. Acuna; Yi Zhang",
+    "authors_short": "Yi Bu; Meijun Liu; Yujia Zhai; Ying Ding; Feng Xia; Daniel E. Acuna; Yi Zhang",
     "topic_labels": [
       "Science of science",
       "Peer review & discovery"
@@ -2191,7 +2191,7 @@
     "number": "",
     "pages": "4856–4857",
     "citation_venue": "Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining, 4856–4857",
-    "bibtex": "@inproceedings{bu2022workshop,\n  title = {International Workshop on Data-driven Science of Science},\n  author = {Bu, Yi and Liu, Meijun and Zhai, Yujia and Ding, Ying and Xia, Feng and Acuña, Daniel E. and Zhang, Yi},\n  year = {2022},\n  booktitle = {Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining},\n  pages = {4856--4857},\n  doi = {10.1145/3534678.3542891},\n  url = {https://doi.org/10.1145/3534678.3542891},\n  note = {Workshop announcement}\n}\n",
+    "bibtex": "@inproceedings{bu2022workshop,\n  title = {International Workshop on Data-driven Science of Science},\n  author = {Bu, Yi and Liu, Meijun and Zhai, Yujia and Ding, Ying and Xia, Feng and Acuna, Daniel E. and Zhang, Yi},\n  year = {2022},\n  booktitle = {Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining},\n  pages = {4856--4857},\n  doi = {10.1145/3534678.3542891},\n  url = {https://doi.org/10.1145/3534678.3542891},\n  note = {Workshop announcement}\n}\n",
     "verified_sources": [
       "https://doi.org/10.1145/3534678.3542891"
     ],

@@ -1,4 +1,4 @@
-# Daniel Acuña’s academic website
+# Daniel Acuna’s academic website
 
 <!-- impeccable:product-schema 1 -->
 
@@ -12,7 +12,7 @@ Inferred from the existing site and the requested CV/publication update: researc
 
 ## Product Purpose
 
-Daniel Acuña’s personal academic home. Explain his research, make publications and their resources discoverable, provide local study pages with usable citations, and offer a complete locally maintained CV as an accessible page and a downloadable PDF.
+Daniel Acuna’s personal academic home. Explain his research, make publications and their resources discoverable, provide local study pages with usable citations, and offer a complete locally maintained CV as an accessible page and a downloadable PDF.
 
 ## Positioning
 
@@ -32,7 +32,7 @@ The user rejected new repository examples, a website-level CITATION.cff, and res
 
 ## Brand Commitments
 
-Name: Daniel Acuña (publishes as Daniel E. Acuna). Existing portrait is a real supplied asset. The user requested an ASCII/dither rendering of this portrait for the front page, objective scientific language rather than a company-like hero, dramatic portrait assembly and pointer effects, removal of the publication-year timeline, and PDF typography that matches the website. Archivo is used in both formats. No binding palette commitment was given.
+Name: Daniel Acuna throughout the website; retain Daniel Ernesto Acuña in the CV. Publication citations retain the publishing name Daniel E. Acuna. Existing portrait is a real supplied asset. The user requested an ASCII/dither rendering of this portrait for the front page, objective scientific language rather than a company-like hero, dramatic portrait assembly and pointer effects, removal of the publication-year timeline, and PDF typography that matches the website. Archivo is used in both formats. No binding palette commitment was given.
 
 ## Evidence on Hand
 

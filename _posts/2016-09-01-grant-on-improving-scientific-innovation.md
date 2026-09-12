@@ -18,7 +18,7 @@ last_modified_at: 2018-06-28
 [See in NSF](https://www.nsf.gov/awardsearch/showAward?AWD_ID=1646763){: .btn .btn--primary}
 
 ### Investigator:
-- Daniel E. Acuña
+- Daniel Acuna
 
 ### Abstract
 

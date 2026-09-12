@@ -2,7 +2,7 @@
   "name": "daniel-acuna-website",
   "private": true,
   "version": "4.24.0",
-  "description": "Daniel Acu\u00f1a\u2019s academic website and locally maintained CV",
+  "description": "Daniel Acuna\u2019s academic website and locally maintained CV",
   "repository": {
     "type": "git",
     "url": "https://github.com/daniel-acuna/daniel-acuna.github.io.git"
@@ -12,7 +12,7 @@
     "academic",
     "science-of-science"
   ],
-  "author": "Daniel Acu\u00f1a",
+  "author": "Daniel Acuna",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/daniel-acuna/daniel-acuna.github.io/issues"

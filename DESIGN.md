@@ -1,5 +1,5 @@
 ---
-name: Daniel Acuña’s academic website
+name: Daniel Acuna’s academic website
 description: Poster-scale identity and an open, readable academic record.
 colors:
   green: "#064f46"
@@ -195,7 +195,7 @@ components:
     padding: "6px 10px"
 ---
 
-# Design System: Daniel Acuña’s academic website
+# Design System: Daniel Acuna’s academic website
 
 ## Overview
 

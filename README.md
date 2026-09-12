@@ -1,4 +1,4 @@
-# Daniel Acuña’s academic website
+# Daniel Acuna’s academic website
 
 Jekyll site for [acuna.io](https://acuna.io). The CV, publication archive, PDF, fonts, and PDF viewer are hosted locally by the site.
 

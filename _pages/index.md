@@ -1,19 +1,19 @@
 ---
 layout: academic
 permalink: /
-title: "Daniel Acuña — Science of science & AI for discovery"
-description: "Daniel Acuña is an Associate Professor of Computer Science at CU Boulder. Research on science of science, research integrity, and AI for discovery."
+title: "Daniel Acuna — Science of science & AI for discovery"
+description: "Daniel Acuna is an Associate Professor of Computer Science at CU Boulder. Research on science of science, research integrity, and AI for discovery."
 ---
 <section class="hero">
   <div class="hero-main wrap">
     <div class="hero-title">
-      <h1>Daniel<br>Acuña<span>.</span></h1>
+      <h1>Daniel<br>Acuna<span>.</span></h1>
       <p class="hero-role">Associate Professor of Computer Science</p>
       <p class="hero-affiliation"><a href="https://www.colorado.edu/cs/daniel-acuna">University of Colorado Boulder</a></p>
       <p class="hero-summary">I study the production and evaluation of scientific knowledge using machine learning and computational social science.</p>
       <div class="hero-links"><a class="button button-lavender" href="{{ '/cv/' | relative_url }}">Curriculum vitae {% include academic/icon.html name='arrow' %}</a><a class="text-link" href="{{ '/publications/' | relative_url }}">Publications {% include academic/icon.html name='arrow' %}</a></div>
     </div>
-    <figure class="hero-profile" data-portrait><div class="portrait-art"><img src="{{ '/assets/images/daniel-acuna-ascii.png' | relative_url }}" alt="ASCII and dither portrait of Daniel Acuña" width="1122" height="1402" fetchpriority="high"></div><figcaption><button class="portrait-replay" type="button" hidden>Replay portrait <span aria-hidden="true">↻</span></button><a href="https://scienceofscience.org">Science of Science and<br>Computational Discovery Lab {% include academic/icon.html name='external' %}</a></figcaption></figure>
+    <figure class="hero-profile" data-portrait><div class="portrait-art"><img src="{{ '/assets/images/daniel-acuna-ascii.png' | relative_url }}" alt="ASCII and dither portrait of Daniel Acuna" width="1122" height="1402" fetchpriority="high"></div><figcaption><button class="portrait-replay" type="button" hidden>Replay portrait <span aria-hidden="true">↻</span></button><a href="https://scienceofscience.org">Science of Science and<br>Computational Discovery Lab {% include academic/icon.html name='external' %}</a></figcaption></figure>
   </div>
 </section>
 <script src="{{ '/assets/js/portrait.js' | relative_url }}" defer></script>

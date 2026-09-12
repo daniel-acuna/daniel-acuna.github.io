@@ -16,10 +16,10 @@ minimal_mistakes_skin    : "dark" # "dark" # "air", "aqua", "contrast", "dark", 
 
 # Site Settings
 locale                   : "en"
-title                    : "Daniel Acuña"
+title                    : "Daniel Acuna"
 title_separator          : "|"
-name                     : "Daniel Acuña"
-description              : "Daniel Acuña · Science of science, research integrity, and AI for discovery at the University of Colorado Boulder."
+name                     : "Daniel Acuna"
+description              : "Daniel Acuna · Science of science, research integrity, and AI for discovery at the University of Colorado Boulder."
 url                      : "https://acuna.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
 repository               : "daniel-acuna/daniel-acuna.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -103,7 +103,7 @@ analytics:
 
 # Site Author
 author:
-  name             : "Daniel Acuña"
+  name             : "Daniel Acuna"
   avatar           : /assets/images/profile_pic.png
   bio              : "Associate Professor, Department of Computer Science, University of Colorado at Boulder"
   location         : "Boulder, CO"
