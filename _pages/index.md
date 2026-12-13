@@ -2,7 +2,7 @@
 layout: academic
 permalink: /
 title: "Daniel Acuna — Science of science & AI for discovery"
-description: "Daniel Acuna is an Associate Professor of Computer Science at CU Boulder. Research on science of science, research integrity, and AI for discovery."
+description: "Daniel Acuna is an Associate Professor of Computer Science at CU Boulder and director of the Center for AI in Knowledge Institutions (AIKI). Research on science of science, research integrity, and AI for discovery."
 ---
 <section class="hero">
   <div class="hero-main wrap">
@@ -10,6 +10,7 @@ description: "Daniel Acuna is an Associate Professor of Computer Science at CU B
       <h1>Daniel<br>Acuna<span>.</span></h1>
       <p class="hero-role">Associate Professor of Computer Science</p>
       <p class="hero-affiliation"><a href="https://www.colorado.edu/cs/daniel-acuna">University of Colorado Boulder</a></p>
+      <p class="hero-affiliation">Director, <a href="https://aiki.colorado.edu/">Center for AI in Knowledge Institutions (AIKI)</a></p>
       <p class="hero-summary">I study the production and evaluation of scientific knowledge using machine learning and computational social science.</p>
       <div class="hero-links"><a class="button button-lavender" href="{{ '/cv/' | relative_url }}">Curriculum vitae {% include academic/icon.html name='arrow' %}</a><a class="text-link" href="{{ '/publications/' | relative_url }}">Publications {% include academic/icon.html name='arrow' %}</a></div>
     </div>
@@ -20,7 +21,7 @@ description: "Daniel Acuna is an Associate Professor of Computer Science at CU B
 {% include academic/featured-research.html %}
 <section class="intro-section wrap" id="research">
   <h2>Research.</h2>
-  <div class="intro-columns"><p>My research examines peer review, research integrity, scientific careers, and collaboration. I use scholarly data, statistical models, and machine learning to study these processes.</p><div><p>I lead the <a href="https://scienceofscience.org">Science of Science and Computational Discovery Lab</a> at CU Boulder. Our work includes empirical studies of scientific institutions and computational methods for analyzing scientific text, images, and citation networks.</p><a class="text-link" href="{{ '/research/' | relative_url }}">Research overview {% include academic/icon.html name='arrow' %}</a></div></div>
+  <div class="intro-columns"><p>My research examines peer review, research integrity, scientific careers, and collaboration. I use scholarly data, statistical models, and machine learning to study these processes.</p><div><p>I lead the <a href="https://scienceofscience.org">Science of Science and Computational Discovery Lab</a> at CU Boulder and direct the <a href="https://aiki.colorado.edu/">Center for AI in Knowledge Institutions (AIKI)</a>, which studies how AI changes the universities, newsrooms, and publishers that create and share knowledge. Our lab’s work includes empirical studies of scientific institutions and computational methods for analyzing scientific text, images, and citation networks.</p><a class="text-link" href="{{ '/research/' | relative_url }}">Research overview {% include academic/icon.html name='arrow' %}</a></div></div>
 </section>
 <section class="research-browser" aria-labelledby="research-browser-title">
   <div class="wrap research-browser-inner"><div class="research-browser-nav"><h2 id="research-browser-title">Research<br>areas.</h2><div class="topic-controls" aria-label="Research topics"><button type="button" data-topic="integrity" aria-pressed="true">Research integrity {% include academic/icon.html name='arrow' %}</button><button type="button" data-topic="ecosystem" aria-pressed="false">Science of science {% include academic/icon.html name='arrow' %}</button><button type="button" data-topic="discovery" aria-pressed="false">Peer review &amp; discovery {% include academic/icon.html name='arrow' %}</button></div></div>
