@@ -8,10 +8,17 @@
   "scholar_url": "https://scholar.google.com/citations?user=GAi23ssAAAAJ",
   "orcid": "https://orcid.org/0000-0002-7765-1595",
   "location": "Boulder, Colorado",
-  "updated": "2026-09-07",
+  "updated": "2026-12-13",
   "source_version": "February 1, 2026",
   "source_url": "https://docs.google.com/document/d/1ZQNl2Rrn-21c-ltdpihhs-I9onLcoIo3zL6lIPbbAWU/edit",
   "appointments": [
+    {
+      "dates": "September 2026–present",
+      "title": "Founding Director, Center for AI in Knowledge Institutions (AIKI)",
+      "institution": "University of Colorado Boulder",
+      "location": "Boulder, CO",
+      "detail": "Research center in the Department of Computer Science, launched with $250,000 in inaugural funding from the department."
+    },
     {
       "dates": "August 2022–present",
       "title": "Associate Professor of Computer Science",
@@ -98,8 +105,16 @@
   ],
   "funding": [
     {
+      "dates": "2026 – present",
+      "title": "CU Boulder Department of Computer Science: Inaugural seed funding for the Center for AI in Knowledge Institutions (AIKI) (Director, $250,000)"
+    },
+    {
       "dates": "2024 – 2027",
       "title": "NSF (co-PI) 'The impact of socioeconomic diversity on science and innovation' with Aaron Clauset and Dan Larremore."
+    },
+    {
+      "dates": "2024 – 2025",
+      "title": "Venture Partners at CU Boulder & OEDIT Advanced Industries Program: ReviewerZero.ai, an artificial intelligence technology suite to ensure research integrity in scientific publications"
     },
     {
       "dates": "2021 – 2023",
